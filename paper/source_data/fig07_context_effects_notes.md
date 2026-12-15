@@ -1,0 +1,8 @@
+# Figure 7 paired-control-effect notes
+
+- Panels a-c separate the paired effects against independently commissioned Two-position control, zero context, and matched online ridge. Every one of the 15 fixed weather-by-scenario cells remains visible; diamonds are fixed-design means and annotations count positive cells.
+- Panel d reports production, climate-compliance, and resource directions against Two-position control. Positive values favour the proposed method; lower resource use/cost and lower violation time are sign-reversed before display. Thin whiskers are crossed finite-design sensitivity ranges, not population intervals.
+- Detailed biomass-per-CO2 and value-per-cost accounting remains in `fig07_resource_efficiency.csv` and the main absolute-outcome tables. The paired value--CO2 correlation is 0.966; it is descriptive association, not causation, and no equal-CO2-budget experiment was run.
+- `fig07_co2_price_revaluation.csv` holds a trajectory-fixed arithmetic sensitivity, not new closed-loop runs: 12/15 secondary same-generator cells remain positive at five times the historical CO2 unit price. Cell-wise zero-crossing multipliers are reported where Proposed and zero context use different CO2; the exported direction field records whether a higher price raises or lowers the paired difference. Controllers were not re-optimized at alternative prices, so this does not replace an equal-budget or price-varying control experiment.
+- Crossed ranges are finite-design sensitivity, not population confidence intervals.
+- Scalar source fingerprint: `1accf7a9a02766dd3fe0ff199389ff0a12e1ceb944a62698dbef85855e1132cc`.

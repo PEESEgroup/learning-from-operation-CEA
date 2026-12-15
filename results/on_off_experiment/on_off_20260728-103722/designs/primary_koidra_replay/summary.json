@@ -1,0 +1,1019 @@
+{
+  "det_mpc_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.050771309524036905,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.750623707515984,
+        "descriptive_crossed_range_low": 0.6321289044328551,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.6989888428042119
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.16884402218404754,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 20.538616021790038,
+        "descriptive_crossed_range_low": 20.122647132225126,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 20.361578072812826
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 0.7660078786944529,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 82.00237094498621,
+        "descriptive_crossed_range_low": 80.10319946574673,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 81.22202784442206
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.013970684998896105,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 12.848277724282815,
+        "descriptive_crossed_range_low": 12.811968682672328,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 12.832809216957127
+      },
+      "profit": {
+        "cell_std_descriptive": 0.5553181183667766,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.618977830093779,
+        "descriptive_crossed_range_low": 5.38126312522399,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 6.121327494707893
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.025083834802074306,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.7847747194148326,
+        "descriptive_crossed_range_low": 0.7254978533044648,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.7590409887222701
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 3.3929615689861246,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 7.261904761904763,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 3.291666666666667
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 0.2243029009692473,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.4285714285714286,
+        "descriptive_crossed_range_low": 0.8333333333333334,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.1130952380952381
+      },
+      "viol_T": {
+        "cell_std_descriptive": 22.364567441432968,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 44.55357142857143,
+        "descriptive_crossed_range_low": 3.0952380952380953,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 19.833333333333336
+      },
+      "yield": {
+        "cell_std_descriptive": 36.26553506108298,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 350.2345343442882,
+        "descriptive_crossed_range_low": 269.17256115802843,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 317.52303021438524
+      }
+    },
+    "n": 5
+  },
+  "icmpc_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.05972306296505237,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.7870218929371908,
+        "descriptive_crossed_range_low": 0.6500809447305499,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.7334205789487095
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.9729056227188712,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 25.322530602000608,
+        "descriptive_crossed_range_low": 23.148350177935857,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 24.330680121333028
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 0.57865345106752,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 79.9390008349979,
+        "descriptive_crossed_range_low": 78.57265597454828,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 79.46902469801282
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.07029271580205629,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.291772507793086,
+        "descriptive_crossed_range_low": 13.128099739537308,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 13.183671913358964
+      },
+      "profit": {
+        "cell_std_descriptive": 0.5569454861125176,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.487900953692438,
+        "descriptive_crossed_range_low": 5.250672901978925,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 5.999862623405322
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.0470222960018123,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.9094222445953529,
+        "descriptive_crossed_range_low": 0.8022052818544422,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.8642359907321309
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 0.039929785312496247,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.08928571428571429,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.017857142857142856
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 3.878959614448864e-18,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.029761904761904764,
+        "descriptive_crossed_range_low": 0.029761904761904764,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.02976190476190476
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "yield": {
+        "cell_std_descriptive": 37.741866449519584,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 349.42307567773867,
+        "descriptive_crossed_range_low": 265.80488648958544,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 316.5061633835909
+      }
+    },
+    "n": 5
+  },
+  "icmpc_no_context_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.05871235190990912,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.7310081848232742,
+        "descriptive_crossed_range_low": 0.591616514269242,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.6697218103140689
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.5347499662647928,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 25.282378684691153,
+        "descriptive_crossed_range_low": 23.9364633183668,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 24.708006150795068
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 1.1154570691983614,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 79.4180074952346,
+        "descriptive_crossed_range_low": 76.65010926391288,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 78.25343494534805
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.02434023664986436,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.21506429864842,
+        "descriptive_crossed_range_low": 13.150134250323047,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 13.180945951681835
+      },
+      "profit": {
+        "cell_std_descriptive": 0.5775113734247975,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.36855502272143,
+        "descriptive_crossed_range_low": 5.055866273882996,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 5.846450026567614
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.03659193581077804,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.8849786143578139,
+        "descriptive_crossed_range_low": 0.795666487450949,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.8461081809390842
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 0.5577479416724989,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.2797619047619047,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.29166666666666663
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 3.878959614448864e-18,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.029761904761904764,
+        "descriptive_crossed_range_low": 0.029761904761904764,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.02976190476190476
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "yield": {
+        "cell_std_descriptive": 38.340279120040385,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 340.84585231745274,
+        "descriptive_crossed_range_low": 253.22079758337156,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 305.7848879691686
+      }
+    },
+    "n": 5
+  },
+  "online_ridge_mpc_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.08039191647985189,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.7785510958714531,
+        "descriptive_crossed_range_low": 0.6006377441909181,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.7013444115534037
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.2880107522580599,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 25.190640781927186,
+        "descriptive_crossed_range_low": 24.522999991002898,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 24.806616714729774
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 1.691274607647204,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 80.1428000258206,
+        "descriptive_crossed_range_low": 76.26413828675979,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 78.69111197385287
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.09942335039163963,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.319187658361315,
+        "descriptive_crossed_range_low": 13.066386922752168,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 13.159583949659492
+      },
+      "profit": {
+        "cell_std_descriptive": 0.6103176887733399,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.4701411808826,
+        "descriptive_crossed_range_low": 5.103807481880611,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 5.926345438695725
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.03976159383806659,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.9028495085408622,
+        "descriptive_crossed_range_low": 0.812863632354511,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.8616439109511511
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 3.878959614448864e-18,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.029761904761904764,
+        "descriptive_crossed_range_low": 0.029761904761904764,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.02976190476190476
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "yield": {
+        "cell_std_descriptive": 40.59528250717518,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 348.3119180889664,
+        "descriptive_crossed_range_low": 257.29194463969515,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 311.74933435292985
+      }
+    },
+    "n": 5
+  },
+  "onoff_safe_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.047421433685622835,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.9343079999999842,
+        "descriptive_crossed_range_low": 0.8247959999999861,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.8934623999999852
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.36977548086641066,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 32.59500000000086,
+        "descriptive_crossed_range_low": 31.736250000000908,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 32.1165000000009
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 1.6963308615982535,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 76.33574915885016,
+        "descriptive_crossed_range_low": 72.16495210931798,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 74.5834722336675
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.0268899166874802,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.702876491664867,
+        "descriptive_crossed_range_low": 13.639140390919753,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 13.669105784784227
+      },
+      "profit": {
+        "cell_std_descriptive": 0.5317403434270431,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 5.4324868471596455,
+        "descriptive_crossed_range_low": 4.236185845367712,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 4.9654770724692145
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.02786775570776537,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.137531059999995,
+        "descriptive_crossed_range_low": 1.0721621699999941,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.1094373979999954
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 0.6283216720619833,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 2.886904761904762,
+        "descriptive_crossed_range_low": 1.369047619047619,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.9404761904761905
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 0.35177010278791415,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 7.053571428571429,
+        "descriptive_crossed_range_low": 6.220238095238095,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 6.434523809523808
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.4022814402167438,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 8.928571428571429,
+        "descriptive_crossed_range_low": 8.00595238095238,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 8.505952380952381
+      },
+      "yield": {
+        "cell_std_descriptive": 34.94812126869693,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 298.1261191974776,
+        "descriptive_crossed_range_low": 219.27175096048163,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 267.1821544043256
+      }
+    },
+    "n": 5
+  },
+  "onoff_value_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.07776717716877614,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.1355119999999836,
+        "descriptive_crossed_range_low": 0.9592559999999862,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.0608623999999847
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.6241559300367301,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 26.730000000000704,
+        "descriptive_crossed_range_low": 25.203750000000678,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 26.101500000000698
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 0.7484262288855158,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 79.57899206118655,
+        "descriptive_crossed_range_low": 77.68943493362208,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 78.78337141068803
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.023881090656696687,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.038862548669837,
+        "descriptive_crossed_range_low": 12.97818276142995,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 13.00858985086918
+      },
+      "profit": {
+        "cell_std_descriptive": 0.5260051005368988,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.3174882951848375,
+        "descriptive_crossed_range_low": 5.121232960380198,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 5.823849189726024
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.04676155212349074,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.0879628400000072,
+        "descriptive_crossed_range_low": 0.9790452450000112,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.042242498000009
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 1.8722106992788847,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.363095238095237,
+        "descriptive_crossed_range_low": 8.69047619047619,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 10.898809523809522
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 1.031197389230382,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 15.416666666666668,
+        "descriptive_crossed_range_low": 13.005952380952381,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 14.613095238095237
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.6664939189451989,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 28.63095238095238,
+        "descriptive_crossed_range_low": 26.785714285714285,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 27.678571428571434
+      },
+      "yield": {
+        "cell_std_descriptive": 35.75103961873215,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 349.3648906365528,
+        "descriptive_crossed_range_low": 268.7673878362631,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 316.6307304828771
+      }
+    },
+    "n": 5
+  },
+  "pid_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.03194104336429883,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.413719999999977,
+        "descriptive_crossed_range_low": 1.3416839999999761,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.3896791999999762
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 3.6509096501584053,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 56.738259211859024,
+        "descriptive_crossed_range_low": 47.71927912573382,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 52.68533148910497
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 0.0023412284798073487,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 67.51168613913795,
+        "descriptive_crossed_range_low": 67.50636211028741,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 67.51004039199134
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.0712401919945726,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 12.925353657261788,
+        "descriptive_crossed_range_low": 12.749133247559854,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 12.820725742763923
+      },
+      "profit": {
+        "cell_std_descriptive": 0.3499371047301988,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 4.576796820514321,
+        "descriptive_crossed_range_low": 3.776039200283154,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 4.229786076117681
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.09651770599986154,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.8907990055830928,
+        "descriptive_crossed_range_low": 1.6543700008142754,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.7880519418409382
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 0.904193900652578,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 2.0535714285714284,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.8333333333333333
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 0.3612119386535421,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 5.059523809523809,
+        "descriptive_crossed_range_low": 4.196428571428571,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 4.482142857142857
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.30161014428948485,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 54.88095238095239,
+        "descriptive_crossed_range_low": 54.047619047619044,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 54.48809523809523
+      },
+      "yield": {
+        "cell_std_descriptive": 27.556452871929068,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 287.56984804584295,
+        "descriptive_crossed_range_low": 226.90057506858935,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 263.61487612241365
+      }
+    },
+    "n": 5
+  },
+  "robust_mpc_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.0491589001282082,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.7575751466974303,
+        "descriptive_crossed_range_low": 0.6433155792820597,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.7081139461771448
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.4617643475981067,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 24.62366259464423,
+        "descriptive_crossed_range_low": 23.428528815268514,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 24.078445211349074
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 0.8028626194462865,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 80.24388009350656,
+        "descriptive_crossed_range_low": 78.25425972388247,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 79.45155661945154
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.014172389576665815,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 13.18443247546101,
+        "descriptive_crossed_range_low": 13.14837015655348,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 13.166844043736088
+      },
+      "profit": {
+        "cell_std_descriptive": 0.5419178690513177,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.447445217278571,
+        "descriptive_crossed_range_low": 5.2519342161383795,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 5.975054508721842
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.031007533911233228,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.8810784885264865,
+        "descriptive_crossed_range_low": 0.8057687120155056,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.8478411149258414
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 0.8721812388366793,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.9940476190476188,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.5535714285714286
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 3.878959614448864e-18,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.029761904761904764,
+        "descriptive_crossed_range_low": 0.029761904761904764,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.02976190476190476
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "yield": {
+        "cell_std_descriptive": 35.7711352207649,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 345.3449496493026,
+        "descriptive_crossed_range_low": 266.10643300961783,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 313.93097647798015
+      }
+    },
+    "n": 5
+  },
+  "thermostat_koidra_weather": {
+    "metrics": {
+      "co2_kg": {
+        "cell_std_descriptive": 0.05801183582683819,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.1586239999999832,
+        "descriptive_crossed_range_low": 1.0257839999999827,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 1.1084039999999828
+      },
+      "fallback_rate": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "heating_kwh": {
+        "cell_std_descriptive": 0.24671181315455223,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 23.30625000000062,
+        "descriptive_crossed_range_low": 22.717500000000587,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 23.076000000000604
+      },
+      "mean_RH": {
+        "cell_std_descriptive": 1.179480475593093,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 79.70937620205251,
+        "descriptive_crossed_range_low": 76.82518017740567,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 78.52235203621449
+      },
+      "mean_T": {
+        "cell_std_descriptive": 0.0047917911448915685,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 12.641298483127766,
+        "descriptive_crossed_range_low": 12.628767254541012,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 12.635988134470045
+      },
+      "profit": {
+        "cell_std_descriptive": 0.552380359121442,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 6.370731555978694,
+        "descriptive_crossed_range_low": 5.135353318829396,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 5.870618488781479
+      },
+      "resource_cost": {
+        "cell_std_descriptive": 0.02990672978764265,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 1.0194029550000112,
+        "descriptive_crossed_range_low": 0.9501513300000122,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.9930470400000129
+      },
+      "solver_nonoptimal": {
+        "cell_std_descriptive": 0.0,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 0.0,
+        "descriptive_crossed_range_low": 0.0,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 0.0
+      },
+      "viol_CO2": {
+        "cell_std_descriptive": 1.2152555067606223,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 12.738095238095237,
+        "descriptive_crossed_range_low": 9.880952380952381,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 11.202380952380953
+      },
+      "viol_RH": {
+        "cell_std_descriptive": 0.7255437205821506,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 11.994047619047619,
+        "descriptive_crossed_range_low": 10.327380952380953,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 11.11904761904762
+      },
+      "viol_T": {
+        "cell_std_descriptive": 0.21931111222548053,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 40.44642857142857,
+        "descriptive_crossed_range_low": 39.88095238095239,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 40.13095238095239
+      },
+      "yield": {
+        "cell_std_descriptive": 36.37366916910039,
+        "crossed_design_available": false,
+        "descriptive_crossed_range_high": 349.0730419361692,
+        "descriptive_crossed_range_low": 267.844040551838,
+        "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+        "descriptive_range_method": "observed finite-cell min-max; crossed resampling unavailable",
+        "mean": 316.47909554884325
+      }
+    },
+    "n": 5
+  }
+}

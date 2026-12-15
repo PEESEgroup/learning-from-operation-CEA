@@ -1,0 +1,10 @@
+metric,unit,evaluation_data,baseline_value,q025,q500,q975,n_successful_draws,interpretation
+bootstrap_fit_lai_rmse_log,log multiplier,resampled cell means,0.33229518879854625,0.330444374424945,0.33978984009987856,0.3513230162903754,100,"descriptive within-cell resampling sensitivity, not a CI"
+bootstrap_fit_growth_rmse_log_dry_mass,log dry mass,resampled cell means,0.27061344207669014,0.28073892150073504,0.28955876822626225,0.3028414746659067,100,"descriptive within-cell resampling sensitivity, not a CI"
+bootstrap_fit_growth_rmse_total_dry_mass_g_plant,g plant-1,resampled cell means,1.5167394987253866,1.4476996123406731,1.7572568746449908,2.1403016975241655,100,"descriptive within-cell resampling sensitivity, not a CI"
+original_means_lai_rmse_log,log multiplier,fixed original cell means,0.33229518879854625,0.3318392950207227,0.3322522869246738,0.33286144911797605,100,"descriptive within-cell resampling sensitivity, not a CI"
+original_means_growth_rmse_log_dry_mass,log dry mass,fixed original cell means,0.27061344207669014,0.2694549881452469,0.27049066136331645,0.272903499547285,100,"descriptive within-cell resampling sensitivity, not a CI"
+original_means_growth_rmse_total_dry_mass_g_plant,g plant-1,fixed original cell means,1.5167394987253866,1.5076239408507208,1.5174383622387624,1.529451776978571,100,"descriptive within-cell resampling sensitivity, not a CI"
+resp_multiplier,multiplier,prior-dominated nuisance fit,0.994525035589211,0.9945126451038723,0.9949216342884252,0.99528367662293,100,"descriptive within-cell resampling sensitivity, not a CI"
+max_abs_lai_log_knot_delta,log multiplier,relative to calibration-v3,0.0,0.005575479589844457,0.012806330678999,0.02679407439562211,100,"descriptive within-cell resampling sensitivity, not a CI"
+max_abs_photo_log_knot_delta,log multiplier,relative to calibration-v3,0.0,0.01308347223728094,0.04390010856998783,0.08703102625520348,100,"descriptive within-cell resampling sensitivity, not a CI"

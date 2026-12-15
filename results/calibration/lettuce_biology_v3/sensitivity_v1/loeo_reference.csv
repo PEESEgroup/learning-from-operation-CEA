@@ -1,0 +1,6 @@
+scope,n_treatment_harvest_means,n_growth_intervals,lai_rmse_log,growth_rmse_log_dry_mass,growth_rmse_total_dry_mass_g_plant,source,interpretation,n_test_treatments,n_test_treatment_harvest_means,n_test_growth_intervals
+pooled,356.0,316.0,0.3634963273132267,0.2738648096824795,1.5416070723790058,fixed calibration-v3 grouped LOEO; not rerun within bootstrap draws,"sequential batch sensitivity, not independent population validation",,,
+EXP1,,,0.3380520056442064,0.28870262822514686,1.2721074893008206,fixed calibration-v3 grouped LOEO; not rerun within bootstrap draws,"sequential batch sensitivity, not independent population validation",12.0,108.0,96.0
+EXP2,,,0.3252492599759927,0.2557603375572279,2.225557893299087,fixed calibration-v3 grouped LOEO; not rerun within bootstrap draws,"sequential batch sensitivity, not independent population validation",12.0,108.0,96.0
+EXP3,,,0.3841134219409605,0.399307750945864,0.7645828568572077,fixed calibration-v3 grouped LOEO; not rerun within bootstrap draws,"sequential batch sensitivity, not independent population validation",4.0,32.0,28.0
+EXP4,,,0.4144339816916561,0.22718610555530427,1.039686624457951,fixed calibration-v3 grouped LOEO; not rerun within bootstrap draws,"sequential batch sensitivity, not independent population validation",12.0,108.0,96.0

@@ -1,0 +1,979 @@
+{
+  "action_response": {
+    "available": true,
+    "by_action": {
+      "co2": {
+        "n_probes": 320,
+        "nrmse_icl": 0.00015246587730796693,
+        "nrmse_no_context": 0.00010620350207193909
+      },
+      "heating": {
+        "n_probes": 320,
+        "nrmse_icl": 0.0003293736755120173,
+        "nrmse_no_context": 0.00018824036505507257
+      },
+      "ventilation": {
+        "n_probes": 320,
+        "nrmse_icl": 0.0007379875530920271,
+        "nrmse_no_context": 0.0007919356146017295
+      }
+    },
+    "channel_nrmse_icl": [
+      2.206356209675027e-06,
+      0.0009237328474342967,
+      4.2524335409194107e-05,
+      0.00021613828899803245
+    ],
+    "channel_nrmse_no_context": [
+      1.5580292382520462e-06,
+      0.0008987588829783471,
+      5.833691866412458e-05,
+      0.0002955125978429478
+    ],
+    "definition": "normalized_error_in_paired_finite_difference_state_response",
+    "n_probes": 960,
+    "nrmse_icl": 0.0004748187339684978,
+    "nrmse_no_context": 0.00047394642333039796,
+    "probe_delta_fraction_of_action_range": 0.02
+  },
+  "channel_order": [
+    "W",
+    "C",
+    "T",
+    "H"
+  ],
+  "channel_rmse_icl": [
+    7.527313665150353e-05,
+    0.016609189759264235,
+    0.00022813087130558264,
+    0.0012645915150593622
+  ],
+  "channel_rmse_no_context": [
+    0.0001898258344512588,
+    0.040874817624002746,
+    0.0007104568628644506,
+    0.004119751244408107
+  ],
+  "checkpoint_metadata": {
+    "action_dither_std_frac": 0.02,
+    "action_probe_delta_frac": 0.02,
+    "action_probe_fraction": 0.25,
+    "action_sensitivity_loss_weight": 0.1,
+    "batch_size": 16,
+    "best_step": 825,
+    "best_validation_loss": 0.11196755059063435,
+    "biological_active_regime_directions": [
+      "photo",
+      "lai"
+    ],
+    "biological_calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+    "biological_calibration_path": "C:\\cea-icl-mpc\\results\\calibration\\lettuce_biology_v3\\calibration.json",
+    "biological_calibration_schema": "lettuce_biological_calibration_v2",
+    "biological_calibration_sha256": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6",
+    "biological_latent_covariance_rank": 2,
+    "biological_latent_dimension": 2,
+    "completed_train_steps": 1051,
+    "context_protocol": "chronological_variable_0_to_n",
+    "data_generation_seed": 0,
+    "data_source": "synthetic_van_henten",
+    "dataset_cache": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\policy_training_dataset_v2_stage_mean.npz",
+    "dataset_cache_sha256": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "dt_seconds": 900.0,
+    "early_stopping_patience": 200,
+    "learning_rate": 0.0001,
+    "n_context_max": 128,
+    "n_pairs": 200,
+    "n_tasks": 100,
+    "n_validation_tasks": 10,
+    "nominal_prior_contract": {
+      "biological_variation_contract": {
+        "active_regime_directions": [
+          "photo",
+          "lai"
+        ],
+        "latent_covariance_rank": 2,
+        "latent_dimension": 2,
+        "schema_version": "lettuce_biological_calibration_v2"
+      },
+      "calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+      "crop_curve": "calibrated_mean_latent_zero",
+      "prediction_integrator": "van_henten_rk4",
+      "progress_policy": "current_progress_sample_hold_over_prediction_horizon_v1",
+      "schema": "stage_aware_mean_crop_prior_v1"
+    },
+    "normalization": "center_std_v1",
+    "regime_seed": 0,
+    "regime_split": "train_pool_with_disjoint_validation_regimes",
+    "rollout_future_state_assimilation": false,
+    "rollout_loss_weight": 1.0,
+    "rollout_steps": 15,
+    "rollout_transition_contract": "recursive_nonlinear_nominal_from_previous_prediction_v2",
+    "seed": 2,
+    "stopped_early": true,
+    "surrogate_mode": "physics_residual",
+    "target_representation": "physics_residual_v1",
+    "train_steps": 1500,
+    "training_dataset": {
+      "action_dither_std_frac": 0.02,
+      "action_probe_delta_frac": 0.02,
+      "nominal_prior_contract": {
+        "biological_variation_contract": {
+          "active_regime_directions": [
+            "photo",
+            "lai"
+          ],
+          "latent_covariance_rank": 2,
+          "latent_dimension": 2,
+          "schema_version": "lettuce_biological_calibration_v2"
+        },
+        "calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+        "crop_curve": "calibrated_mean_latent_zero",
+        "prediction_integrator": "van_henten_rk4",
+        "progress_policy": "current_progress_sample_hold_over_prediction_horizon_v1",
+        "schema": "stage_aware_mean_crop_prior_v1"
+      },
+      "policy_fallback_count": 0,
+      "policy_names": [
+        "thermostat",
+        "det_mpc",
+        "robust_mpc",
+        "exploration"
+      ],
+      "policy_task_counts": {
+        "det_mpc": 25,
+        "exploration": 30,
+        "robust_mpc": 25,
+        "thermostat": 20
+      },
+      "policy_weights": [
+        0.2,
+        0.25,
+        0.25,
+        0.3
+      ],
+      "stage_consistent_initialization": "thermostat_warmup_from_seedling_v1",
+      "task_policies": [
+        "exploration",
+        "det_mpc",
+        "det_mpc",
+        "thermostat",
+        "exploration",
+        "thermostat",
+        "exploration",
+        "robust_mpc",
+        "exploration",
+        "exploration",
+        "exploration",
+        "thermostat",
+        "exploration",
+        "det_mpc",
+        "thermostat",
+        "thermostat",
+        "exploration",
+        "thermostat",
+        "det_mpc",
+        "thermostat",
+        "exploration",
+        "det_mpc",
+        "det_mpc",
+        "thermostat",
+        "robust_mpc",
+        "exploration",
+        "exploration",
+        "det_mpc",
+        "exploration",
+        "thermostat",
+        "det_mpc",
+        "exploration",
+        "det_mpc",
+        "det_mpc",
+        "robust_mpc",
+        "robust_mpc",
+        "robust_mpc",
+        "det_mpc",
+        "robust_mpc",
+        "thermostat",
+        "det_mpc",
+        "thermostat",
+        "det_mpc",
+        "exploration",
+        "det_mpc",
+        "thermostat",
+        "exploration",
+        "det_mpc",
+        "exploration",
+        "thermostat",
+        "exploration",
+        "thermostat",
+        "thermostat",
+        "robust_mpc",
+        "robust_mpc",
+        "det_mpc",
+        "robust_mpc",
+        "det_mpc",
+        "robust_mpc",
+        "thermostat",
+        "robust_mpc",
+        "thermostat",
+        "robust_mpc",
+        "robust_mpc",
+        "robust_mpc",
+        "exploration",
+        "det_mpc",
+        "robust_mpc",
+        "robust_mpc",
+        "exploration",
+        "exploration",
+        "exploration",
+        "det_mpc",
+        "robust_mpc",
+        "thermostat",
+        "det_mpc",
+        "exploration",
+        "robust_mpc",
+        "robust_mpc",
+        "thermostat",
+        "exploration",
+        "det_mpc",
+        "exploration",
+        "det_mpc",
+        "exploration",
+        "robust_mpc",
+        "exploration",
+        "exploration",
+        "thermostat",
+        "robust_mpc",
+        "robust_mpc",
+        "exploration",
+        "robust_mpc",
+        "robust_mpc",
+        "det_mpc",
+        "det_mpc",
+        "robust_mpc",
+        "det_mpc",
+        "exploration",
+        "exploration"
+      ],
+      "task_start_times_seconds": [
+        1903358.438963823,
+        473134.10614988586,
+        862046.3834108468,
+        1447546.9301183282,
+        250886.8867239685,
+        2117997.503397005,
+        1943984.6787615279,
+        1331208.830287787,
+        99718.62941814346,
+        406272.13509589265,
+        131699.37028817262,
+        1072373.6464813761,
+        1319111.0908794573,
+        827577.6614798469,
+        1150571.7846478785,
+        254420.11912103358,
+        510475.37974034547,
+        1902834.432789144,
+        207917.15407510556,
+        908229.7869362186,
+        886078.2088712614,
+        1379951.5152713752,
+        1068184.7249157953,
+        1624986.1959955601,
+        1490212.1340472386,
+        2309134.1524951975,
+        471411.4862761188,
+        1765912.4041898896,
+        2258114.3869536365,
+        1555956.7901205504,
+        1777054.7724274418,
+        1852080.7462912158,
+        1145456.9344433264,
+        1956418.4801510922,
+        220380.2107226255,
+        347846.56867417524,
+        1785533.013551329,
+        355389.1121114857,
+        1628407.560034728,
+        830034.6868931423,
+        187556.49735615728,
+        57928.22629069176,
+        1271124.7887082142,
+        782823.1592756626,
+        448285.04899377015,
+        1778337.04673176,
+        20399.65065758554,
+        1006374.2141814752,
+        1889225.697992437,
+        113157.41364603316,
+        1878482.9977497307,
+        1003360.4844885324,
+        806054.6427411223,
+        1965152.0808610944,
+        1215289.5999024075,
+        282970.59745627077,
+        1830399.3389738668,
+        1214547.544353613,
+        1805864.689679719,
+        803000.7348403017,
+        2078528.3663430244,
+        402959.95495540294,
+        186823.57708050482,
+        492238.71970954083,
+        1289136.469295456,
+        2149158.7182573956,
+        854130.6754930444,
+        1011703.4267702877,
+        623316.7539042665,
+        383703.53426309675,
+        265172.1652632776,
+        431300.25753690314,
+        166258.33635476118,
+        307794.1319670977,
+        1671691.0394667392,
+        2281135.766902528,
+        1227945.7664560364,
+        1955308.5109101995,
+        1313491.5428193465,
+        1696813.9985689556,
+        163196.56797982426,
+        1229561.2287205735,
+        1140831.8613032387,
+        1441432.4795951857,
+        199349.04727919502,
+        1565667.4307174012,
+        2058508.9967497522,
+        736626.6668952327,
+        487590.4658023726,
+        811833.6354797462,
+        2282869.48458553,
+        1745072.4077006448,
+        1571310.692135129,
+        1947536.5932527212,
+        823387.5238661405,
+        1471093.1530284407,
+        2030430.6333024919,
+        144218.266931864,
+        104562.75496010437,
+        1382515.0416050928
+      ],
+      "task_weather_seeds": [
+        104,
+        103,
+        102,
+        103,
+        101,
+        100,
+        100,
+        104,
+        100,
+        103,
+        101,
+        104,
+        101,
+        100,
+        101,
+        104,
+        101,
+        101,
+        103,
+        101,
+        100,
+        103,
+        102,
+        102,
+        103,
+        101,
+        100,
+        104,
+        104,
+        100,
+        101,
+        100,
+        104,
+        103,
+        100,
+        102,
+        104,
+        101,
+        102,
+        104,
+        102,
+        100,
+        104,
+        104,
+        101,
+        100,
+        101,
+        100,
+        102,
+        102,
+        104,
+        104,
+        103,
+        104,
+        103,
+        100,
+        101,
+        100,
+        103,
+        100,
+        101,
+        102,
+        100,
+        102,
+        104,
+        103,
+        101,
+        103,
+        103,
+        102,
+        103,
+        103,
+        101,
+        102,
+        103,
+        104,
+        103,
+        104,
+        102,
+        100,
+        102,
+        101,
+        100,
+        104,
+        104,
+        101,
+        102,
+        102,
+        102,
+        104,
+        101,
+        100,
+        103,
+        102,
+        102,
+        101,
+        100,
+        103,
+        102,
+        103
+      ],
+      "weather_seeds": [
+        100,
+        101,
+        102,
+        103,
+        104
+      ]
+    },
+    "training_policies": [
+      "thermostat",
+      "det_mpc",
+      "robust_mpc",
+      "exploration"
+    ],
+    "training_policy_weights": [
+      0.2,
+      0.25,
+      0.25,
+      0.3
+    ],
+    "training_weather_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "transpiration": "van_henten",
+    "validation_dataset": {
+      "action_dither_std_frac": 0.02,
+      "action_probe_delta_frac": 0.02,
+      "nominal_prior_contract": {
+        "biological_variation_contract": {
+          "active_regime_directions": [
+            "photo",
+            "lai"
+          ],
+          "latent_covariance_rank": 2,
+          "latent_dimension": 2,
+          "schema_version": "lettuce_biological_calibration_v2"
+        },
+        "calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+        "crop_curve": "calibrated_mean_latent_zero",
+        "prediction_integrator": "van_henten_rk4",
+        "progress_policy": "current_progress_sample_hold_over_prediction_horizon_v1",
+        "schema": "stage_aware_mean_crop_prior_v1"
+      },
+      "policy_fallback_count": 0,
+      "policy_names": [
+        "thermostat",
+        "det_mpc",
+        "robust_mpc",
+        "exploration"
+      ],
+      "policy_task_counts": {
+        "det_mpc": 3,
+        "exploration": 3,
+        "robust_mpc": 2,
+        "thermostat": 2
+      },
+      "policy_weights": [
+        0.2,
+        0.25,
+        0.25,
+        0.3
+      ],
+      "stage_consistent_initialization": "thermostat_warmup_from_seedling_v1",
+      "task_policies": [
+        "robust_mpc",
+        "thermostat",
+        "exploration",
+        "det_mpc",
+        "det_mpc",
+        "exploration",
+        "det_mpc",
+        "thermostat",
+        "robust_mpc",
+        "exploration"
+      ],
+      "task_start_times_seconds": [
+        18668.131415500582,
+        1200645.9896967795,
+        71113.10804222376,
+        1193982.6720677628,
+        1300764.5715256555,
+        413320.6971795022,
+        1649328.787329919,
+        1850843.24181862,
+        673694.993701924,
+        2031983.1962867246
+      ],
+      "task_weather_seeds": [
+        10103,
+        10101,
+        10104,
+        10103,
+        10101,
+        10102,
+        10102,
+        10100,
+        10104,
+        10100
+      ],
+      "weather_seeds": [
+        10100,
+        10101,
+        10102,
+        10103,
+        10104
+      ]
+    },
+    "validation_fraction": 0.1,
+    "validation_weather_seeds": [
+      10100,
+      10101,
+      10102,
+      10103,
+      10104
+    ]
+  },
+  "checkpoint_sha256": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+  "error_normalization": {
+    "source": "checkpoint_state_scale",
+    "state_scale": [
+      0.13947775537569768,
+      0.0002787193659229367,
+      5.281551087775599,
+      0.0028663272448704834
+    ]
+  },
+  "evaluation_identity": {
+    "biological_calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+    "biological_calibration_path": "C:\\cea-icl-mpc\\results\\calibration\\lettuce_biology_v3\\calibration.json",
+    "data_source": "synthetic_van_henten",
+    "distribution": "iid_held_out",
+    "eval_team": null,
+    "evaluation_policies": [
+      "thermostat",
+      "det_mpc",
+      "robust_mpc",
+      "exploration"
+    ],
+    "evaluation_unit": "synthetic_parameter_draw",
+    "evaluation_weather_seeds": [
+      20101,
+      20102,
+      20103,
+      20104,
+      20105,
+      20106,
+      20107,
+      20108,
+      20109,
+      20110,
+      20111,
+      20112,
+      20113,
+      20114,
+      20115,
+      20116,
+      20117,
+      20118,
+      20119,
+      20120
+    ],
+    "reserved_training_regimes": 100,
+    "reserved_validation_regimes": 10,
+    "stage_consistent_initialization": "thermostat_warmup_from_seedling_v1",
+    "synthetic_theta_scale": 1.0,
+    "synthetic_theta_shift": 0.0
+  },
+  "free_rollout": {
+    "by_horizon": {
+      "1": {
+        "channel_rmse_icl": [
+          9.054028417288508e-05,
+          0.019880115111290175,
+          0.0002711174796793576,
+          0.0015347810588746855
+        ],
+        "channel_rmse_no_context": [
+          0.00019192776019615168,
+          0.04124899390008618,
+          0.0006699621347523639,
+          0.003879527189710318
+        ],
+        "channel_rmse_persistence": [
+          0.0019290154349317161,
+          0.16062076870513928,
+          0.1044819832253076,
+          0.11202745312298891
+        ],
+        "n_rollouts": 360,
+        "predictors": {
+          "adaptive_residual": {
+            "channel_rmse": [
+              9.054028417288508e-05,
+              0.019880115111290175,
+              0.0002711174796793576,
+              0.0015347810588746855
+            ],
+            "n_rollouts": 360,
+            "rmse": 0.009970659857397533
+          },
+          "persistence": {
+            "channel_rmse": [
+              0.0019290154349317161,
+              0.16062076870513928,
+              0.1044819832253076,
+              0.11202745312298891
+            ],
+            "n_rollouts": 360,
+            "rmse": 0.11098354327545029
+          },
+          "zero_context_residual": {
+            "channel_rmse": [
+              0.00019192776019615168,
+              0.04124899390008618,
+              0.0006699621347523639,
+              0.003879527189710318
+            ],
+            "n_rollouts": 360,
+            "rmse": 0.020718445371891346
+          }
+        },
+        "rmse_icl": 0.009970659857397533,
+        "rmse_no_context": 0.020718445371891346,
+        "rmse_persistence": 0.11098354327545029
+      },
+      "15": {
+        "channel_rmse_icl": [
+          0.0008285485450468005,
+          0.11306217467180649,
+          0.00044937027964036955,
+          0.0038802204953022864
+        ],
+        "channel_rmse_no_context": [
+          0.0017877457849409927,
+          0.2306309339634376,
+          0.0008725258847448231,
+          0.008949868466285349
+        ],
+        "channel_rmse_persistence": [
+          0.02722612379496691,
+          0.8730134544216964,
+          0.9517552519607415,
+          0.9946013384407265
+        ],
+        "n_rollouts": 340,
+        "predictors": {
+          "adaptive_residual": {
+            "channel_rmse": [
+              0.0008285485450468005,
+              0.11306217467180649,
+              0.00044937027964036955,
+              0.0038802204953022864
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.05656633247557677
+          },
+          "persistence": {
+            "channel_rmse": [
+              0.02722612379496691,
+              0.8730134544216964,
+              0.9517552519607415,
+              0.9946013384407265
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.8151631179526496
+          },
+          "zero_context_residual": {
+            "channel_rmse": [
+              0.0017877457849409927,
+              0.2306309339634376,
+              0.0008725258847448231,
+              0.008949868466285349
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.11540654788921473
+          }
+        },
+        "rmse_icl": 0.05656633247557677,
+        "rmse_no_context": 0.11540654788921473,
+        "rmse_persistence": 0.8151631179526496
+      },
+      "4": {
+        "channel_rmse_icl": [
+          0.0003056953969696784,
+          0.06246520234440132,
+          0.0004299734505796154,
+          0.002914304982201787
+        ],
+        "channel_rmse_no_context": [
+          0.0006641408531692773,
+          0.12869650234523533,
+          0.0010844420768614483,
+          0.0073705459898867325
+        ],
+        "channel_rmse_persistence": [
+          0.007434438335959783,
+          0.5417664227920884,
+          0.34524427136501,
+          0.38860212165485325
+        ],
+        "n_rollouts": 340,
+        "predictors": {
+          "adaptive_residual": {
+            "channel_rmse": [
+              0.0003056953969696784,
+              0.06246520234440132,
+              0.0004299734505796154,
+              0.002914304982201787
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.031267687011914624
+          },
+          "persistence": {
+            "channel_rmse": [
+              0.007434438335959783,
+              0.5417664227920884,
+              0.34524427136501,
+              0.38860212165485325
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.3754235420173183
+          },
+          "zero_context_residual": {
+            "channel_rmse": [
+              0.0006641408531692773,
+              0.12869650234523533,
+              0.0010844420768614483,
+              0.0073705459898867325
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.06445683005271265
+          }
+        },
+        "rmse_icl": 0.031267687011914624,
+        "rmse_no_context": 0.06445683005271265,
+        "rmse_persistence": 0.3754235420173183
+      },
+      "8": {
+        "channel_rmse_icl": [
+          0.000513655979699278,
+          0.09727758389354348,
+          0.000438375578023862,
+          0.0034904117528448343
+        ],
+        "channel_rmse_no_context": [
+          0.0011381218265525495,
+          0.19682435116346184,
+          0.001068934505045152,
+          0.008943030761330292
+        ],
+        "channel_rmse_persistence": [
+          0.014763436238135514,
+          0.7234373549027044,
+          0.583030250921863,
+          0.6374413592838439
+        ],
+        "n_rollouts": 340,
+        "predictors": {
+          "adaptive_residual": {
+            "channel_rmse": [
+              0.000513655979699278,
+              0.09727758389354348,
+              0.000438375578023862,
+              0.0034904117528448343
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.04867126287138717
+          },
+          "persistence": {
+            "channel_rmse": [
+              0.014763436238135514,
+              0.7234373549027044,
+              0.583030250921863,
+              0.6374413592838439
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.5634348510550762
+          },
+          "zero_context_residual": {
+            "channel_rmse": [
+              0.0011381218265525495,
+              0.19682435116346184,
+              0.001068934505045152,
+              0.008943030761330292
+            ],
+            "n_rollouts": 340,
+            "rmse": 0.09851680180606759
+          }
+        },
+        "rmse_icl": 0.04867126287138717,
+        "rmse_no_context": 0.09851680180606759,
+        "rmse_persistence": 0.5634348510550762
+      }
+    },
+    "context_policy": "observed_history_before_origin_then_frozen",
+    "definition": "recursive_state_prediction_with_logged_actions_and_disturbances",
+    "future_measured_state_used": false,
+    "future_target_assimilation": false,
+    "origin_stride_steps": 15,
+    "predictor_order": [
+      "persistence",
+      "zero_context_residual",
+      "adaptive_residual"
+    ]
+  },
+  "n_regimes": 20,
+  "n_steps": 256,
+  "one_step": {
+    "definition": "one_step_prediction_from_current_measured_state_and_logged_inputs",
+    "future_measured_state_used": false,
+    "future_target_assimilation": false,
+    "predictor_order": [
+      "persistence",
+      "zero_context_residual",
+      "adaptive_residual"
+    ],
+    "predictors": {
+      "adaptive_residual": {
+        "channel_rmse": [
+          7.527313665150353e-05,
+          0.016609189759264235,
+          0.00022813087130558264,
+          0.0012645915150593622
+        ],
+        "definition": "observed_context_surrogate",
+        "n_predictions": 5120,
+        "rmse": 0.008329497072133948
+      },
+      "persistence": {
+        "channel_rmse": [
+          0.0018967821341337602,
+          0.12868731264891062,
+          0.10159675675976507,
+          0.1117980841850981
+        ],
+        "definition": "copy_current_measured_state_to_next_step",
+        "n_predictions": 5120,
+        "rmse": 0.09922793814095904
+      },
+      "zero_context_residual": {
+        "channel_rmse": [
+          0.0001898258344512588,
+          0.040874817624002746,
+          0.0007104568628644506,
+          0.004119751244408107
+        ],
+        "definition": "zero_context_surrogate",
+        "n_predictions": 5120,
+        "rmse": 0.020544244016954597
+      }
+    }
+  },
+  "persistence": {
+    "channel_rmse": [
+      0.0018967821341337602,
+      0.12868731264891062,
+      0.10159675675976507,
+      0.1117980841850981
+    ],
+    "definition": "copy_current_measured_state_to_next_step",
+    "future_target_assimilation": false,
+    "rmse_all_states": 0.09922793814095904
+  },
+  "positive_nominal": {
+    "available": false,
+    "reason": "not_a_Koidra_climate_checkpoint"
+  },
+  "primary_metric": "normalized_rmse_all_states_W_C_T_H",
+  "rmse_all_states_icl": 0.008329497072133946,
+  "rmse_all_states_no_context": 0.020544244016954597,
+  "rmse_icl": 0.008329497072133946,
+  "rmse_no_context": 0.020544244016954597,
+  "stage_metrics": {
+    "canopy_expansion": {
+      "n_transitions": 1082,
+      "relative_improvement_pct": 74.80423173873947,
+      "rmse_icl": 0.003782038843919411,
+      "rmse_no_context": 0.015010611324499452,
+      "s_range": [
+        0.15,
+        0.4
+      ]
+    },
+    "establishment": {
+      "n_transitions": 118,
+      "relative_improvement_pct": 74.10015017378838,
+      "rmse_icl": 0.0020905756564468603,
+      "rmse_no_context": 0.0080717674831115,
+      "s_range": [
+        0.0,
+        0.15
+      ]
+    },
+    "late_growth": {
+      "n_transitions": 1860,
+      "relative_improvement_pct": 80.18238225497626,
+      "rmse_icl": 0.0025841775873159194,
+      "rmse_no_context": 0.01303979933695519,
+      "s_range": [
+        0.7,
+        1.0
+      ]
+    },
+    "mid_cycle": {
+      "n_transitions": 2060,
+      "relative_improvement_pct": 54.70899428830636,
+      "rmse_icl": 0.012595552999022293,
+      "rmse_no_context": 0.027810274470832206,
+      "s_range": [
+        0.4,
+        0.7
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "winter": [
+    "two_position_main_cells.csv",
+    "9d903c626632111999f9faef51027390fb07ebbc6c089944f39857fa054c38e3"
+  ],
+  "margins": [
+    "closed_loop_cells.csv",
+    "2918a5f15004d165233eeed1cb812afe607be3d83f2463c3374c3590dab74e0c"
+  ],
+  "widths": [
+    "r33_reference_margins.csv",
+    "f338748546f1a4916bd93883b8b9e9afa454ff5c08bbd7c3c280676fb20128de"
+  ],
+  "architectures": [
+    "comparison.csv",
+    "a26a07f932f52fe373880cdf60173438a142640ab9145657706fdd5ca5fbd6b6"
+  ],
+  "architecture_cells": [
+    "closed_loop_by_regime.csv",
+    "f7ecb8e10f5d9f1f36110072d161ca7896ead792e32bf7b9f633a648ead857ac"
+  ],
+  "probes": [
+    "action_response_summary.csv",
+    "5db815b0227ca76ef6f5aa27fd82db86ea19a604d76b29a00e0d267392de6d19"
+  ],
+  "integration": [
+    "sensitivity_summary.csv",
+    "91683023559676ef4ba79bb56ed6470b4d2f1d386229a794393d0770f85bedec"
+  ],
+  "memory": [
+    "memory_summary.csv",
+    "19a2d8f7fc0280bbd23ee4b7a26ffe744cd1a49ddec410441a8dfa361233eabc"
+  ],
+  "direct": [
+    "paired_origins.csv",
+    "21d4c4a938c10857090111dc382e1ce790ab36051753eba054ea62ead63b67df"
+  ],
+  "passes": [
+    "solver_pass_replay.json",
+    "3090712e14f9c5bb9cd7b80d95afe953f32fb8c77c60339063015f87047ad721"
+  ],
+  "coverage": [
+    "coverage_summary.csv",
+    "1de6689157de6e17c79ec544853f4819a6416d3b9ebf97a567853fd894f0d94c"
+  ],
+  "switch": [
+    "intervals.csv",
+    "554459cc291c53f1e00f2be1ced3492cefc0e98bf83be07d78cf1edf6ee07cf7"
+  ],
+  "windows": [
+    "windows_cells.csv",
+    "2094912a81df763cc3384ea3399e90723d846a42bd9846e94cac81029f033cb5"
+  ],
+  "tariffs": [
+    "tariff_summary.csv",
+    "66b8f044fa4d1d6b8dc2977bfbbed904e80b7f05acc9eac5d6afdb8b47722701"
+  ],
+  "thresholds": [
+    "climate_thresholds.csv",
+    "a06705184a9ad8c01d8e4d701094d2df93eb775a3b5dac33c3291a39b67cd01b"
+  ],
+  "emission_equations": [
+    "Supplementary Section S9.2",
+    "2611c654cfe03ac3479f6b1fdc53f7678015a266d5641047843b1ca757fab5fd"
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "artifact_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6",
+    "results/icl_hybrid_v4/icl_surrogate.pt": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+    "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "results/icl_hybrid_v4/training_manifest.json": "a3f965ec37dd47bf0ce7edb7e9ba63723de63e0469f9c7dcdc4aba2e56c71414",
+    "results/online_ridge_v1/online_ridge_residual.npz": "fcaa0398c1d931a17708fb6b468a86106bc4218dc37a9154beed208cd1b8168c"
+  },
+  "batch_id": "koidra-weather-35d-no-effort-singlethread-v1-r0-4-20260720-131816",
+  "batch_identity_sha256": "d35e14ccecb78fb97acba0a363b4004aac5256387a97f757884d748a3fafc4e8",
+  "calibration_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6"
+  },
+  "checkpoint_sha256": {
+    "results/icl_hybrid_v4/icl_surrogate.pt": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+    "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "results/icl_hybrid_v4/training_manifest.json": "a3f965ec37dd47bf0ce7edb7e9ba63723de63e0469f9c7dcdc4aba2e56c71414",
+    "results/online_ridge_v1/online_ridge_residual.npz": "fcaa0398c1d931a17708fb6b468a86106bc4218dc37a9154beed208cd1b8168c"
+  },
+  "config_derivation": [
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/baseline_thermostat.yaml",
+      "canonical_config_sha256": "730eb581e309169762f5781a1a77200c1a8843482e900ea5e008280d69142b31",
+      "replay_config": "configs/koidra_weather_benchmark/baseline_thermostat.yaml",
+      "replay_config_sha256": "9d6bc527eea6b8d5caff8d4c9e98bdf131e904eae859feee1cd3c3546fe66697"
+    },
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/baseline_pid.yaml",
+      "canonical_config_sha256": "af11861f22ec1d7f82881aa83d024d4c3a9b3b3a4c3c486e828085293cfb5133",
+      "replay_config": "configs/koidra_weather_benchmark/baseline_pid.yaml",
+      "replay_config_sha256": "7ad94d8acb584fa72a7f5cd541104197f645e622939bce80b81606b72513d30f"
+    },
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/det_mpc.yaml",
+      "canonical_config_sha256": "29f1c95284ab2ec09a70cd7be46f48441edd3dc41962187d59711472e0924974",
+      "replay_config": "configs/koidra_weather_benchmark/det_mpc.yaml",
+      "replay_config_sha256": "c42c6f2f6cae1cce134421e37e5fcadc5a9719917c996987dad9fe08bf3b08eb"
+    },
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/robust_mpc.yaml",
+      "canonical_config_sha256": "9174c5c183e978a99220aa9af3ccfd561f5a81e484d7c5f09dc603dde300cea9",
+      "replay_config": "configs/koidra_weather_benchmark/robust_mpc.yaml",
+      "replay_config_sha256": "f21e354973632fca06dfb5a76ab131f568aa25b24cf125a9a1986bc963a373c9"
+    },
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/experiment_default.yaml",
+      "canonical_config_sha256": "9de74a0e3b03f37161d2a1262ed75e0f575108e707cafa57a316b031ba21d4dd",
+      "replay_config": "configs/koidra_weather_benchmark/experiment_default.yaml",
+      "replay_config_sha256": "79213461e0824283db44995cec9935bb035b9beb480f701a1a0af23b8dba382d"
+    },
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/ablation_no_context.yaml",
+      "canonical_config_sha256": "8e05d7d5f866b7b63691f37e30edf7dc768a564682894959e85c7066a48ad241",
+      "replay_config": "configs/koidra_weather_benchmark/ablation_no_context.yaml",
+      "replay_config_sha256": "b1f979e37b7719c339ce35ade9144a2ef113a1240a20a7641908e858c69de021"
+    },
+    {
+      "allowed_differences": "model.weather_source,run.tag",
+      "canonical_config": "configs/online_ridge_mpc.yaml",
+      "canonical_config_sha256": "06f2c7e0712bbd2206b4018f170ab205efd5e518ce7f860af7e2d8594fb25c60",
+      "replay_config": "configs/koidra_weather_benchmark/online_ridge_mpc.yaml",
+      "replay_config_sha256": "146f8f8fe0ec1db8c7ff2a583330fb3748e8a09c7e8829f0c9c4fc4a347cdff9"
+    }
+  ],
+  "config_sha256": {
+    "configs/koidra_weather_benchmark/ablation_no_context.yaml": "b1f979e37b7719c339ce35ade9144a2ef113a1240a20a7641908e858c69de021",
+    "configs/koidra_weather_benchmark/baseline_pid.yaml": "7ad94d8acb584fa72a7f5cd541104197f645e622939bce80b81606b72513d30f",
+    "configs/koidra_weather_benchmark/baseline_thermostat.yaml": "9d6bc527eea6b8d5caff8d4c9e98bdf131e904eae859feee1cd3c3546fe66697",
+    "configs/koidra_weather_benchmark/det_mpc.yaml": "c42c6f2f6cae1cce134421e37e5fcadc5a9719917c996987dad9fe08bf3b08eb",
+    "configs/koidra_weather_benchmark/experiment_default.yaml": "79213461e0824283db44995cec9935bb035b9beb480f701a1a0af23b8dba382d",
+    "configs/koidra_weather_benchmark/online_ridge_mpc.yaml": "146f8f8fe0ec1db8c7ff2a583330fb3748e8a09c7e8829f0c9c4fc4a347cdff9",
+    "configs/koidra_weather_benchmark/robust_mpc.yaml": "f21e354973632fca06dfb5a76ab131f568aa25b24cf125a9a1986bc963a373c9"
+  },
+  "descriptive_axes": [
+    "fixed_measured_weather_replay",
+    "fixed_simulation_regime"
+  ],
+  "design": "one fixed measured Koidra outdoor-weather replay crossed with five fixed simulated biological regimes",
+  "evidence_scope": "measured Koidra outdoor-weather forcing with simulated greenhouse, crop, biological regimes, actions, and closed-loop outcomes",
+  "expected_rows": 35,
+  "external_input_sha256": {
+    "C:/cea-icl-mpc/CEA/Data_and_Documents-20260701T215200Z-3-001/Data_and_Documents/from_CEA_open_dataset/GH_Lettuce/Koidra.AGC2022.1/weather.csv": "cb60a6ec04a090e63759d5ed05292beee90e65470acc9f55e5e50932c7933358",
+    "configs/ablation_no_context.yaml": "8e05d7d5f866b7b63691f37e30edf7dc768a564682894959e85c7066a48ad241",
+    "configs/baseline_pid.yaml": "af11861f22ec1d7f82881aa83d024d4c3a9b3b3a4c3c486e828085293cfb5133",
+    "configs/baseline_thermostat.yaml": "730eb581e309169762f5781a1a77200c1a8843482e900ea5e008280d69142b31",
+    "configs/det_mpc.yaml": "29f1c95284ab2ec09a70cd7be46f48441edd3dc41962187d59711472e0924974",
+    "configs/experiment_default.yaml": "9de74a0e3b03f37161d2a1262ed75e0f575108e707cafa57a316b031ba21d4dd",
+    "configs/online_ridge_mpc.yaml": "06f2c7e0712bbd2206b4018f170ab205efd5e518ce7f860af7e2d8594fb25c60",
+    "configs/robust_mpc.yaml": "9174c5c183e978a99220aa9af3ccfd561f5a81e484d7c5f09dc603dde300cea9"
+  },
+  "final_identity_sha256": "2458db2a96f5e9e6f792e712a4c1aa492d78909b889bfa0d0914242b6a576289",
+  "formal_comparison_contract": {
+    "common_physical_envelope": {
+      "actuator_limits": {
+        "du_max_frac": 0.1,
+        "u_co2_max": 1.2,
+        "u_heat_max": 150.0,
+        "u_vent_max": 7.5
+      },
+      "climate_constraints": {
+        "CO2_max": 1000.0,
+        "CO2_min": 0.0,
+        "RH_max": 85.0,
+        "RH_min": 50.0,
+        "T_max_day": 20.0,
+        "T_max_night": 15.0,
+        "T_min_day": 15.0,
+        "T_min_night": 10.0,
+        "radiation_day_threshold": 10.0
+      },
+      "economics": {
+        "cost_co2": 0.42,
+        "cost_heat": 6.35e-09,
+        "price_fixed": 1.8,
+        "price_per_kg": 16.0
+      }
+    },
+    "contract_sha256": "2325cf32b92d78ad15939037990e252849a15129ab4d5ddc1ed09706b52cf801",
+    "controller_roles": {
+      "det_mpc_koidra_weather": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "deterministic_analytic_mpc",
+        "kind": "det_mpc",
+        "n_context": 0,
+        "uses_weather_preview": true
+      },
+      "icmpc_koidra_weather": {
+        "checkpoint_field": "controller.surrogate_checkpoint",
+        "checkpoint_path": "results/icl_hybrid_v4/icl_surrogate.pt",
+        "description": "physics_residual_in_context_mpc",
+        "kind": "in_context_mpc",
+        "n_context": 128,
+        "uses_weather_preview": true
+      },
+      "icmpc_no_context_koidra_weather": {
+        "checkpoint_field": "controller.surrogate_checkpoint",
+        "checkpoint_path": "results/icl_hybrid_v4/icl_surrogate.pt",
+        "description": "zero_context_physics_residual_in_context_mpc_ablation",
+        "kind": "in_context_mpc",
+        "n_context": 0,
+        "uses_weather_preview": true
+      },
+      "online_ridge_mpc_koidra_weather": {
+        "checkpoint_field": "controller.online_ridge_checkpoint",
+        "checkpoint_path": "results/online_ridge_v1/online_ridge_residual.npz",
+        "description": "physics_residual_online_ridge_mpc",
+        "kind": "online_ridge_mpc",
+        "n_context": 128,
+        "uses_weather_preview": true
+      },
+      "pid_koidra_weather": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "rule_based_pid",
+        "kind": "pid",
+        "n_context": 0,
+        "uses_weather_preview": false
+      },
+      "robust_mpc_koidra_weather": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "constraint_tightened_analytic_mpc_under_bounded_additive_state_uncertainty",
+        "kind": "robust_mpc",
+        "n_context": 0,
+        "uses_weather_preview": true
+      },
+      "thermostat_koidra_weather": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "rule_based_thermostat",
+        "kind": "thermostat",
+        "n_context": 0,
+        "uses_weather_preview": false
+      }
+    },
+    "labels": [
+      "thermostat_koidra_weather",
+      "pid_koidra_weather",
+      "det_mpc_koidra_weather",
+      "robust_mpc_koidra_weather",
+      "icmpc_koidra_weather",
+      "icmpc_no_context_koidra_weather",
+      "online_ridge_mpc_koidra_weather"
+    ],
+    "metric_contract": {
+      "implementation": "experiments.metrics.episode_metrics",
+      "profit_definition": "terminal_crop_value_minus_heat_and_co2_resource_cost",
+      "reported_metrics": [
+        "profit",
+        "resource_cost",
+        "heating_kwh",
+        "co2_kg",
+        "yield",
+        "viol_T",
+        "viol_RH",
+        "viol_CO2",
+        "fallback_rate",
+        "solver_nonoptimal",
+        "mean_T",
+        "mean_RH"
+      ],
+      "violations_definition": "percent_of_time_steps_outside_common_climate_bounds",
+      "yield_definition": "terminal_dry_mass_g_m2"
+    },
+    "mpc_family_shared_config": {
+      "energy_scope": [
+        "grid_cost",
+        "co2_cost",
+        "crop_revenue"
+      ],
+      "forecast_noise_std": 0.0,
+      "forecast_window": 64,
+      "forecaster": "perfect",
+      "horizon": 15,
+      "linearization_iterations": 2,
+      "linearization_mode": "trajectory",
+      "objective": "profit",
+      "r_effort": 0.0,
+      "robust_state_uncertainty": [
+        1e-05,
+        2e-05,
+        0.15,
+        0.00015
+      ],
+      "slack_penalty": 1000.0
+    },
+    "online_ridge_match": {
+      "candidate": "online_ridge_mpc_koidra_weather",
+      "n_context": 128,
+      "reference": "icmpc_koidra_weather",
+      "robust_tightening": true,
+      "shared_dataset_cache": "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz",
+      "shared_horizon_forecast_objective_linearization_margin": {
+        "energy_scope": [
+          "grid_cost",
+          "co2_cost",
+          "crop_revenue"
+        ],
+        "forecast_noise_std": 0.0,
+        "forecast_window": 64,
+        "forecaster": "perfect",
+        "horizon": 15,
+        "linearization_iterations": 2,
+        "linearization_mode": "trajectory",
+        "objective": "profit",
+        "r_effort": 0.0,
+        "robust_state_uncertainty": [
+          1e-05,
+          2e-05,
+          0.15,
+          0.00015
+        ],
+        "slack_penalty": 1000.0
+      },
+      "shared_training_manifest": "results/icl_hybrid_v4/training_manifest.json",
+      "shared_transformer_checkpoint": "results/icl_hybrid_v4/icl_surrogate.pt"
+    },
+    "reference": "icmpc_koidra_weather",
+    "robust_comparator_limit": "constraint_tightening_under_declared_additive_state_uncertainty; not min-max or stochastic robust MPC",
+    "schema_version": 2,
+    "shared_config": {
+      "economic_objective": {
+        "energy_scope": [
+          "grid_cost",
+          "co2_cost",
+          "crop_revenue"
+        ],
+        "objective": "profit"
+      },
+      "evaluation_regime": {
+        "regime_split": "eval",
+        "reserved_training_regimes": 100,
+        "validation_fraction": 0.1
+      },
+      "model": {
+        "biological_calibration_path": "C:\\cea-icl-mpc\\results\\calibration\\lettuce_biology_v3\\calibration.json",
+        "biological_evolution": true,
+        "data_root": null,
+        "dt_seconds": 900,
+        "kind": "van_henten",
+        "regime_seed": 0,
+        "season": "winter",
+        "transpiration": "van_henten",
+        "weather_source": "koidra_lettuce_2022_1"
+      }
+    }
+  },
+  "full_design": {
+    "batch_id": "koidra-weather-35d-no-effort-singlethread-v1-r0-4-20260720-131816",
+    "horizon_days": 35.0,
+    "labels": [
+      "thermostat_koidra_weather",
+      "pid_koidra_weather",
+      "det_mpc_koidra_weather",
+      "robust_mpc_koidra_weather",
+      "icmpc_koidra_weather",
+      "icmpc_no_context_koidra_weather",
+      "online_ridge_mpc_koidra_weather"
+    ],
+    "reference": "icmpc_koidra_weather",
+    "regime_idxs": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weather_seeds": [
+      0
+    ]
+  },
+  "full_design_sha256": "6edcb83c72d2a2337b26e9eb4e238b16e1c825a0f53f312c3d63e7f7eb16ee49",
+  "horizon_contract": {
+    "formal_horizon_days": 35.0,
+    "rationale": "preserve the main 35-day benchmark; the approximately 43-day Koidra Reference indoor-climate record is not the weather-file duration and does not redefine the simulated crop cycle",
+    "requested_horizon_days": 35.0,
+    "role": "formal_35_day_crop_cycle"
+  },
+  "horizon_days": 35.0,
+  "input_partitions": [
+    {
+      "manifest_sha256": "bead3b8561bd2f3b4761a158a8b946f85bf1855a054ea0351ca85e82223b4d55",
+      "native_trace_manifest_sha256": "c5c66278575cb823a6fb84510cdad38528247f19dce883c4259b4966aacec677",
+      "partition": "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946",
+      "regime_idx": 0,
+      "runs_sha256": "81ae0646a1a1215dafc392eafbfeeb528484a0784994e0fd8707cf8c1ebc0c5b",
+      "trace_files_sha256": {
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/det_mpc_koidra_weather__seed_0__regime_0.npz": "61059814689f47218c3ab96bcb5ad60fe24692e151ad85ef175bdedc6b4182f2",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/icmpc_koidra_weather__seed_0__regime_0.npz": "3335ec46dbeb90f8dfb44974868abe42aca9342745604d6b00fda172a0e0abfd",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/icmpc_no_context_koidra_weather__seed_0__regime_0.npz": "9d99af5fa55637033bd43872f1bb337efd3c34438a456c2962c374f72531bbee",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/online_ridge_mpc_koidra_weather__seed_0__regime_0.npz": "59da89003c8e117a1de07045505fcf3b50193955e29c1e5894a401cc981b9a60",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/pid_koidra_weather__seed_0__regime_0.npz": "6dce278939e812c072acdd77a5c7e27330c432257a6ca188ad00d4cb8bbf0351",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/robust_mpc_koidra_weather__seed_0__regime_0.npz": "7c7b111721ad266943c54f7b7e4baa5a5a56eaa9f9862e0f5f1e1c6cc642ae91",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_0/koidra_weather_35day_20260720-131946/native_traces/thermostat_koidra_weather__seed_0__regime_0.npz": "c24006d21cdf04c0102e49789a567c37357f23a69d6558ee5f3e98f70d84f27d"
+      }
+    },
+    {
+      "manifest_sha256": "f25d4a56a75dd8360242848a95824485b8a1790c896b307bbc5181f1fdb3df9f",
+      "native_trace_manifest_sha256": "901fe1981d612d4ee326dcde42863a3761a7b6264fc4a56b90f14d21317cb669",
+      "partition": "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946",
+      "regime_idx": 1,
+      "runs_sha256": "57a06c7ce6a5312c8414001f27d6d0f5dc9b3124c08c54b4ce31f522dae26388",
+      "trace_files_sha256": {
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/det_mpc_koidra_weather__seed_0__regime_1.npz": "b4c3325e7d4be756bfd59f08ee85b8a496b3caa98007987bd4c5848368442d50",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/icmpc_koidra_weather__seed_0__regime_1.npz": "78f38bf7a1657e19a89cb6a286245db02c0ed4bd83f8871fb008b5cdd7119789",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/icmpc_no_context_koidra_weather__seed_0__regime_1.npz": "02faaab5c671ba730ea103add5546fd2ae74a129efde7d4b000da922780f8b8d",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/online_ridge_mpc_koidra_weather__seed_0__regime_1.npz": "b26a6e46f5da6208d05c3285754856672b029659c60258a91ed7ebe6adb8fadc",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/pid_koidra_weather__seed_0__regime_1.npz": "1fd632dfd78509e8c04fb2d51e15e298be34bdc4b87072ee528acacc13c28bc5",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/robust_mpc_koidra_weather__seed_0__regime_1.npz": "11549d3b1ea68f9365a376a3f3b351aee15eabe51403aabd08da612c17c6c409",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_1/koidra_weather_35day_20260720-131946/native_traces/thermostat_koidra_weather__seed_0__regime_1.npz": "dd3bc3f9d3ca01133776fa544c94190adb58d1036b12cb8d0134879b6c8e967b"
+      }
+    },
+    {
+      "manifest_sha256": "4855be6f472ab473421ab7e5d5b64eb65edf68f3c44b6d496eed4b96a61987aa",
+      "native_trace_manifest_sha256": "ca57958aacf80965dd64d9df5d16941f6b6e69777c90001b0cfb80b21767d850",
+      "partition": "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946",
+      "regime_idx": 2,
+      "runs_sha256": "39b1d9550b4ef07209791f68f8c67c56011c00ba4e855719ffe19459f904944b",
+      "trace_files_sha256": {
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/det_mpc_koidra_weather__seed_0__regime_2.npz": "f804d1349d8539fe9bc50057806c5676f570b0795304398a18aa61d76dea859f",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/icmpc_koidra_weather__seed_0__regime_2.npz": "d46a774442c313910ca243da08e2b3a8e05f984ea39d54ada35bc83808bceefa",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/icmpc_no_context_koidra_weather__seed_0__regime_2.npz": "7076b56ed9519fc85e785a76a841a94d5c4eabcf751e22a4c9f316b34f7cbdca",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/online_ridge_mpc_koidra_weather__seed_0__regime_2.npz": "541bd217fe1e44046b75a4de31a2d38bdd4ec3a2a34a3093454974af0b082ba9",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/pid_koidra_weather__seed_0__regime_2.npz": "3b68827baf775dad29f9906bd7194653e91feaee4b4683e34be2edc750c5ea0f",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/robust_mpc_koidra_weather__seed_0__regime_2.npz": "ae4b99765fde208f74ab4e5760d4d6cf0b2a306f19333255e9eeecc798d88eb6",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_2/koidra_weather_35day_20260720-131946/native_traces/thermostat_koidra_weather__seed_0__regime_2.npz": "2685f6ac75865df3fdd34ab67fe41f3ddb7f1c04a2783f86ba39ac97d6ecdcaa"
+      }
+    },
+    {
+      "manifest_sha256": "c6c1912af25dd759577a3cced6dc65d02363660a0046ca2931653f5db34d6784",
+      "native_trace_manifest_sha256": "e30c4e9283c92d7ad8e9a821845fb2f54a7b3b29e898224260390e364d13151a",
+      "partition": "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946",
+      "regime_idx": 3,
+      "runs_sha256": "ce7eaf66df9485237a6a0cd8ec925c2222baa4e186cb1f0a736ba5c9ded76e9a",
+      "trace_files_sha256": {
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/det_mpc_koidra_weather__seed_0__regime_3.npz": "7db3ae29d71cc08e46b746f487d52f90dfae5d44639f1b343b284f1a1ba0c8d2",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/icmpc_koidra_weather__seed_0__regime_3.npz": "f20e19717c39aaf3f4a1fd2fdf72c6528eb0dbf254f16ed1bab3bfa295cdb5d4",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/icmpc_no_context_koidra_weather__seed_0__regime_3.npz": "c103809e5ed098f1a46a9e23e43f3934b21629640cc2f3428effa3152da2ee8a",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/online_ridge_mpc_koidra_weather__seed_0__regime_3.npz": "13897bdd1a2269b97df63ce16d30ad37cc401d98376a0c0f6fa441138ba1c0da",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/pid_koidra_weather__seed_0__regime_3.npz": "697f11142dce14894c5c462521e8343a6a0eccd11d311d352b5a2da8d9d853c8",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/robust_mpc_koidra_weather__seed_0__regime_3.npz": "cd9908cf74238072e52226b8bb20881f599aa10890ee37aa79d802d4bb5f174e",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_3/koidra_weather_35day_20260720-131946/native_traces/thermostat_koidra_weather__seed_0__regime_3.npz": "a54a8b9b6bdb3429b12fdbb66177b6e89f9063fd14725817215e2aa7e661913a"
+      }
+    },
+    {
+      "manifest_sha256": "3aab99fe80773159459d023622043ce357188ff628527a47122a2bf6ee14ceb6",
+      "native_trace_manifest_sha256": "1f12d6a7ad4ee92df1d8b39e8860b49dd9f6b8f4834bf66e895bc46a7182276b",
+      "partition": "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946",
+      "regime_idx": 4,
+      "runs_sha256": "e4756478f88f889a74e6abb13ee34e056652fce4ad1aebc82c0f70636ddfd69f",
+      "trace_files_sha256": {
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/det_mpc_koidra_weather__seed_0__regime_4.npz": "8acc0d07f39c1d942e6f4c014e451165db3b71a99b7c1330aba3c03d0a1f6a0d",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/icmpc_koidra_weather__seed_0__regime_4.npz": "556be3b60f7e5d7944f29b8921d63e50b5685507408bcb71ec3ed45827cdecf1",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/icmpc_no_context_koidra_weather__seed_0__regime_4.npz": "c4ae7c3336ec55577510020850802899fb6e84becf15797ec3cb2827515b1ce4",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/online_ridge_mpc_koidra_weather__seed_0__regime_4.npz": "254ce8b7cbfd8408659319a595c8f5abe470ea3451f76485f6108a41aed0fe34",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/pid_koidra_weather__seed_0__regime_4.npz": "7e5e4fe99ef4d6c6dd77e8d7a118035014afbc3f795669410b29ca54dc22ec14",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/robust_mpc_koidra_weather__seed_0__regime_4.npz": "20489170c8e331e9ffb3020cc4cc97800e081f6027bdeb7c038d9e1282c9cbc3",
+        "results/benchmarks/koidra_weather_singlethread_parts_20260720-131816/r_4/koidra_weather_35day_20260720-131946/native_traces/thermostat_koidra_weather__seed_0__regime_4.npz": "2441f0a8dc5405e7f48899de2d32d30112ddf2980efcc7074b8ba4f4451818c1"
+      }
+    }
+  ],
+  "integrity_status": "verified",
+  "label_to_config": {
+    "det_mpc_koidra_weather": "configs/koidra_weather_benchmark/det_mpc.yaml",
+    "icmpc_koidra_weather": "configs/koidra_weather_benchmark/experiment_default.yaml",
+    "icmpc_no_context_koidra_weather": "configs/koidra_weather_benchmark/ablation_no_context.yaml",
+    "online_ridge_mpc_koidra_weather": "configs/koidra_weather_benchmark/online_ridge_mpc.yaml",
+    "pid_koidra_weather": "configs/koidra_weather_benchmark/baseline_pid.yaml",
+    "robust_mpc_koidra_weather": "configs/koidra_weather_benchmark/robust_mpc.yaml",
+    "thermostat_koidra_weather": "configs/koidra_weather_benchmark/baseline_thermostat.yaml"
+  },
+  "labels": [
+    "thermostat_koidra_weather",
+    "pid_koidra_weather",
+    "det_mpc_koidra_weather",
+    "robust_mpc_koidra_weather",
+    "icmpc_koidra_weather",
+    "icmpc_no_context_koidra_weather",
+    "online_ridge_mpc_koidra_weather"
+  ],
+  "merge_contract_sha256": "4c423e6cfebc0672af9bec35f74e3115e31ab8960a450b60586b207284253840",
+  "merger": {
+    "path": "paper/merge_koidra_weather_benchmarks.py",
+    "sha256": "9df7780376437897dbd14fd7efa74d488bc0bb47d44ea70cf42a53f350eeb8c6"
+  },
+  "native_trace_count": 35,
+  "native_trace_manifest_sha256": "1259dbd1586f120b5c8df5db1e6fdbf9cfc3306132cae07bb1b2e5b932ebf838",
+  "native_trace_retention": {
+    "copied": false,
+    "enabled": true,
+    "format": "compressed NumPy NPZ at the native controller time step",
+    "manifest": "native_trace_manifest.csv",
+    "path_basis": "repository_root"
+  },
+  "native_trace_steps": 117600,
+  "observed_rows": 35,
+  "output_files_sha256": {
+    "native_trace_manifest.csv": "1259dbd1586f120b5c8df5db1e6fdbf9cfc3306132cae07bb1b2e5b932ebf838",
+    "runs.csv": "45e34f682c046b204cfbe8443f26bbdfdfe6b563083548babac87260fd89da6b"
+  },
+  "protocol": "primary",
+  "reference": "icmpc_koidra_weather",
+  "regime_idxs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "replication_contract": {
+    "full_simulation_regime_idxs": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "implementation_seed": 0,
+    "measured_weather_replays": 1,
+    "paired_unit": "fixed measured weather replay x simulated regime",
+    "seed_role": "fixed implementation seed; Koidra weather replay is deterministic and this is not an independent weather-replicate axis",
+    "simulation_regime_idxs": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "runs_sha256": "45e34f682c046b204cfbe8443f26bbdfdfe6b563083548babac87260fd89da6b",
+  "runtime_versions": {
+    "gurobipy": "13.0.2",
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.7",
+    "scipy": "1.17.1",
+    "torch": "2.13.0+cu126"
+  },
+  "schema_version": 2,
+  "source_fingerprint_sha256": "1accf7a9a02766dd3fe0ff199389ff0a12e1ceb944a62698dbef85855e1132cc",
+  "status": "completed",
+  "weather_provenance": {
+    "available_duration_days": 48.0,
+    "available_start": "2022-02-01T00:00:00",
+    "dataset_id": "koidra_lettuce_2022_1",
+    "perfect_preview_end": "2022-03-08T03:30:00",
+    "preview_tail_seconds": 12600.0,
+    "provider": "modeling.koidra_lettuce.KoidraLettuceWeather",
+    "replay_end": "2022-03-08T00:00:00",
+    "replay_start": "2022-02-01T00:00:00",
+    "resolved_data_root": "C:\\cea-icl-mpc\\CEA\\Data_and_Documents-20260701T215200Z-3-001\\Data_and_Documents\\from_CEA_open_dataset\\GH_Lettuce\\Koidra.AGC2022.1",
+    "weather_channels": [
+      "outdoor_radiation",
+      "outdoor_co2_concentration",
+      "outdoor_air_temperature",
+      "outdoor_vapour_concentration"
+    ],
+    "weather_file": "C:\\cea-icl-mpc\\CEA\\Data_and_Documents-20260701T215200Z-3-001\\Data_and_Documents\\from_CEA_open_dataset\\GH_Lettuce\\Koidra.AGC2022.1\\weather.csv",
+    "weather_file_sha256": "cb60a6ec04a090e63759d5ed05292beee90e65470acc9f55e5e50932c7933358"
+  },
+  "weather_seeds": [
+    0
+  ]
+}

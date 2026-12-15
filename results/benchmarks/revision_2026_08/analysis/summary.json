@@ -1,0 +1,396 @@
+{
+  "resources": {
+    "table": [
+      {
+        "label": "icmpc_koidra_weather",
+        "controller": "Proposed ICL-MPC",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 5.999862623405322,
+        "net_value_hfl_m2_sd": 0.5569454861125175,
+        "net_value_hfl_m2_min": 5.250672901978925,
+        "net_value_hfl_m2_max": 6.487900953692438,
+        "dry_matter_g_m2_mean": 316.50616338359083,
+        "dry_matter_g_m2_sd": 37.741866449519584,
+        "dry_matter_g_m2_min": 265.80488648958544,
+        "dry_matter_g_m2_max": 349.42307567773867,
+        "resource_cost_hfl_m2_mean": 0.8642359907321309,
+        "resource_cost_hfl_m2_sd": 0.0470222960018123,
+        "resource_cost_hfl_m2_min": 0.8022052818544422,
+        "resource_cost_hfl_m2_max": 0.9094222445953529,
+        "purchased_co2_kg_m2_mean": 0.7334205789487096,
+        "purchased_co2_kg_m2_sd": 0.05972306296505237,
+        "purchased_co2_kg_m2_min": 0.6500809447305499,
+        "purchased_co2_kg_m2_max": 0.7870218929371908,
+        "delivered_heat_kwh_m2_mean": 24.330680121333028,
+        "delivered_heat_kwh_m2_sd": 0.972905622718871,
+        "delivered_heat_kwh_m2_min": 23.148350177935857,
+        "delivered_heat_kwh_m2_max": 25.322530602000608
+      },
+      {
+        "label": "two_position_control",
+        "controller": "Two-position control",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 5.823849189726024,
+        "net_value_hfl_m2_sd": 0.5260051005368988,
+        "net_value_hfl_m2_min": 5.121232960380198,
+        "net_value_hfl_m2_max": 6.3174882951848375,
+        "dry_matter_g_m2_mean": 316.6307304828771,
+        "dry_matter_g_m2_sd": 35.75103961873215,
+        "dry_matter_g_m2_min": 268.7673878362631,
+        "dry_matter_g_m2_max": 349.3648906365528,
+        "resource_cost_hfl_m2_mean": 1.0422424980000091,
+        "resource_cost_hfl_m2_sd": 0.04676155212349074,
+        "resource_cost_hfl_m2_min": 0.9790452450000112,
+        "resource_cost_hfl_m2_max": 1.0879628400000072,
+        "purchased_co2_kg_m2_mean": 1.0608623999999847,
+        "purchased_co2_kg_m2_sd": 0.07776717716877614,
+        "purchased_co2_kg_m2_min": 0.9592559999999862,
+        "purchased_co2_kg_m2_max": 1.1355119999999836,
+        "delivered_heat_kwh_m2_mean": 26.101500000000698,
+        "delivered_heat_kwh_m2_sd": 0.6241559300367301,
+        "delivered_heat_kwh_m2_min": 25.203750000000678,
+        "delivered_heat_kwh_m2_max": 26.730000000000704
+      },
+      {
+        "label": "online_ridge_mpc_koidra_weather",
+        "controller": "Online ridge MPC",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 5.9263454386957255,
+        "net_value_hfl_m2_sd": 0.6103176887733399,
+        "net_value_hfl_m2_min": 5.103807481880611,
+        "net_value_hfl_m2_max": 6.4701411808826,
+        "dry_matter_g_m2_mean": 311.7493343529298,
+        "dry_matter_g_m2_sd": 40.59528250717518,
+        "dry_matter_g_m2_min": 257.29194463969515,
+        "dry_matter_g_m2_max": 348.3119180889664,
+        "resource_cost_hfl_m2_mean": 0.8616439109511511,
+        "resource_cost_hfl_m2_sd": 0.039761593838066586,
+        "resource_cost_hfl_m2_min": 0.812863632354511,
+        "resource_cost_hfl_m2_max": 0.9028495085408622,
+        "purchased_co2_kg_m2_mean": 0.7013444115534037,
+        "purchased_co2_kg_m2_sd": 0.08039191647985187,
+        "purchased_co2_kg_m2_min": 0.6006377441909181,
+        "purchased_co2_kg_m2_max": 0.7785510958714531,
+        "delivered_heat_kwh_m2_mean": 24.806616714729774,
+        "delivered_heat_kwh_m2_sd": 0.2880107522580599,
+        "delivered_heat_kwh_m2_min": 24.522999991002898,
+        "delivered_heat_kwh_m2_max": 25.190640781927186
+      },
+      {
+        "label": "icmpc_no_context_koidra_weather",
+        "controller": "Zero context",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 5.846450026567614,
+        "net_value_hfl_m2_sd": 0.5775113734247975,
+        "net_value_hfl_m2_min": 5.055866273882996,
+        "net_value_hfl_m2_max": 6.36855502272143,
+        "dry_matter_g_m2_mean": 305.7848879691686,
+        "dry_matter_g_m2_sd": 38.340279120040385,
+        "dry_matter_g_m2_min": 253.22079758337156,
+        "dry_matter_g_m2_max": 340.84585231745274,
+        "resource_cost_hfl_m2_mean": 0.8461081809390842,
+        "resource_cost_hfl_m2_sd": 0.03659193581077804,
+        "resource_cost_hfl_m2_min": 0.795666487450949,
+        "resource_cost_hfl_m2_max": 0.8849786143578139,
+        "purchased_co2_kg_m2_mean": 0.6697218103140689,
+        "purchased_co2_kg_m2_sd": 0.05871235190990912,
+        "purchased_co2_kg_m2_min": 0.591616514269242,
+        "purchased_co2_kg_m2_max": 0.7310081848232742,
+        "delivered_heat_kwh_m2_mean": 24.708006150795068,
+        "delivered_heat_kwh_m2_sd": 0.5347499662647928,
+        "delivered_heat_kwh_m2_min": 23.9364633183668,
+        "delivered_heat_kwh_m2_max": 25.282378684691153
+      },
+      {
+        "label": "robust_mpc_koidra_weather",
+        "controller": "Constraint-tightened MPC",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 5.975054508721841,
+        "net_value_hfl_m2_sd": 0.5419178690513177,
+        "net_value_hfl_m2_min": 5.2519342161383795,
+        "net_value_hfl_m2_max": 6.447445217278571,
+        "dry_matter_g_m2_mean": 313.93097647798015,
+        "dry_matter_g_m2_sd": 35.7711352207649,
+        "dry_matter_g_m2_min": 266.10643300961783,
+        "dry_matter_g_m2_max": 345.3449496493026,
+        "resource_cost_hfl_m2_mean": 0.8478411149258412,
+        "resource_cost_hfl_m2_sd": 0.031007533911233228,
+        "resource_cost_hfl_m2_min": 0.8057687120155056,
+        "resource_cost_hfl_m2_max": 0.8810784885264865,
+        "purchased_co2_kg_m2_mean": 0.7081139461771448,
+        "purchased_co2_kg_m2_sd": 0.0491589001282082,
+        "purchased_co2_kg_m2_min": 0.6433155792820597,
+        "purchased_co2_kg_m2_max": 0.7575751466974303,
+        "delivered_heat_kwh_m2_mean": 24.078445211349077,
+        "delivered_heat_kwh_m2_sd": 0.46176434759810664,
+        "delivered_heat_kwh_m2_min": 23.428528815268514,
+        "delivered_heat_kwh_m2_max": 24.62366259464423
+      },
+      {
+        "label": "det_mpc_koidra_weather",
+        "controller": "Deterministic MPC",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 6.121327494707894,
+        "net_value_hfl_m2_sd": 0.5553181183667766,
+        "net_value_hfl_m2_min": 5.38126312522399,
+        "net_value_hfl_m2_max": 6.618977830093779,
+        "dry_matter_g_m2_mean": 317.52303021438524,
+        "dry_matter_g_m2_sd": 36.26553506108298,
+        "dry_matter_g_m2_min": 269.17256115802843,
+        "dry_matter_g_m2_max": 350.2345343442882,
+        "resource_cost_hfl_m2_mean": 0.75904098872227,
+        "resource_cost_hfl_m2_sd": 0.025083834802074306,
+        "resource_cost_hfl_m2_min": 0.7254978533044648,
+        "resource_cost_hfl_m2_max": 0.7847747194148326,
+        "purchased_co2_kg_m2_mean": 0.6989888428042119,
+        "purchased_co2_kg_m2_sd": 0.0507713095240369,
+        "purchased_co2_kg_m2_min": 0.6321289044328551,
+        "purchased_co2_kg_m2_max": 0.750623707515984,
+        "delivered_heat_kwh_m2_mean": 20.361578072812826,
+        "delivered_heat_kwh_m2_sd": 0.16884402218404754,
+        "delivered_heat_kwh_m2_min": 20.122647132225126,
+        "delivered_heat_kwh_m2_max": 20.538616021790038
+      },
+      {
+        "label": "pid_koidra_weather",
+        "controller": "PI-like baseline",
+        "n_regimes": 5,
+        "net_value_hfl_m2_mean": 4.229786076117681,
+        "net_value_hfl_m2_sd": 0.3499371047301988,
+        "net_value_hfl_m2_min": 3.776039200283154,
+        "net_value_hfl_m2_max": 4.576796820514321,
+        "dry_matter_g_m2_mean": 263.61487612241365,
+        "dry_matter_g_m2_sd": 27.556452871929068,
+        "dry_matter_g_m2_min": 226.90057506858935,
+        "dry_matter_g_m2_max": 287.56984804584295,
+        "resource_cost_hfl_m2_mean": 1.788051941840938,
+        "resource_cost_hfl_m2_sd": 0.09651770599986154,
+        "resource_cost_hfl_m2_min": 1.6543700008142754,
+        "resource_cost_hfl_m2_max": 1.8907990055830928,
+        "purchased_co2_kg_m2_mean": 1.3896791999999762,
+        "purchased_co2_kg_m2_sd": 0.03194104336429883,
+        "purchased_co2_kg_m2_min": 1.3416839999999761,
+        "purchased_co2_kg_m2_max": 1.413719999999977,
+        "delivered_heat_kwh_m2_mean": 52.68533148910496,
+        "delivered_heat_kwh_m2_sd": 3.6509096501584053,
+        "delivered_heat_kwh_m2_min": 47.71927912573382,
+        "delivered_heat_kwh_m2_max": 56.738259211859024
+      }
+    ],
+    "percent_contrasts": {
+      "proposed_vs_two_position": {
+        "resource_cost_hfl_m2": -17.079183357947922,
+        "purchased_co2_kg_m2": -30.865626027586593,
+        "delivered_heat_kwh_m2": -6.784360587198522,
+        "dry_matter_g_m2": -0.039341443294617064,
+        "net_value_hfl_m2": 3.0222869436558732
+      },
+      "proposed_vs_zero_context": {
+        "resource_cost_hfl_m2": 2.142493147026047,
+        "purchased_co2_kg_m2": 9.511228043292922,
+        "delivered_heat_kwh_m2": -1.5271407460366775,
+        "dry_matter_g_m2": 3.5061495306802795,
+        "net_value_hfl_m2": 2.6240299008897083
+      }
+    }
+  },
+  "headroom": {
+    "saturation_tolerance_fraction_of_range": 0.01,
+    "headroom_tolerance_fraction_of_range": 0.05,
+    "table": [
+      {
+        "season": "winter",
+        "label": "icmpc_default",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 75.01984126984127,
+        "co2_at_bound_pct": 24.86111111111111,
+        "ventilation_at_bound_pct": 0.009920634920634922,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "winter",
+        "label": "icmpc_no_context",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 75.58531746031746,
+        "co2_at_bound_pct": 24.246031746031743,
+        "ventilation_at_bound_pct": 0.009920634920634922,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "spring",
+        "label": "icmpc_default",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 60.138888888888886,
+        "co2_at_bound_pct": 29.692460317460316,
+        "ventilation_at_bound_pct": 38.214285714285715,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "spring",
+        "label": "icmpc_no_context",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 58.59126984126985,
+        "co2_at_bound_pct": 13.154761904761905,
+        "ventilation_at_bound_pct": 40.55555555555556,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "summer",
+        "label": "icmpc_default",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 29.216269841269842,
+        "co2_at_bound_pct": 29.8015873015873,
+        "ventilation_at_bound_pct": 70.11904761904762,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "summer",
+        "label": "icmpc_no_context",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 28.224206349206348,
+        "co2_at_bound_pct": 24.96031746031746,
+        "ventilation_at_bound_pct": 71.24007936507937,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "autumn",
+        "label": "icmpc_default",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 73.4126984126984,
+        "co2_at_bound_pct": 25.46626984126984,
+        "ventilation_at_bound_pct": 1.0317460317460319,
+        "heating_at_bound_pct": 0.0
+      },
+      {
+        "season": "autumn",
+        "label": "icmpc_no_context",
+        "n_seeds": 3,
+        "all_channels_have_headroom_pct": 73.68055555555556,
+        "co2_at_bound_pct": 24.761904761904763,
+        "ventilation_at_bound_pct": 1.4285714285714286,
+        "heating_at_bound_pct": 0.0
+      }
+    ]
+  },
+  "co2_band": {
+    "Proposed ICL-MPC": {
+      "n_records": 5,
+      "ceiling_ppm": 1000.0,
+      "time_above_90pct_of_ceiling_pct": 9.851190476190476,
+      "time_outside_band_pct": 0.017857142857142856,
+      "median_headroom_ppm": 524.0216235094701
+    },
+    "Zero context": {
+      "n_records": 5,
+      "ceiling_ppm": 1000.0,
+      "time_above_90pct_of_ceiling_pct": 6.529761904761905,
+      "time_outside_band_pct": 0.29166666666666663,
+      "median_headroom_ppm": 549.622096617113
+    }
+  },
+  "training_seeds": {
+    "table": [
+      {
+        "arm": "seed 0",
+        "net_value_mean": 5.907836221073677,
+        "net_value_sd": 0.530476995341133,
+        "dry_matter_mean": 311.1778450776417,
+        "regimes_beating_zero_context": 5,
+        "regimes_beating_online_ridge": 2
+      },
+      {
+        "arm": "seed 1",
+        "net_value_mean": 5.941719193645369,
+        "net_value_sd": 0.5301059376355204,
+        "dry_matter_mean": 313.0647418659417,
+        "regimes_beating_zero_context": 5,
+        "regimes_beating_online_ridge": 3
+      },
+      {
+        "arm": "seed 2 (reported)",
+        "net_value_mean": 5.999862623405322,
+        "net_value_sd": 0.5569454861125175,
+        "dry_matter_mean": 316.50616338359083,
+        "regimes_beating_zero_context": 5,
+        "regimes_beating_online_ridge": 5
+      }
+    ],
+    "complete": true,
+    "across_seed_mean": 5.949806012708123,
+    "across_seed_sd": 0.04654312154810569,
+    "across_seed_min": 5.907836221073677,
+    "across_seed_max": 5.999862623405322,
+    "zero_context_mean": 5.846450026567614,
+    "online_ridge_mean": 5.9263454386957255
+  },
+  "forecast_noise": {
+    "table": [
+      {
+        "forecast_noise_std": "0.00",
+        "proposed_net_value_mean": 5.999862623405322,
+        "zero_context_net_value_mean": 5.846450026567614,
+        "proposed_dry_matter_mean": 316.50616338359083,
+        "paired_net_value_difference_mean": 0.1534125968377092,
+        "regimes_favouring_proposed": 5,
+        "proposed_viol_T": 0.0
+      },
+      {
+        "forecast_noise_std": "0.10",
+        "proposed_net_value_mean": 5.970501359952848,
+        "zero_context_net_value_mean": 5.847013694697152,
+        "proposed_dry_matter_mean": 315.0355739938455,
+        "paired_net_value_difference_mean": 0.12348766525569577,
+        "regimes_favouring_proposed": 5,
+        "proposed_viol_T": 0.16071428571428573
+      },
+      {
+        "forecast_noise_std": "0.20",
+        "proposed_net_value_mean": 5.873423921251949,
+        "zero_context_net_value_mean": 5.791100993856246,
+        "proposed_dry_matter_mean": 309.7915777588015,
+        "paired_net_value_difference_mean": 0.08232292739570238,
+        "regimes_favouring_proposed": 5,
+        "proposed_viol_T": 0.5714285714285714
+      }
+    ],
+    "complete": true
+  },
+  "timing": {
+    "Proposed ICL-MPC": {
+      "n_records": 10,
+      "n_decisions": 33600,
+      "median_s": 1.8670431499995175,
+      "p95_s": 2.2494439100002634,
+      "max_s": 3.6201704000122845,
+      "mean_context_s": 0.12598948090177794,
+      "mean_rollout_jacobian_s": 1.3112460911965234,
+      "mean_qp_s": 0.09734642046721959,
+      "control_interval_s": 900.0,
+      "max_fraction_of_interval_pct": 0.4022411555569205
+    },
+    "Deterministic MPC": {
+      "n_records": 2,
+      "n_decisions": 6720,
+      "median_s": 0.06974799999443348,
+      "p95_s": 0.4861548150001908,
+      "max_s": 0.9137321000016527,
+      "mean_context_s": 4.422083329700399e-05,
+      "mean_rollout_jacobian_s": 0.16409281203875384,
+      "mean_qp_s": 0.05854476883928328,
+      "control_interval_s": 900.0,
+      "max_fraction_of_interval_pct": 0.10152578888907253
+    },
+    "Online ridge MPC": {
+      "n_records": 1,
+      "n_decisions": 3360,
+      "median_s": 0.4682735499955015,
+      "p95_s": 0.5395658549961807,
+      "max_s": 1.1182383999985177,
+      "mean_context_s": 0.0020436891368262877,
+      "mean_rollout_jacobian_s": 0.33692495669655337,
+      "mean_qp_s": 0.1060938247323585,
+      "control_interval_s": 900.0,
+      "max_fraction_of_interval_pct": 0.12424871111094642
+    }
+  }
+}

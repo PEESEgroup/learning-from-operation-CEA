@@ -1,0 +1,581 @@
+{
+  "schema_version": "lettuce_biological_calibration_v1",
+  "cycle_days": 29.0,
+  "multiplier_keys": [
+    "photo",
+    "lai",
+    "resp",
+    "yield",
+    "transpiration"
+  ],
+  "knots": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "mean_log_multipliers": {
+    "photo": [
+      0.8380360791182339,
+      0.9628895264824024,
+      1.0739178484615226,
+      1.1815592281977987,
+      1.233045409201638,
+      1.267987456940774
+    ],
+    "lai": [
+      -0.7891918790274254,
+      -1.2030150964916762,
+      -1.3023755700660882,
+      -1.1670490595604082,
+      -0.9750124326686214,
+      -0.7904638925327231
+    ],
+    "resp": [
+      -0.00549000695850454,
+      -0.00549000695850454,
+      -0.00549000695850454,
+      -0.00549000695850454,
+      -0.00549000695850454,
+      -0.00549000695850454
+    ],
+    "yield": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "transpiration": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "latent_covariance": [
+    [
+      0.02321676412570585,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.027631855489996353,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0025000000000000005,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0225
+    ]
+  ],
+  "source_fingerprints": {
+    "othilie_workbook_sha256": "dd947d6a0859a2ec1e2457da8130416e3b7cf950468ae78339fa2849b00fafe6",
+    "koidra_transitions_sha256": "806ce5a9b047ca588550f50a12bc9fa14400535bac2ba601d025e93a9d3b3962"
+  },
+  "identifiability": {
+    "photo": {
+      "status": "effective_carbon_gain_with_yield_fixed",
+      "evidence": "Othilie adjacent treatment-level destructive-harvest means across retained PPFD and temperature treatments",
+      "limit": "not a leaf gas-exchange measurement; Van Henten has no root-zone-temperature state, so retained root-temperature effects and radiation conversion remain model discrepancy"
+    },
+    "lai": {
+      "status": "direct_observation_based_effective_canopy_coefficient",
+      "evidence": "Othilie measured leaf area divided by total dry mass",
+      "limit": "effective canopy-area coefficient averaged over retained treatments, not an independently measured extinction coefficient or root-temperature response"
+    },
+    "resp": {
+      "status": "strong_prior_global_scale",
+      "evidence": "net dry-mass trajectories with a log-scale prior SD of 0.10",
+      "limit": "photosynthesis and respiration are confounded without dark-period gas exchange"
+    },
+    "yield": {
+      "status": "fixed",
+      "value": 1.0,
+      "limit": "conversion yield cannot be separated from photosynthetic efficiency"
+    },
+    "transpiration": {
+      "status": "fixed_nominal_with_failed_or_weak_koidra_consistency_audit",
+      "value": 1.0,
+      "evidence": "Koidra compartment-day humidity balances audited constant-one and shaped diagnostic curves",
+      "limit": "high normalized error, proxy actions, one shared cultivar/season, and calendar confounding do not support an additional transpiration stage curve"
+    }
+  },
+  "fit_metrics": {
+    "othilie_treatment_filter": {
+      "source_treatments_total": 48,
+      "prior_fit_treatments_included": 40,
+      "prior_fit_treatments_excluded": 8,
+      "source_treatment_harvest_means_total": 412,
+      "prior_fit_treatment_harvest_means_included": 356,
+      "prior_fit_treatment_harvest_means_excluded": 56,
+      "exclusion_rule": "exclude the complete treatment when T_air >= 28 C, T_root <= 24 C, and PPFD >= 400 umol m-2 s-1",
+      "source_reason": "the source study reported more than 50% tip-burn from DAT 6 and excluded these eight combinations from its nominal analysis",
+      "excluded_treatment_ids": [
+        "EXP3:Tair=28:Troot=20:PPFD=400",
+        "EXP3:Tair=28:Troot=20:PPFD=750",
+        "EXP3:Tair=28:Troot=24:PPFD=400",
+        "EXP3:Tair=28:Troot=24:PPFD=750",
+        "EXP3:Tair=32:Troot=20:PPFD=400",
+        "EXP3:Tair=32:Troot=20:PPFD=750",
+        "EXP3:Tair=32:Troot=24:PPFD=400",
+        "EXP3:Tair=32:Troot=24:PPFD=750"
+      ],
+      "claim_limit": "the retained treatments still span different root-zone temperatures; because Van Henten has no root-zone-temperature state, their effect is marginalized into the effective mean curve and model discrepancy"
+    },
+    "lai": {
+      "n": 356,
+      "rmse_log": 0.33229518879854625,
+      "mae_log": 0.26968542596416506,
+      "measurement_unit": "treatment_by_destructive_harvest_mean",
+      "n_experiments": 4,
+      "observed_effective_lai_per_dry_mass_m2_kg_median": 19.071926034909396,
+      "observed_multiplier_range": [
+        0.12786046315880936,
+        0.891997859815093
+      ]
+    },
+    "growth": {
+      "n_growth_intervals": 316,
+      "measurement_unit": "treatment_between_destructive_harvests",
+      "rmse_log_dry_mass": 0.27061344207669014,
+      "rmse_dry_mass_g_head": 1.5167394987253866,
+      "resp_multiplier": 0.994525035589211,
+      "yield_multiplier": 1.0,
+      "optimizer_success": true,
+      "optimizer_message": "`ftol` termination condition is satisfied."
+    },
+    "othilie_leave_one_experiment_out": {
+      "protocol": "leave_one_destructive_harvest_experiment_out_after_tipburn_exclusion",
+      "n_folds": 4,
+      "grouping_unit": "source experiment/crop cycle",
+      "pooled": {
+        "n_treatment_harvest_means": 356,
+        "n_growth_intervals": 316,
+        "lai_rmse_log": 0.3634963273132267,
+        "growth_rmse_log_dry_mass": 0.2738648096824795,
+        "growth_rmse_dry_mass_g_head": 1.5416070723790058
+      },
+      "folds": {
+        "EXP1": {
+          "n_test_treatments": 12,
+          "n_test_treatment_harvest_means": 108,
+          "n_test_growth_intervals": 96,
+          "lai_rmse_log": 0.3380520056442064,
+          "growth_rmse_log_dry_mass": 0.28870262822514686,
+          "growth_rmse_dry_mass_g_head": 1.2721074893008206
+        },
+        "EXP2": {
+          "n_test_treatments": 12,
+          "n_test_treatment_harvest_means": 108,
+          "n_test_growth_intervals": 96,
+          "lai_rmse_log": 0.3252492599759927,
+          "growth_rmse_log_dry_mass": 0.2557603375572279,
+          "growth_rmse_dry_mass_g_head": 2.225557893299087
+        },
+        "EXP3": {
+          "n_test_treatments": 4,
+          "n_test_treatment_harvest_means": 32,
+          "n_test_growth_intervals": 28,
+          "lai_rmse_log": 0.3841134219409605,
+          "growth_rmse_log_dry_mass": 0.399307750945864,
+          "growth_rmse_dry_mass_g_head": 0.7645828568572077
+        },
+        "EXP4": {
+          "n_test_treatments": 12,
+          "n_test_treatment_harvest_means": 108,
+          "n_test_growth_intervals": 96,
+          "lai_rmse_log": 0.4144339816916561,
+          "growth_rmse_log_dry_mass": 0.22718610555530427,
+          "growth_rmse_dry_mass_g_head": 1.039686624457951
+        }
+      },
+      "claim_limit": "the four folds are sequential experimental batches with factor ranges partly confounded with experiment; they are not independent greenhouses, cultivars, or population replicates"
+    },
+    "transpiration": {
+      "n_team_day_balances": 216,
+      "n_teams": 6,
+      "effective_independent_units": 6,
+      "independent_unit_interpretation": "six clustered compartment trajectories in one shared season and cultivar; not biological or cultivar replicates",
+      "serial_dependence_data_weight": 0.16666666666666666,
+      "measurement_unit": "compartment_day_mean_humidity_flux_balance_kg_m-2_s-1",
+      "normalization_scale_mad_kg_m2_s": 1.6186570424828944e-06,
+      "normalized_rmse": 4.715717032399549,
+      "consistency_audit": {
+        "generator_mean_curve": "constant_one",
+        "constant_one_curve_only_normalized_rmse": 5.50626045540382,
+        "constant_one_with_refit_team_effects_normalized_rmse": 4.927799430617975,
+        "prior_curve_only_normalized_rmse": 5.506893778105459,
+        "diagnostic_regularized_curve_only_normalized_rmse": 5.494323444477481,
+        "diagnostic_curve_only_relative_nrmse_improvement_over_shaped_prior": 0.002282654094029477,
+        "prior_curve_with_refit_team_effects_normalized_rmse": 4.714420075601468,
+        "diagnostic_regularized_curve_with_joint_team_effects_normalized_rmse": 4.715717032399549,
+        "diagnostic_joint_relative_nrmse_improvement_over_shaped_prior": -0.00027510420736449756,
+        "diagnostic_max_abs_log_knot_update": 0.058171446171298935,
+        "diagnostic_max_abs_multiplier_change_fraction": 0.056511823865804445,
+        "evidence_grade": "failed_or_weak_consistency_audit_not_transpiration_identification",
+        "decision": "keep generator transpiration mean at one because the high residual, proxy actions, shared season, and calendar confounding do not justify an additional stage curve beyond biomass and canopy area"
+      },
+      "team_scale_multipliers": {
+        "CVA": 0.9190128669929541,
+        "DigitalCucumbers": 1.0379600288397737,
+        "Koala": 0.778800783177177,
+        "MondayLettuce": 0.7788007830714049,
+        "Reference": 0.876420658892562,
+        "VeggieMight": 1.2840254166877414
+      },
+      "optimizer_success": true,
+      "optimizer_message": "`ftol` termination condition is satisfied.",
+      "team_effects_at_bound": [
+        "Koala",
+        "MondayLettuce",
+        "VeggieMight"
+      ],
+      "prior_baseline_team_effects_at_bound": [
+        "Koala",
+        "MondayLettuce",
+        "VeggieMight"
+      ],
+      "biomass_role": "interpolated dry mass is a slow canopy covariate, never a 15-minute target",
+      "claim_limit": "the balance uses proxy ventilation and an Othilie-derived canopy-area curve; it is a weak prior consistency/update diagnostic, not a physiological transpiration calibration"
+    },
+    "coefficient_covariance": {
+      "lai_log_knots": [
+        [
+          0.004778230062127156,
+          0.00029013782108888687,
+          -0.00039604106966671166,
+          -0.00010588225039668147,
+          1.39655027521497e-05,
+          1.5254869559355475e-05
+        ],
+        [
+          0.0002901378210888865,
+          0.0013744899782087397,
+          0.00028836303474073294,
+          -7.696831975448016e-05,
+          -4.274704519312811e-05,
+          5.321622780694284e-06
+        ],
+        [
+          -0.000396041069666712,
+          0.00028836303474073284,
+          0.0014646565477564415,
+          0.000259315334534778,
+          -7.961659646841519e-05,
+          -4.231198585045377e-05
+        ],
+        [
+          -0.00010588225039668153,
+          -7.696831975448134e-05,
+          0.0002593153345347774,
+          0.0014223186528007066,
+          0.00027696332835697065,
+          -0.00015426834098982104
+        ],
+        [
+          1.3965502752149585e-05,
+          -4.2747045193128776e-05,
+          -7.961659646841629e-05,
+          0.00027696332835697087,
+          0.001354636746955025,
+          0.00011177411158858794
+        ],
+        [
+          1.5254869559355451e-05,
+          5.321622780693346e-06,
+          -4.231198585045448e-05,
+          -0.0001542683409898207,
+          0.00011177411158858855,
+          0.0018529759660991174
+        ]
+      ],
+      "photo_log_knots_and_resp": [
+        [
+          0.02492493953382337,
+          0.003721671567995578,
+          -0.0030515617997388645,
+          -0.003631560112031107,
+          -0.0017218615713560197,
+          0.0003351009710119742,
+          3.4926380701270236e-05
+        ],
+        [
+          0.0037216715679955366,
+          0.0058690339154042915,
+          0.0027483898584793704,
+          0.00031263921537685456,
+          -0.000697581764033545,
+          -0.0014612767281509218,
+          8.907542132679555e-05
+        ],
+        [
+          -0.003051561799738924,
+          0.0027483898584793804,
+          0.007822353177672207,
+          0.005378548539538404,
+          0.0014434764184436293,
+          -0.0023639227047836647,
+          0.00014899846726476685
+        ],
+        [
+          -0.0036315601120311147,
+          0.0003126392153769078,
+          0.005378548539538452,
+          0.012241767045918108,
+          0.0075893124949982,
+          0.0019377756496217389,
+          0.00022512373657544891
+        ],
+        [
+          -0.001721861571355993,
+          -0.0006975817640334942,
+          0.0014434764184436764,
+          0.00758931249499822,
+          0.020024830209677477,
+          0.02729870078369905,
+          0.00031905363249740164
+        ],
+        [
+          0.0003351009710120032,
+          -0.0014612767281509298,
+          -0.002363922704783683,
+          0.0019377756496217254,
+          0.02729870078369905,
+          0.0684176608717396,
+          0.00041547099450882954
+        ],
+        [
+          3.49263807012681e-05,
+          8.907542132679618e-05,
+          0.00014899846726476753,
+          0.00022512373657544802,
+          0.00031905363249739964,
+          0.0004154709945088306,
+          0.000903240572042874
+        ]
+      ],
+      "transpiration_log_knots_and_team_effects": [
+        [
+          0.47485275798038157,
+          0.07617988929266298,
+          -0.017674126931751754,
+          -0.009795628090343898,
+          0.0007122967635237979,
+          0.00328718470821563,
+          -0.00046652124968648347,
+          -0.002096088245761854,
+          -0.000894120596488468,
+          -0.012919170760034364,
+          -0.006300024361223081,
+          -0.020392219121432565
+        ],
+        [
+          0.07617988929266278,
+          0.3200966979029432,
+          0.10887346209622817,
+          0.01010327390324326,
+          0.0014400165521581956,
+          0.004903157864377792,
+          -0.008982110198539383,
+          -0.007593657577811382,
+          -0.014119265364956595,
+          -0.041007773849179044,
+          -0.012031741734994621,
+          -0.06934323550706549
+        ],
+        [
+          -0.01767412693175148,
+          0.10887346209622822,
+          0.3366921489191967,
+          0.09864775721828006,
+          0.01293886238675258,
+          -0.0012858322450037898,
+          -0.021928889658124267,
+          -0.013018763746546112,
+          -0.035151431787613055,
+          -0.07022983661366462,
+          -0.016394085633263566,
+          -0.09009961015579175
+        ],
+        [
+          -0.009795628090343967,
+          0.010103273903243282,
+          0.09864775721828019,
+          0.3033912937962927,
+          0.09159052849598404,
+          -0.010794246675638162,
+          -0.028117883844985123,
+          -0.01691458622197639,
+          -0.06639255846394371,
+          -0.09195224095394286,
+          -0.02710864000324219,
+          -0.06908595907658148
+        ],
+        [
+          0.0007122967635237748,
+          0.0014400165521583617,
+          0.01293886238675275,
+          0.09159052849598417,
+          0.294527605838758,
+          0.06235482758314118,
+          -0.02219981966451422,
+          -0.011420611185285723,
+          -0.08683392095906253,
+          -0.09811753170549543,
+          -0.04178102011081331,
+          -0.06134693291552442
+        ],
+        [
+          0.0032871847082156045,
+          0.004903157864377811,
+          -0.0012858322450037883,
+          -0.010794246675638174,
+          0.06235482758314112,
+          0.4312377416532802,
+          -0.01145936087836663,
+          -0.0051921470817073295,
+          -0.06339286956973858,
+          -0.07232405507382773,
+          -0.036096176298295285,
+          -0.0473646531788328
+        ],
+        [
+          -0.00046652124968646114,
+          -0.008982110198539301,
+          -0.021928889658124187,
+          -0.028117883844985102,
+          -0.022199819664514203,
+          -0.011459360878366584,
+          0.6536994183318312,
+          0.0023877944416819397,
+          0.011492644065824871,
+          0.01564820613170994,
+          0.005381021905335795,
+          0.012976649026346722
+        ],
+        [
+          -0.0020960882457621167,
+          -0.007593657577811411,
+          -0.01301876374654614,
+          -0.016914586221976446,
+          -0.011420611185285695,
+          -0.005192147081707247,
+          0.0023877944416818768,
+          0.5153025032731723,
+          0.006317249602390844,
+          0.00889886496773251,
+          0.002975001970082617,
+          0.007709980233444447
+        ],
+        [
+          -0.0008941205964884796,
+          -0.014119265364956602,
+          -0.03515143178761303,
+          -0.06639255846394365,
+          -0.08683392095906246,
+          -0.06339286956973839,
+          0.01149264406582498,
+          0.006317249602390666,
+          1.7798299137623037,
+          0.04760210131597564,
+          0.018453115298589763,
+          0.034788118761087054
+        ],
+        [
+          -0.01291917076003434,
+          -0.04100777384917892,
+          -0.07022983661366458,
+          -0.09195224095394292,
+          -0.09811753170549538,
+          -0.07232405507382761,
+          0.015648206131709943,
+          0.008898864967732388,
+          0.047602101315975545,
+          0.8944800404732894,
+          0.023179165380225665,
+          0.050931685118434294
+        ],
+        [
+          -0.0063000243612230744,
+          -0.012031741734994649,
+          -0.01639408563326365,
+          -0.027108640003242267,
+          -0.04178102011081331,
+          -0.03609617629829533,
+          0.005381021905335792,
+          0.0029750019700824854,
+          0.01845311529859032,
+          0.023179165380225682,
+          0.9009266260276431,
+          0.017460371808196606
+        ],
+        [
+          -0.02039221912143252,
+          -0.06934323550706546,
+          -0.09009961015579189,
+          -0.06908595907658159,
+          -0.061346932915524136,
+          -0.047364653178832455,
+          0.01297664902634667,
+          0.007709980233444533,
+          0.03478811876108665,
+          0.05093168511843395,
+          0.017460371808196543,
+          1.1761508339310176
+        ]
+      ]
+    }
+  },
+  "metadata": {
+    "crop_scope": "lettuce calibrated-simulation prior",
+    "othilie_cultivar": "Lactuca sativa cv. Batavia Othilie",
+    "koidra_cultivar": "Lugano lettuce",
+    "othilie_source_cycle_days": 29.0,
+    "simulation_stage_cycle_days": 29.0,
+    "reference_benchmark_horizon_days": 35.0,
+    "othilie_plant_density_m2": 25.0,
+    "othilie_photoperiod_hours": 16.0,
+    "othilie_co2_ppm": 1200.0,
+    "ppfd_per_watt_assumption": 4.57,
+    "source_doi": "10.3389/fpls.2020.592171",
+    "claim_limit": "calibrates a simulation prior; does not identify five independent cultivar traits",
+    "root_zone_temperature_limit": "Van Henten has no root-zone-temperature state; retained Othilie root-temperature effects are marginalized into the effective mean curves and residual model discrepancy",
+    "cycle_mapping_limit": "relative stage is s=clip(t/29 days, 0, 1), preserving the Othilie source clock without a silent 29-to-35-day stretch; in the 35-day benchmark, days 29-35 hold endpoint multipliers and are not fitted senescence or continued development",
+    "latent_spread_interpretation": "declared diagonal engineering stress spread for controlled simulation; not a posterior, cultivar-population, or biological covariance",
+    "latent_spread_provenance": {
+      "photo": "clipped local fit sensitivity from correlated destructive-harvest intervals",
+      "lai": "clipped dispersion of four experiment offsets confounded with treatment ranges",
+      "resp": "declared log-scale engineering spread of 0.05",
+      "yield": "fixed at zero spread because the multiplier is fixed to one",
+      "transpiration": "declared log-scale engineering spread of 0.15; Koidra compartment effects are not used as plant spread"
+    }
+  },
+  "calibration_fingerprint": "66db6affe2e3f438b65723975fecab4428a280b18c2321196a980388b91f7234"
+}

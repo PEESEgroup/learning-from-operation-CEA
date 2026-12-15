@@ -1,0 +1,24 @@
+# Normalize text line endings in the repository, check out native on each platform.
+* text=auto
+
+*.py    text diff=python
+*.md    text
+*.yaml  text
+*.yml   text
+*.json  text
+*.csv   text
+*.toml  text
+*.cff   text
+
+# Binary artwork and data — never diffed or line-ending converted.
+*.png   binary
+*.pdf   binary
+*.tiff  binary
+*.npz   binary
+*.npy   binary
+*.pt    binary
+*.pth   binary
+*.xlsx  binary
+
+# SVG is text, but treat it as binary for diffs: these are machine-generated.
+*.svg   -diff

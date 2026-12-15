@@ -1,0 +1,10 @@
+domain,evidence_type,split_or_unit,count,count_unit,permitted_role,claim_limit
+Othilie,measured destructive harvest,retained treatments,40,treatments,simulation-prior centre and grouped calibration audit,not closed-loop validation
+Othilie,measured destructive harvest,published severe-tip-burn exclusions,8,treatments,transparent treatment exclusion,complete treatments excluded
+Koidra,recorded greenhouse operation,predictor-training compartments,4,compartments,offline predictor training,actuation channels are proxies
+Koidra,recorded greenhouse operation,locked Reference transitions,2600,transitions,recorded prediction audit,one continuous record; not closed-loop validation
+controlled generator,same-generator simulation,training tasks,100,tasks,offline transition-task training,not measured cultivars
+controlled generator,same-generator simulation,validation tasks,10,tasks,checkpoint selection,disjoint generator draws
+controlled generator,same-generator simulation,unused prediction draws,20,draws,held-out prediction and response probes,not external validation
+controlled generator,same-generator simulation,35-day controller runs,105,runs,"closed-loop value, resource and safety comparison",fixed design
+controlled generator,synthetic climatology sensitivity,seasonal controller runs,84,runs,same-generator seasonal sensitivity,not measured seasonal trials

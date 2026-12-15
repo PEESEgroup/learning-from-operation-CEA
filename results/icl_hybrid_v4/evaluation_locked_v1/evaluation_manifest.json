@@ -1,0 +1,53 @@
+{
+  "checkpoint_path": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\icl_surrogate.pt",
+  "checkpoint_sha256": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+  "config_path": "C:\\cea-icl-mpc\\configs\\experiment_hybrid_v4_training.yaml",
+  "evaluation_identity": {
+    "biological_calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+    "biological_calibration_path": "C:\\cea-icl-mpc\\results\\calibration\\lettuce_biology_v3\\calibration.json",
+    "data_source": "synthetic_van_henten",
+    "distribution": "iid_held_out",
+    "eval_team": null,
+    "evaluation_policies": [
+      "thermostat",
+      "det_mpc",
+      "robust_mpc",
+      "exploration"
+    ],
+    "evaluation_unit": "synthetic_parameter_draw",
+    "evaluation_weather_seeds": [
+      20101,
+      20102,
+      20103,
+      20104,
+      20105,
+      20106,
+      20107,
+      20108,
+      20109,
+      20110,
+      20111,
+      20112,
+      20113,
+      20114,
+      20115,
+      20116,
+      20117,
+      20118,
+      20119,
+      20120
+    ],
+    "reserved_training_regimes": 100,
+    "reserved_validation_regimes": 10,
+    "stage_consistent_initialization": "thermostat_warmup_from_seedling_v1",
+    "synthetic_theta_scale": 1.0,
+    "synthetic_theta_shift": 0.0
+  },
+  "output_sha256": {
+    "adaptation_curve.npz": "d867eec5e7a6d3651bbaf71167640afb72424687ac7f2a676f617179bb938f6b",
+    "evolution_capture.png": "bd7fe1682667f08562d7688ff769ee4943730ed4d32b116ba4654bb4c2adceaa",
+    "metrics.json": "f988cc625123ca37cf8076e95d35718ff7410fbc09937209c39b900e67ff0d70"
+  },
+  "schema_version": 1,
+  "status": "completed"
+}

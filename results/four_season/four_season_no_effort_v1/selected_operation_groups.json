@@ -1,0 +1,31 @@
+{
+  "selection_rule": "post_hoc_top_2_seasons_by_mean_paired_profit_difference_icmpc_default_minus_robust_mpc; all four seasons remain in runs.csv and summary.csv",
+  "proposed": "icmpc_default",
+  "comparator": "robust_mpc",
+  "ranked_seasons": [
+    {
+      "season": "winter",
+      "paired_cells": 3,
+      "mean_profit_difference": 0.013455476000546085
+    },
+    {
+      "season": "spring",
+      "paired_cells": 3,
+      "mean_profit_difference": 0.002857176635280586
+    },
+    {
+      "season": "summer",
+      "paired_cells": 3,
+      "mean_profit_difference": -0.005803375319495411
+    },
+    {
+      "season": "autumn",
+      "paired_cells": 3,
+      "mean_profit_difference": -0.04520745807921737
+    }
+  ],
+  "selected_seasons": [
+    "winter",
+    "spring"
+  ]
+}

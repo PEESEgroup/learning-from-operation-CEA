@@ -1,0 +1,7 @@
+# PID baseline (ubiquitous CEA controller) for comparison.
+model: {kind: van_henten, dt_seconds: 900, biological_evolution: true, regime_seed: 0,
+        biological_calibration_path: results/calibration/lettuce_biology_v3/calibration.json}
+controller: {kind: pid, horizon: 15, forecast_window: 64}
+transformer: {d_model: 128, n_layers: 6, n_heads: 4}
+run: {seed: 0, horizon_days: 35, out_dir: results, tag: pid_baseline,
+      regime_split: eval, regime_idx: 0}

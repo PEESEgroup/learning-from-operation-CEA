@@ -1,0 +1,9 @@
+# PID under measured Koidra outdoor weather.  All settings except
+# model.weather_source and run.tag match ../baseline_pid.yaml.
+model: {kind: van_henten, dt_seconds: 900, biological_evolution: true, regime_seed: 0,
+        weather_source: koidra_lettuce_2022_1,
+        biological_calibration_path: results/calibration/lettuce_biology_v3/calibration.json}
+controller: {kind: pid, horizon: 15, forecast_window: 64}
+transformer: {d_model: 128, n_layers: 6, n_heads: 4}
+run: {seed: 0, horizon_days: 35, out_dir: results,
+      tag: pid_koidra_weather, regime_split: eval, regime_idx: 0}

@@ -1,0 +1,70 @@
+# Koidra AGC2022.1 climate-prediction protocol.
+#
+# The raw data stays outside git. The loader auto-discovers:
+# ../../CEA project/Data_and_Documents-20260701T215200Z-3-001/Data_and_Documents/
+#   from_CEA_open_dataset/GH_Lettuce/Koidra.AGC2022.1
+# You can override it with CEA_KOIDRA_LETTUCE_ROOT or model.data_root below.
+# The measured checkpoint predicts [C,T,H] from ten climate/action/weather
+# inputs. Sparse destructive biomass is audit metadata only. This config is for
+# train_surrogate.py and evaluate_surrogate.py; its checkpoint cannot drive the
+# four-state [W,C,T,H] MPC in run_experiment.py.
+model:
+  kind: van_henten
+  dt_seconds: 900
+  transpiration: van_henten
+  biological_evolution: true
+  regime_seed: 0
+  weather_source: koidra_lettuce_2022_1
+  data_root: ""
+controller:
+  kind: in_context_mpc
+  # This checkpoint is prediction-only: the runner still rejects its 3-state
+  # climate contract for the 4-state lettuce MPC.
+  surrogate_mode: physics_residual
+  horizon: 15
+  n_context: 128
+  forecaster: perfect
+  forecast_noise_std: 0.0
+  forecast_window: 64
+  objective: profit
+  energy_scope: [grid_cost, co2_cost, crop_revenue]
+  surrogate_checkpoint: results/icl/koidra_hybrid_v2/icl_surrogate.pt
+  r_effort: 0.0
+  slack_penalty: 1000.0
+transformer:
+  d_model: 128
+  n_layers: 6
+  n_heads: 4
+  d_ff: 512
+  dropout: 0.0
+  max_context_pairs: 128
+  lr: 0.0001
+  train_steps: 1500
+  # Team-disjoint protocol: 250 of 261 eligible overlapping windows from
+  # DigitalCucumbers/Koala/MondayLettuce/VeggieMight train the model; 13
+  # non-overlapping CVA windows select the checkpoint; Reference is test-only.
+  n_train_regimes: 250
+  n_pairs_per_task: 200
+  data_source: koidra
+  target_representation: physics_residual_v1
+  validation_fraction: 0.05
+  koidra_validation_team: CVA
+  koidra_eval_team: Reference
+  # Optimizer seeds share the same four-team training set and CVA validation
+  # set. Reference is not loaded during this locked rerun and is opened only
+  # after seed selection. Earlier project iterations did inspect Reference, so
+  # the final score is a leakage-controlled re-evaluation, not pristine proof.
+  training_seeds: [0, 1, 2]
+  # Logged future actions/weather supervise a leak-free recursive climate
+  # rollout. No future measured state is assimilated after the origin.
+  rollout_steps: 15
+  rollout_loss_weight: 1.0
+  action_sensitivity_loss_weight: 0.0
+  action_probe_fraction: 0.0
+run:
+  seed: 0
+  horizon_days: 35
+  out_dir: results
+  tag: icmpc_koidra_weather
+  regime_split: eval
+  regime_idx: 0

@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "panel": "ablation",
+      "arm": "Full objective",
+      "net_value_mean": 5.999862623405322,
+      "dry_mass_mean": 316.50616338359083,
+      "paired_vs_zero_context": 0.1534125968377092,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "ablation",
+      "arm": "No rollout loss",
+      "net_value_mean": 5.901172806796373,
+      "dry_mass_mean": 310.4818384649654,
+      "paired_vs_zero_context": 0.05472278022875905,
+      "regimes_above_zero_context": 4
+    },
+    {
+      "panel": "ablation",
+      "arm": "Zero context",
+      "net_value_mean": 5.846450026567614,
+      "dry_mass_mean": 305.7848879691686,
+      "paired_vs_zero_context": 0.0,
+      "regimes_above_zero_context": 0
+    },
+    {
+      "panel": "capacity",
+      "arm": "K=0",
+      "net_value_mean": 5.846450026567614,
+      "dry_mass_mean": 305.7848879691686,
+      "paired_vs_zero_context": 0.0,
+      "regimes_above_zero_context": 0
+    },
+    {
+      "panel": "capacity",
+      "arm": "K=32",
+      "net_value_mean": 6.005257556890923,
+      "dry_mass_mean": 317.1195733210967,
+      "paired_vs_zero_context": 0.15880753032330971,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "capacity",
+      "arm": "K=64",
+      "net_value_mean": 6.001724117987585,
+      "dry_mass_mean": 316.7739409965257,
+      "paired_vs_zero_context": 0.15527409141997203,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "capacity",
+      "arm": "K=128",
+      "net_value_mean": 5.999862623405322,
+      "dry_mass_mean": 316.50616338359083,
+      "paired_vs_zero_context": 0.1534125968377092,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "mismatch",
+      "arm": "None",
+      "net_value_mean": 5.999862623405322,
+      "dry_mass_mean": 316.50616338359083,
+      "paired_vs_zero_context": 0.1534125968377092,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "mismatch",
+      "arm": "Ventilation heat removal",
+      "net_value_mean": 5.932363734704931,
+      "dry_mass_mean": 314.58455673996525,
+      "paired_vs_zero_context": 0.09065554402216218,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "mismatch",
+      "arm": "Envelope heat loss",
+      "net_value_mean": 5.869878013481881,
+      "dry_mass_mean": 316.98899275846975,
+      "paired_vs_zero_context": 0.13582056590983277,
+      "regimes_above_zero_context": 5
+    },
+    {
+      "panel": "mismatch",
+      "arm": "Canopy transpiration",
+      "net_value_mean": 5.96828012533961,
+      "dry_mass_mean": 315.6797697099787,
+      "paired_vs_zero_context": 0.12808268870964223,
+      "regimes_above_zero_context": 5
+    }
+  ],
+  "reference": {
+    "zero_context_net_value": 5.846450026567614,
+    "online_ridge_net_value": 5.9263454386957255,
+    "unperturbed_paired_effect": 0.1534125968377092
+  }
+}

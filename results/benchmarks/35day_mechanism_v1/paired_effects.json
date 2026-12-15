@@ -1,0 +1,908 @@
+{
+  "icmpc_jacobian_only": {
+    "co2_kg": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.007162967671550362,
+      "descriptive_crossed_range_low": -0.0032368191406677276,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.001551367019606579,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.011674588713557199,
+        "1": -0.0011121829555339098,
+        "2": -0.004625232341266623,
+        "3": -0.00291072403263574,
+        "4": 0.0047303857139119705
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.001728391836849763,
+        "1": 0.0014265410343620832,
+        "2": 0.001499168187607891
+      }
+    },
+    "fallback_rate": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "heating_kwh": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.029574534713582068,
+      "descriptive_crossed_range_low": -0.08839337659371935,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.02321301160157508,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.03592955362289393,
+        "1": 0.039391123442269325,
+        "2": -0.011191380479225188,
+        "3": -0.14847615092932406,
+        "4": 0.04014090358129844
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.023568243072196536,
+        "1": -0.020653808563433528,
+        "2": -0.025416983169095176
+      }
+    },
+    "mean_RH": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0384055888460864,
+      "descriptive_crossed_range_low": -0.0016736627222274094,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.015689548269879575,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.036570591317939716,
+        "1": 0.023870624326330397,
+        "2": 0.025554130851200323,
+        "3": -0.005741075212450634,
+        "4": -0.0018065299336219216
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.021637526135631902,
+        "1": -0.00033669503650628484,
+        "2": 0.02576781371051311
+      }
+    },
+    "mean_T": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.01186573751084185,
+      "descriptive_crossed_range_low": -0.019294907329004355,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.003206449820422108,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.018470129945914238,
+        "1": 0.016416674787270935,
+        "2": 0.010643117308807959,
+        "3": -0.02983101461432665,
+        "4": 0.005209103362051455
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.0024471957639196516,
+        "1": -0.004239268658201923,
+        "2": -0.0029328850391447505
+      }
+    },
+    "profit": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.025885964565352044,
+      "descriptive_crossed_range_low": -0.01054794231903043,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.00531899663603923,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.04344855652051768,
+        "1": -0.00646606912156263,
+        "2": -0.016205315321313307,
+        "3": -0.0063557289971131565,
+        "4": 0.012173540099667571
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.00654285089772273,
+        "1": 0.003247988796949386,
+        "2": 0.006166150213445576
+      }
+    },
+    "resource_cost": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0028812171359489398,
+      "descriptive_crossed_range_low": -0.0027158575133507203,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.00012092470302464224,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.004081977663876524,
+        "1": 0.0004333642405684272,
+        "2": -0.0021984325410844274,
+        "3": -0.004616668903948924,
+        "4": 0.0029043830557116124
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.00018715453484574596,
+        "1": 0.00012700117067563355,
+        "2": 4.861840355254721e-05
+      }
+    },
+    "solver_nonoptimal": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_CO2": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 2.1573412698412615,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.8591269841269841,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 3.402777777777778,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.8928571428571428
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.8630952380952381,
+        "1": 0.9226190476190477,
+        "2": 0.7916666666666666
+      }
+    },
+    "viol_RH": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_T": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.007936507936507938,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0019841269841269845,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.009920634920634922,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.005952380952380954,
+        "2": 0.0
+      }
+    },
+    "yield": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 1.7674098865959185,
+      "descriptive_crossed_range_low": -0.8099164172364127,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.3399950836914589,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 2.9706583865245952,
+        "1": -0.3770440550621667,
+        "2": -1.1502342413998576,
+        "3": -0.6857748688164141,
+        "4": 0.9423701972111379
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.42062533953547926,
+        "1": 0.2109368729765265,
+        "2": 0.3884230385623709
+      }
+    }
+  },
+  "icmpc_no_context": {
+    "co2_kg": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.011484113082447189,
+      "descriptive_crossed_range_low": -0.031336873237899715,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.02127749741043831,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.008128426897877628,
+        "1": -0.024861791390246617,
+        "2": -0.02763417272875583,
+        "3": -0.03758960270695503,
+        "4": -0.008173493328356448
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.02201475946486573,
+        "1": -0.021075823634648216,
+        "2": -0.020741909131800983
+      }
+    },
+    "fallback_rate": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "heating_kwh": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.22553260434447822,
+      "descriptive_crossed_range_low": -0.045537266303084134,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.09442999589550496,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.1797769957511465,
+        "1": 0.1623336530172684,
+        "2": -0.013294780322669434,
+        "3": -0.1539490282818079,
+        "4": 0.29728313931358724
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.09990779731924135,
+        "1": 0.1048532986488496,
+        "2": 0.07852889171842392
+      }
+    },
+    "mean_RH": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.12622740253996198,
+      "descriptive_crossed_range_low": -0.23832689387698605,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.1858174855895688,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.24979195392879205,
+        "1": -0.1505409763058528,
+        "2": -0.08120670777764379,
+        "3": -0.21057187687452958,
+        "4": -0.23697591306102575
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.17848456697306858,
+        "1": -0.20216281488784488,
+        "2": -0.1768050749077929
+      }
+    },
+    "mean_T": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.047339188365477965,
+      "descriptive_crossed_range_low": -0.004387412861682568,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.024565967981654897,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.02772851600965846,
+        "1": 0.046864648712597066,
+        "2": 0.02191790120874515,
+        "3": -0.02965235665807538,
+        "4": 0.0559711306353492
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.027222801440175103,
+        "1": 0.025206278663517878,
+        "2": 0.02126882384127171
+      }
+    },
+    "profit": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.07362782668551482,
+      "descriptive_crossed_range_low": -0.13354132548671,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.10433333780890013,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.05512214598131789,
+        "1": -0.12167652610780462,
+        "2": -0.11861473737935195,
+        "3": -0.14944568057342109,
+        "4": -0.07680759900260507
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.11070705648175619,
+        "1": -0.10144293855697661,
+        "2": -0.10085001838796756
+      }
+    },
+    "resource_cost": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.00023094617024176737,
+      "descriptive_crossed_range_low": -0.014230330959975243,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.006777879206212341,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0006957628257625211,
+        "1": -0.006731005075926981,
+        "2": -0.011910271224251737,
+        "3": -0.0193069079234444,
+        "4": 0.0033630253667988885
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.006962306728527023,
+        "1": -0.006454899519438584,
+        "2": -0.006916431370671416
+      }
+    },
+    "solver_nonoptimal": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_CO2": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 2.043650793650794,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.8075396825396826,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 3.1547619047619047,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.8829365079365079
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.8095238095238095,
+        "1": 0.8452380952380952,
+        "2": 0.7678571428571428
+      }
+    },
+    "viol_RH": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_T": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.007936507936507938,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0019841269841269845,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.009920634920634922,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.005952380952380954,
+        "2": 0.0
+      }
+    },
+    "yield": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -4.647104147975851,
+      "descriptive_crossed_range_low": -9.234020419826932,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -6.944451063444535,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -3.4016489472222324,
+        "1": -8.025470698983213,
+        "2": -8.157813037725228,
+        "3": -10.54703678105409,
+        "4": -4.590285852237912
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -7.354335200642697,
+        "1": -6.743614879775999,
+        "2": -6.73540310991491
+      }
+    }
+  },
+  "icmpc_offset_only": {
+    "co2_kg": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.015170947089222864,
+      "descriptive_crossed_range_low": -0.0277131210008855,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.021052009806400637,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.013160235399840495,
+        "1": -0.02273999423093283,
+        "2": -0.022410315470960285,
+        "3": -0.032713609351802564,
+        "4": -0.014235894578467004
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.022078275104219135,
+        "1": -0.020667590628440903,
+        "2": -0.02041016368654187
+      }
+    },
+    "fallback_rate": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "heating_kwh": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.21384806921997968,
+      "descriptive_crossed_range_low": 0.027521259915023202,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.12078171326605064,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.2330340742739961,
+        "1": 0.11475321963162581,
+        "2": 0.011446127648949775,
+        "3": 0.00046565581554129193,
+        "4": 0.2442094889601402
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.1157193229615956,
+        "1": 0.13905805760996515,
+        "2": 0.10756775922659116
+      }
+    },
+    "mean_RH": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.13694563435226617,
+      "descriptive_crossed_range_low": -0.23036075768733327,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.1886040705045038,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.23393694528783726,
+        "1": -0.16837350939801374,
+        "2": -0.10210715706325857,
+        "3": -0.20767531091081062,
+        "4": -0.23092742986259887
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.1758435100407354,
+        "1": -0.20773993056834855,
+        "2": -0.18222877090442752
+      }
+    },
+    "mean_T": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.044281066207215385,
+      "descriptive_crossed_range_low": 0.010750531090360256,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.02786170621291054,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.04325281966805209,
+        "1": 0.0290091333704036,
+        "2": 0.015018002564094838,
+        "3": -0.0006024068113005635,
+        "4": 0.05263098227330273
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.028485566210951063,
+        "1": 0.031046952050547104,
+        "2": 0.024052600377233446
+      }
+    },
+    "profit": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.07803178459528619,
+      "descriptive_crossed_range_low": -0.12145991607611026,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.10042450190508526,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.06034311145055445,
+        "1": -0.10997211831382299,
+        "2": -0.09941558522644378,
+        "3": -0.13463007474276445,
+        "4": -0.09776161979184057
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.10634519147372253,
+        "1": -0.09978374696462318,
+        "2": -0.09514456727691005
+      }
+    },
+    "resource_cost": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -0.0016240570927726831,
+      "descriptive_crossed_range_low": -0.010739020368969098,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -0.006080774153425006,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -0.00020013993002865327,
+        "1": -0.006927538976210086,
+        "2": -0.009150674019747044,
+        "3": -0.013729071035812298,
+        "4": -0.00039644680532694804
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -0.0066275318208682595,
+        "1": -0.005501520866980236,
+        "2": -0.006113269772426521
+      }
+    },
+    "solver_nonoptimal": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_CO2": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_RH": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "viol_T": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": 0.0,
+      "descriptive_crossed_range_low": 0.0,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": 0.0,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0
+      }
+    },
+    "yield": {
+      "crossed_design_available": true,
+      "descriptive_crossed_range_high": -5.057126570876149,
+      "descriptive_crossed_range_low": -8.234984305794807,
+      "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+      "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+      "mean_difference_vs_reference": -6.656579753656926,
+      "n_cells": 15,
+      "n_regimes": 5,
+      "n_weather_seeds": 3,
+      "regime_mean_differences": {
+        "0": -3.783953211286454,
+        "1": -7.306228580627059,
+        "2": -6.7853912028869745,
+        "3": -9.272446611161095,
+        "4": -6.134879162323045
+      },
+      "resampling_draws": 10000,
+      "resampling_seed": 20260712,
+      "weather_seed_mean_differences": {
+        "0": -7.060795205911939,
+        "1": -6.5803292394752475,
+        "2": -6.328614815583592
+      }
+    }
+  }
+}

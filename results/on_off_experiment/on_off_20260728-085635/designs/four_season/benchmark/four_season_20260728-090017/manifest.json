@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "started_at": "2026-07-28T09:00:17-0400",
+  "protocol": "four_named_synthetic_seasons_trace_complete",
+  "evidence_scope": "controlled simulation sensitivity across assumed seasonal climatologies; not measured four-season greenhouse validation",
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "weather_seeds": [
+    0,
+    1,
+    2
+  ],
+  "regime_idxs": [
+    3
+  ],
+  "batch_id": "four_season_20260728-090017",
+  "full_design": {
+    "batch_id": "four_season_20260728-090017",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_seeds": [
+      0,
+      1,
+      2
+    ],
+    "regime_idxs": [
+      3
+    ],
+    "labels": [
+      "onoff_value_four_season",
+      "onoff_safe_four_season"
+    ],
+    "horizon_days": 35.0,
+    "dt_seconds": 900,
+    "config_sha256": {
+      "configs/on_off/onoff_value_four_season.yaml": "89952150dfb62cee105f54b2583fa1ec205f441000b4fb06af4d0bde1fc58c69",
+      "configs/on_off/onoff_safe_four_season.yaml": "28f4439e7e93c417f7fd694b923b198dd47e8a81b55ff98a94719f3721dc910d"
+    },
+    "proposed": "onoff_value_four_season",
+    "operation_comparator": "onoff_safe_four_season"
+  },
+  "full_design_sha256": "f280ab925c005b1d2bb47cceaece3fcb9bf686fdec85b28cca93fe0e488ca53e",
+  "partition_identity_sha256": "2f0a7beac15f7f2d6bba975e3b9095bedc3b34f3a28a4489e585ed8297f0baac",
+  "horizon_days": 35.0,
+  "dt_seconds": 900,
+  "expected_rows": 24,
+  "labels": [
+    "onoff_value_four_season",
+    "onoff_safe_four_season"
+  ],
+  "config_sha256": {
+    "configs/on_off/onoff_value_four_season.yaml": "89952150dfb62cee105f54b2583fa1ec205f441000b4fb06af4d0bde1fc58c69",
+    "configs/on_off/onoff_safe_four_season.yaml": "28f4439e7e93c417f7fd694b923b198dd47e8a81b55ff98a94719f3721dc910d"
+  },
+  "weather_assumptions": {
+    "spring": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 12.0,
+      "peak_shortwave_radiation_W_m2": 600.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    },
+    "summer": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 18.0,
+      "peak_shortwave_radiation_W_m2": 850.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    },
+    "autumn": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 8.0,
+      "peak_shortwave_radiation_W_m2": 400.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    },
+    "winter": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 5.0,
+      "peak_shortwave_radiation_W_m2": 350.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    }
+  },
+  "runtime_versions": {
+    "python": "3.11.7",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "torch": "2.13.0+cu126",
+    "gurobipy": "13.0.2",
+    "scipy": "1.17.1"
+  },
+  "git": {
+    "commit": "cec07af074dde279346859558ccce3640360afb3",
+    "dirty": true
+  },
+  "source_fingerprint_sha256": "a22d7639bcfef8e07e54a1d62b4585148dbbb7b9db1a6231e745f51cc0ce4808",
+  "checkpoint_sha256": {},
+  "calibration_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6"
+  },
+  "artifact_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6"
+  },
+  "completed_at": "2026-07-28T09:00:53-0400",
+  "observed_rows": 24,
+  "selected_operation_groups": {
+    "selection_rule": "post_hoc_top_2_seasons_by_mean_paired_profit_difference_onoff_value_four_season_minus_onoff_safe_four_season; all four seasons remain in runs.csv and summary.csv",
+    "proposed": "onoff_value_four_season",
+    "comparator": "onoff_safe_four_season",
+    "ranked_seasons": [
+      {
+        "season": "autumn",
+        "paired_cells": 3,
+        "mean_profit_difference": 1.6044110186634135
+      },
+      {
+        "season": "winter",
+        "paired_cells": 3,
+        "mean_profit_difference": 1.2765373387363101
+      },
+      {
+        "season": "spring",
+        "paired_cells": 3,
+        "mean_profit_difference": 1.0836662835511628
+      },
+      {
+        "season": "summer",
+        "paired_cells": 3,
+        "mean_profit_difference": 0.7878313945690891
+      }
+    ],
+    "selected_seasons": [
+      "autumn",
+      "winter"
+    ]
+  }
+}

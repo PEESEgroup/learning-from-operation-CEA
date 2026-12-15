@@ -1,0 +1,106 @@
+metric,display_label,seed,regime_idx,relative_change_adaptive_minus_zero_percent,adaptive_value,zero_context_value,n_paired_cells,interpretation
+profit,Net value,0,0,-0.3599625596274969,8.762026871869821,8.793680830472663,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,0,1,0.628387907436277,9.891007911587144,9.8292421425706,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,0,2,0.44224935747221517,10.17771595622678,10.132903256680828,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,0,3,0.8435117779212884,10.296326505241131,10.210202246740293,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,0,4,0.7983998979670259,9.233576223875524,9.160439285963063,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,1,0,-0.42080454674965595,8.732529625694353,8.769431793405111,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,1,1,0.7821739823703303,9.82348005595858,9.747239683157645,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,1,2,0.712317026859753,10.10621491422975,10.034735782649548,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,1,3,0.9432258139783072,10.218535347589192,10.123052106953928,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,1,4,0.5913761022094223,9.180976151219252,9.12700124699616,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,2,0,-0.25374107415388375,8.80024285750414,8.822629492346637,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,2,1,0.627409072771981,9.91042237694256,9.848631171429163,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,2,2,0.44682943127417946,10.187310252180076,10.141992843238764,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,2,3,0.6107994634352919,10.301489134703475,10.238949684966292,15,fixed-cell descriptive comparison; not population inference
+profit,Net value,2,4,0.5869595307598736,9.249047665669694,9.195076289030588,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,0,0,-0.5606432285307441,511.51539762161855,514.3993427040957,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,0,1,0.7128085341143223,586.6878442291161,582.535481602013,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,0,2,0.5511269064685832,605.6108668826053,602.2914765002455,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,0,3,1.0679307175122925,612.4262343978137,605.9550542392742,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,0,4,0.7879978932196257,542.9264999257849,538.6816994827016,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,1,0,-0.6637767782014676,510.9779602820304,514.3923774322642,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,1,1,0.9079114581340638,583.4105666054843,578.1613732512311,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,1,2,0.8713776898540051,602.1355929993042,596.9340429261026,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,1,3,1.1987319644048857,608.4572395499018,601.249865229455,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,1,4,0.5497716153566385,540.8608202403534,537.9035790447778,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,2,0,-0.4229404078946107,514.3158479644609,516.5003365948321,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,2,1,0.7051771054732079,588.131772195516,584.0134431018757,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,2,2,0.5601584656866864,606.3946626800803,603.016812952811,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,2,3,0.7789328581656634,612.7211961923302,607.9853981532651,15,fixed-cell descriptive comparison; not population inference
+yield,Dry biomass,2,4,0.5738571185547225,544.1846860788163,541.0796619218261,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,0,0,-1.1715906316390807,1.2222194900760768,1.236708652792868,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,0,1,0.36180132654002023,1.2959975960787145,1.2913255630616072,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,0,2,0.6364318765756009,1.3120579138949064,1.303760367323103,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,0,3,1.3551407478124968,1.3024932451238878,1.285078621088096,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,0,4,-0.4148004727998609,1.253247774937036,1.2584679057601638,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,1,0,-1.406079984462812,1.2431177388181334,1.260846245511116,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,1,1,0.5943734760481338,1.3110890097291683,1.3033422888620536,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,1,2,0.8923864254244575,1.327954573759118,1.316208904168094,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,1,3,1.5293429732910966,1.3167804852092373,1.296945736717352,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,1,4,-0.5204590858655727,1.2727969726264043,1.2794560177202834,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,2,0,-1.0121981031345024,1.2288107099272343,1.2413758931706769,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,2,1,0.31661862479307806,1.2996859781856969,1.295583918200849,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,2,2,0.6681731578280068,1.315004350701208,1.306276164006213,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,2,3,1.0267805372855623,1.3020500043738088,1.2888166854859502,15,fixed-cell descriptive comparison; not population inference
+resource_cost,Historical resource cost,2,4,-0.33996164639266957,1.257907311591368,1.262198301718631,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,0,0,-1.0728991747557381,1.1592055956355645,1.1717775877040135,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,0,1,1.5717793824752535,1.296306872998337,1.276247084455425,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,0,2,1.2849138201388561,1.317938043928158,1.3012185074951483,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,0,3,1.9427214935408925,1.3028785520096655,1.2780496075849967,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,0,4,1.0341480047247313,1.2238980202407033,1.2113706547844292,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,1,0,-1.6380119981777015,1.172172426023744,1.191692492024488,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,1,1,1.8653482493098354,1.2962651424180782,1.272528062482583,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,1,2,1.756834206654316,1.3193072564778794,1.2965293847473138,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,1,3,2.530444827009929,1.3073496771176945,1.2750843706212958,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,1,4,1.0138681952602762,1.2345973505947443,1.222205794761034,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,2,0,-0.9282993455912039,1.173439704075691,1.1844348046158948,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,2,1,1.6932156347267033,1.3064656470798692,1.284712690935629,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,2,2,1.260465052448959,1.3229500939497216,1.3064823406296675,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,2,3,1.448257345962044,1.307732236021329,1.28906328234073,15,fixed-cell descriptive comparison; not population inference
+co2_kg,CO$_2$ use,2,4,0.772701666888764,1.2313380571779204,1.2218964429952417,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,0,0,-1.236824499809508,32.16767891116086,32.57051907074294,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,0,1,-0.4968978271434925,32.876146518784545,33.04032316668097,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,0,2,0.16841777980772277,33.181274516407626,33.125485309498835,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,0,3,0.933648008728084,33.03955613647548,32.733936391180904,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,0,4,-1.3981236412530407,32.336421978825044,32.794935728377226,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,1,0,-1.253404614193816,32.84362729169566,33.26051613564451,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,1,1,-0.28910249358883733,33.5370800487129,33.63431769988486,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,1,2,0.28237111336214227,33.851510325389725,33.75619258854877,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,1,3,0.8252212709332039,33.58239811110236,33.307537229064124,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,1,4,-1.5484976423077417,32.99501685811964,33.51398004902224,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,2,0,-1.0683020832069992,32.194489685714885,32.542138024146944,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,2,1,-0.665892995305191,32.85084892441616,33.07106684198967,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,2,2,0.2391554005087528,33.21808010683836,33.13882681285018,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,2,3,0.7214724944452804,32.93099148052702,32.69510528883813,15,fixed-cell descriptive comparison; not population inference
+heating_kwh,Delivered thermal heat,2,4,-1.1023295447114463,32.40355763677355,32.76473296853148,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,0,0,0.5178115419857431,441.26374091661194,438.9905969374378,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,0,1,-0.8456786457648072,452.58407283771976,456.44412331847246,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,0,2,-0.7244779957786404,459.5139124124242,462.8672840349154,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,0,3,-0.8581198963616233,470.0562715175239,474.1248310261502,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,0,4,-0.2436306104086629,443.60436159461057,444.6877570916255,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,1,0,0.9904590581863694,435.92388708150673,431.6485845760401,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,1,1,-0.9399043027197981,450.07039649093616,454.3407648891392,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,1,2,-0.8701690885961226,456.40285084674673,460.4091892930307,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,1,3,-1.2988462742475382,465.4127737969566,471.53731869248065,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,1,4,-0.45943847928538256,438.0868142798166,440.1088436583209,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,2,0,0.5100941382438074,438.2976357269105,436.0732516318871,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,2,1,-0.9715874585011055,450.17010092080994,454.5868093484397,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,2,2,-0.691589344765048,458.36548593429114,461.55756890076543,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,2,3,-0.6597693300081244,468.5371969238027,471.64899232042524,15,fixed-cell descriptive comparison; not population inference
+yield_per_co2,Biomass / CO$_2$,2,4,-0.19731985452898657,441.9458027034611,442.81957364199735,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,0,0,0.8212497572296498,7.168947102393557,7.110551713707049,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,0,1,0.26562554415388023,7.631964705424036,7.611745963788112,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,0,2,-0.19295449518871627,7.757063044582953,7.7720595829169365,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,0,3,-0.504788376905545,7.905090136772101,7.945196565557333,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,0,4,1.2182536928447059,7.367718027139066,7.279040843262348,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,1,0,0.9993267714255486,7.024700358629434,6.955195230684293,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,1,1,0.18669086533643628,7.492611091284959,7.478649136496558,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,1,2,-0.1784766967503625,7.6103619159362506,7.6239689238327815,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,1,3,-0.5772884391332864,7.76024209226146,7.805301193692177,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,1,4,1.1176521100300234,7.213229092047882,7.133501363539265,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,2,0,0.7662126185717836,7.1615935525376875,7.107137766154134,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,2,1,0.3098095332951079,7.6252437460139895,7.601692976481027,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,2,2,-0.21987458360529366,7.746978363035707,7.764049534620863,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,2,3,-0.4117532713979172,7.911746169577981,7.944457734193347,15,fixed-cell descriptive comparison; not population inference
+profit_per_resource,Net value / resource cost,2,4,0.9300831029822606,7.352725896766434,7.284969625224828,15,fixed-cell descriptive comparison; not population inference

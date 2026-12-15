@@ -1,0 +1,37 @@
+# Deterministic MPC with a trained sensor-only LSTM weather forecast.
+model:
+  kind: van_henten
+  dt_seconds: 900
+  transpiration: van_henten
+  biological_evolution: true
+  regime_seed: 0
+  weather_source: koidra_lettuce_2022_1
+  data_root: ""
+controller:
+  kind: det_mpc
+  horizon: 15
+  forecaster: lstm
+  forecast_window: 64
+  forecaster_checkpoint: results/lstm/koidra_weather.pt
+  lstm_hidden: 64
+  lstm_layers: 2
+  objective: profit
+  energy_scope: [grid_cost, co2_cost, crop_revenue]
+  r_effort: 0.0
+  slack_penalty: 1000.0
+transformer:
+  d_model: 128
+  n_layers: 6
+  n_heads: 4
+  d_ff: 512
+  dropout: 0.0
+  max_context_pairs: 128
+  n_train_regimes: 100
+  n_pairs_per_task: 200
+run:
+  seed: 0
+  horizon_days: 35
+  out_dir: results
+  tag: lstm_det_mpc
+  regime_split: eval
+  regime_idx: 0

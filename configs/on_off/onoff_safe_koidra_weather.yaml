@@ -1,0 +1,101 @@
+model:
+  kind: van_henten
+  dt_seconds: 900
+  transpiration: van_henten
+  biological_evolution: true
+  regime_seed: 0
+  weather_source: koidra_lettuce_2022_1
+  season: winter
+  data_root: ''
+  biological_calibration_path: results/calibration/lettuce_biology_v3/calibration.json
+  true_co2_actuator_gain: 1.0
+  true_heat_actuator_gain: 1.0
+  nominal_co2_actuator_gain: 1.0
+  nominal_heat_actuator_gain: 1.0
+controller:
+  kind: on_off
+  horizon: 15
+  n_context: 128
+  context_component_mode: full
+  forecaster: null
+  forecast_noise_std: 0.0
+  forecast_window: 64
+  forecaster_checkpoint: results/lstm/weather_forecaster.pt
+  lstm_hidden: 64
+  lstm_layers: 2
+  objective: profit
+  energy_scope:
+  - grid_cost
+  - co2_cost
+  - crop_revenue
+  surrogate_checkpoint: results/icl/icl_surrogate.pt
+  online_ridge_checkpoint: results/online_ridge/online_ridge_residual.npz
+  surrogate_mode: learned_delta
+  linearization_mode: trajectory
+  linearization_iterations: 2
+  r_effort: 0.0
+  slack_penalty: 1000.0
+  co2_budget_kg_m2: null
+  co2_budget_window_hours: 24.0
+  allow_budget_window_over_horizon: false
+  resource_schedule_interval_hours: 1.0
+  co2_price_multipliers:
+  - 1.0
+  heat_price_multipliers:
+  - 1.0
+  co2_availability_multipliers:
+  - 1.0
+  terminal_biomass_value_multiplier: 1.0
+  robust_tightening: false
+  robust_state_uncertainty:
+  - 1.0e-05
+  - 2.0e-05
+  - 0.15
+  - 0.00015
+  on_off_heat_setpoint_margin_c: 1.5
+  on_off_vent_setpoint_margin_c: 1.5
+  on_off_deadband_t_c: 0.5
+  on_off_rh_setpoint_margin_pct: 2.0
+  on_off_deadband_rh_pct: 4.0
+  on_off_co2_setpoint_margin_ppm: 200.0
+  on_off_deadband_co2_ppm: 100.0
+  on_off_vent_min_frac: 0.04
+  on_off_min_dwell_steps: 1
+  on_off_co2_inhibit_when_venting: true
+transformer:
+  d_model: 128
+  n_layers: 6
+  n_heads: 4
+  d_ff: 512
+  dropout: 0.0
+  max_context_pairs: 128
+  lr: 0.0001
+  train_steps: 1500
+  n_train_regimes: 100
+  n_pairs_per_task: 200
+  data_source: synthetic
+  koidra_eval_team: Reference
+  koidra_validation_team: CVA
+  training_policies:
+  - exploration
+  training_policy_weights:
+  - 1.0
+  training_weather_seeds:
+  - 100
+  training_seeds:
+  - 0
+  rollout_steps: 1
+  rollout_loss_weight: 0.0
+  action_sensitivity_loss_weight: 0.0
+  action_probe_fraction: 0.0
+  action_probe_delta_frac: 0.02
+  target_representation: state_delta_v1
+  validation_fraction: 0.1
+  patience: 200
+run:
+  seed: 0
+  horizon_days: 35.0
+  out_dir: results
+  tag: onoff_safe_koidra_weather
+  regime_split: eval
+  regime_idx: 0

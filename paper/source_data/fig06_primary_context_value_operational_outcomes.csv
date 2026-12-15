@@ -1,0 +1,21 @@
+panel,selection,weather_replay,seed,regime_idx,metric,metric_label,unit,proposed_value,two_position_value,difference_proposed_minus_two_position,relative_change_percent,n_fixed_cells,inferential_interval
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,0,co2_kg,Purchased CO2,kg m^-2,0.650080944731,0.959256,-0.309175055269,-32.230713727,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,1,co2_kg,Purchased CO2,kg m^-2,0.760591889671,1.095444,-0.334852110329,-30.5677068229,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,2,co2_kg,Purchased CO2,kg m^-2,0.787021892937,1.135512,-0.348490107063,-30.6901298324,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,3,co2_kg,Purchased CO2,kg m^-2,0.777757577239,1.116504,-0.33874642276,-30.3399202117,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,4,co2_kg,Purchased CO2,kg m^-2,0.691650590165,0.997596,-0.305945409835,-30.6682674986,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,0,heating_kwh,Delivered heat,kWh m^-2,23.1483501779,25.20375,-2.05539982206,-8.15513493851,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,1,heating_kwh,Delivered heat,kWh m^-2,24.4375306751,26.45625,-2.01871932486,-7.63040614167,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,2,heating_kwh,Delivered heat,kWh m^-2,25.322530602,26.73,-1.407469398,-5.26550466891,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,3,heating_kwh,Delivered heat,kWh m^-2,25.2060400136,26.39625,-1.19020998641,-4.50901164523,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,4,heating_kwh,Delivered heat,kWh m^-2,23.538949138,25.72125,-2.18230086201,-8.48442770865,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,0,resource_cost,Resource cost,Hfl m^-2,0.802205281854,0.979045245,-0.176839963146,-18.0624913965,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,1,resource_cost,Resource cost,Hfl m^-2,0.878090544896,1.064876355,-0.186785810104,-17.5406101588,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,2,resource_cost,Resource cost,Hfl m^-2,0.909422244595,1.08796284,-0.178540595405,-16.4105416877,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,3,resource_cost,Resource cost,Hfl m^-2,0.902868257151,1.072349955,-0.169481697849,-15.8047004206,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,4,resource_cost,Resource cost,Hfl m^-2,0.828593625164,1.006978095,-0.178384469836,-17.7148312085,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,0,yield,Dry biomass,g m^-2,265.80488649,268.767387836,-2.96250134668,-1.10225476779,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,1,yield,Dry biomass,g m^-2,329.789989665,328.199611075,1.59037859025,0.484576622455,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,2,yield,Dry biomass,g m^-2,349.228254571,346.782924469,2.44533010203,0.705147205784,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,3,yield,Dry biomass,g m^-2,349.423075678,349.364890637,0.0581850411859,0.0166545187411,5,none_fixed_design
+b,all_five_pre_specified_simulated_regimes,koidra_lettuce_2022_1_fixed_recorded_outdoor_weather,0,4,yield,Dry biomass,g m^-2,288.284610515,290.038838398,-1.75422788322,-0.604825165111,5,none_fixed_design

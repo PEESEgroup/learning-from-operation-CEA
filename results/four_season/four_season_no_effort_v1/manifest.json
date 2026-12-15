@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "protocol": "four_named_synthetic_seasons_trace_complete",
+  "evidence_scope": "controlled simulation sensitivity across assumed seasonal climatologies; not measured four-season greenhouse validation",
+  "horizon_days": 35.0,
+  "dt_seconds": 900,
+  "labels": [
+    "thermostat_baseline",
+    "pid_baseline",
+    "det_mpc",
+    "robust_mpc",
+    "icmpc_default",
+    "icmpc_no_context",
+    "online_ridge_mpc"
+  ],
+  "config_sha256": {
+    "configs/baseline_thermostat.yaml": "730eb581e309169762f5781a1a77200c1a8843482e900ea5e008280d69142b31",
+    "configs/baseline_pid.yaml": "af11861f22ec1d7f82881aa83d024d4c3a9b3b3a4c3c486e828085293cfb5133",
+    "configs/det_mpc.yaml": "29f1c95284ab2ec09a70cd7be46f48441edd3dc41962187d59711472e0924974",
+    "configs/robust_mpc.yaml": "9174c5c183e978a99220aa9af3ccfd561f5a81e484d7c5f09dc603dde300cea9",
+    "configs/experiment_default.yaml": "9de74a0e3b03f37161d2a1262ed75e0f575108e707cafa57a316b031ba21d4dd",
+    "configs/ablation_no_context.yaml": "8e05d7d5f866b7b63691f37e30edf7dc768a564682894959e85c7066a48ad241",
+    "configs/online_ridge_mpc.yaml": "06f2c7e0712bbd2206b4018f170ab205efd5e518ce7f860af7e2d8594fb25c60"
+  },
+  "weather_assumptions": {
+    "spring": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 12.0,
+      "peak_shortwave_radiation_W_m2": 600.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    },
+    "summer": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 18.0,
+      "peak_shortwave_radiation_W_m2": 850.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    },
+    "autumn": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 8.0,
+      "peak_shortwave_radiation_W_m2": 400.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    },
+    "winter": {
+      "source": "synthetic_assumption_not_measured_weather",
+      "mean_outdoor_temperature_C": 5.0,
+      "peak_shortwave_radiation_W_m2": 350.0,
+      "outdoor_relative_humidity_fraction": 0.85,
+      "nominal_daylight_window": "06:00-18:00 local synthetic time",
+      "temperature_diurnal_amplitude_C": 6.0,
+      "temperature_noise_sd_C": 0.8,
+      "daylight_radiation_noise_sd_fraction_of_peak": 0.05,
+      "humidity_noise_sd_fraction": 0.03,
+      "outdoor_co2_mean_ppm": 420.0,
+      "outdoor_co2_noise_sd_ppm": 5.0
+    }
+  },
+  "batch_id": "four-season-35d-no-effort-clean-r3-s0-2-20260720-153638",
+  "full_design": {
+    "batch_id": "four-season-35d-no-effort-clean-r3-s0-2-20260720-153638",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_seeds": [
+      0,
+      1,
+      2
+    ],
+    "regime_idxs": [
+      3
+    ],
+    "labels": [
+      "thermostat_baseline",
+      "pid_baseline",
+      "det_mpc",
+      "robust_mpc",
+      "icmpc_default",
+      "icmpc_no_context",
+      "online_ridge_mpc"
+    ],
+    "horizon_days": 35.0,
+    "dt_seconds": 900,
+    "config_sha256": {
+      "configs/baseline_thermostat.yaml": "730eb581e309169762f5781a1a77200c1a8843482e900ea5e008280d69142b31",
+      "configs/baseline_pid.yaml": "af11861f22ec1d7f82881aa83d024d4c3a9b3b3a4c3c486e828085293cfb5133",
+      "configs/det_mpc.yaml": "29f1c95284ab2ec09a70cd7be46f48441edd3dc41962187d59711472e0924974",
+      "configs/robust_mpc.yaml": "9174c5c183e978a99220aa9af3ccfd561f5a81e484d7c5f09dc603dde300cea9",
+      "configs/experiment_default.yaml": "9de74a0e3b03f37161d2a1262ed75e0f575108e707cafa57a316b031ba21d4dd",
+      "configs/ablation_no_context.yaml": "8e05d7d5f866b7b63691f37e30edf7dc768a564682894959e85c7066a48ad241",
+      "configs/online_ridge_mpc.yaml": "06f2c7e0712bbd2206b4018f170ab205efd5e518ce7f860af7e2d8594fb25c60"
+    },
+    "proposed": "icmpc_default",
+    "operation_comparator": "robust_mpc"
+  },
+  "full_design_sha256": "0e5b6735a2b0ef3ea63b6f83ea269f258ab93c5724329b7f23c7e5b3e31d74b4",
+  "source_fingerprint_sha256": "1accf7a9a02766dd3fe0ff199389ff0a12e1ceb944a62698dbef85855e1132cc",
+  "checkpoint_sha256": {
+    "results/icl_hybrid_v4/icl_surrogate.pt": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+    "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "results/icl_hybrid_v4/training_manifest.json": "a3f965ec37dd47bf0ce7edb7e9ba63723de63e0469f9c7dcdc4aba2e56c71414",
+    "results/online_ridge_v1/online_ridge_residual.npz": "fcaa0398c1d931a17708fb6b468a86106bc4218dc37a9154beed208cd1b8168c"
+  },
+  "calibration_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6"
+  },
+  "artifact_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6",
+    "results/icl_hybrid_v4/icl_surrogate.pt": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+    "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "results/icl_hybrid_v4/training_manifest.json": "a3f965ec37dd47bf0ce7edb7e9ba63723de63e0469f9c7dcdc4aba2e56c71414",
+    "results/online_ridge_v1/online_ridge_residual.npz": "fcaa0398c1d931a17708fb6b468a86106bc4218dc37a9154beed208cd1b8168c"
+  },
+  "runtime_versions": {
+    "python": "3.11.7",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "torch": "2.13.0+cu126",
+    "gurobipy": "13.0.2",
+    "scipy": "1.17.1"
+  },
+  "status": "complete",
+  "merged_at": "2026-07-20T16:40:15-0400",
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+  ],
+  "observed_rows": 84,
+  "partitions": [
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/autumn_seed0_regime3",
+      "manifest_sha256": "b7023762dd2e207336e0acba86a57afd003418ac014a66aa913ea70778ffaa89",
+      "seasons": [
+        "autumn"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/autumn_seed1_regime3",
+      "manifest_sha256": "129aac8ed8a9ae1b7c775c425c2d156bb8a57ae4edf9d8fda24a1bec82a20a22",
+      "seasons": [
+        "autumn"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/autumn_seed2_regime3",
+      "manifest_sha256": "54213ddfca61ce8f0c0c4e99b5834f29ae086724bac9c43319ee8df3053b3f22",
+      "seasons": [
+        "autumn"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/spring_seed0_regime3",
+      "manifest_sha256": "6dde4a2132310517ab42123fca090350e99b61771b70542df2404d1467a4f302",
+      "seasons": [
+        "spring"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/spring_seed1_regime3",
+      "manifest_sha256": "13c7ec0ed54d3777e610edcacdc956a82e1a2563fff3fb7cabaef42384d3b31a",
+      "seasons": [
+        "spring"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/spring_seed2_regime3",
+      "manifest_sha256": "51adc73b68cbb1bc91a006555ef2a3a6fefeaa1f662bc8e78324e03ef9e08859",
+      "seasons": [
+        "spring"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/summer_seed0_regime3",
+      "manifest_sha256": "77a7f20087aca80f92ae152220fbbcd60dc4475888409098067599223feeecc2",
+      "seasons": [
+        "summer"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/summer_seed1_regime3",
+      "manifest_sha256": "7d31b8d32113ab68b93cbe85ad6d425ed5d8cc9b26cbb1ab03d50727f5839c87",
+      "seasons": [
+        "summer"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/summer_seed2_regime3",
+      "manifest_sha256": "2e18429a6111de7793ccf3a0ed66182924cdea8f21ab2ff47fd290d24d881063",
+      "seasons": [
+        "summer"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/winter_seed0_regime3",
+      "manifest_sha256": "52e7d8985af6f96fe4c459e0a633a61653e29096a86b3f3cab97b148ab507f5b",
+      "seasons": [
+        "winter"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/winter_seed1_regime3",
+      "manifest_sha256": "bfb7575a0e31cba8ca7cfadde6ef5722685bf37e36489b181350daed6ec9247c",
+      "seasons": [
+        "winter"
+      ],
+      "observed_rows": 7
+    },
+    {
+      "path": "results/four_season/four_season_no_effort_v1_clean_parts_20260720-153638/winter_seed2_regime3",
+      "manifest_sha256": "60656488009d2178b9a92ad1ba04913ee34e895e18e1dbfae5184fdfee279a4a",
+      "seasons": [
+        "winter"
+      ],
+      "observed_rows": 7
+    }
+  ],
+  "selected_operation_groups": {
+    "selection_rule": "post_hoc_top_2_seasons_by_mean_paired_profit_difference_icmpc_default_minus_robust_mpc; all four seasons remain in runs.csv and summary.csv",
+    "proposed": "icmpc_default",
+    "comparator": "robust_mpc",
+    "ranked_seasons": [
+      {
+        "season": "winter",
+        "paired_cells": 3,
+        "mean_profit_difference": 0.013455476000546085
+      },
+      {
+        "season": "spring",
+        "paired_cells": 3,
+        "mean_profit_difference": 0.002857176635280586
+      },
+      {
+        "season": "summer",
+        "paired_cells": 3,
+        "mean_profit_difference": -0.005803375319495411
+      },
+      {
+        "season": "autumn",
+        "paired_cells": 3,
+        "mean_profit_difference": -0.04520745807921737
+      }
+    ],
+    "selected_seasons": [
+      "winter",
+      "spring"
+    ]
+  }
+}

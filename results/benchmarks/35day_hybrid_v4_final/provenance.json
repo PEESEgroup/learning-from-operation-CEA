@@ -1,0 +1,387 @@
+{
+  "artifact_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6",
+    "results/icl_hybrid_v4/icl_surrogate.pt": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+    "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "results/icl_hybrid_v4/training_manifest.json": "a3f965ec37dd47bf0ce7edb7e9ba63723de63e0469f9c7dcdc4aba2e56c71414",
+    "results/online_ridge_v1/online_ridge_residual.npz": "fcaa0398c1d931a17708fb6b468a86106bc4218dc37a9154beed208cd1b8168c"
+  },
+  "batch_identity_sha256": "edfa25bd0a4ee839a0e11052ac64936d47315c3a69cd6d550fcd29eb4f4f09ef",
+  "calibration_sha256": {
+    "results/calibration/lettuce_biology_v3/calibration.json": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6"
+  },
+  "checkpoint_sha256": {
+    "results/icl_hybrid_v4/icl_surrogate.pt": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+    "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz": "5c3fc4c6d62f257edb46b8d087d0b678ad3ace8d18ca2d5bb1a2e3c3e8482941",
+    "results/icl_hybrid_v4/training_manifest.json": "a3f965ec37dd47bf0ce7edb7e9ba63723de63e0469f9c7dcdc4aba2e56c71414",
+    "results/online_ridge_v1/online_ridge_residual.npz": "fcaa0398c1d931a17708fb6b468a86106bc4218dc37a9154beed208cd1b8168c"
+  },
+  "config_sha256": {
+    "configs/ablation_no_context.yaml": "2f7bb7065c9e61940d18129993510aa3899b4b90bd1926b95ef8d19d3dbda47d",
+    "configs/baseline_pid.yaml": "af11861f22ec1d7f82881aa83d024d4c3a9b3b3a4c3c486e828085293cfb5133",
+    "configs/baseline_thermostat.yaml": "730eb581e309169762f5781a1a77200c1a8843482e900ea5e008280d69142b31",
+    "configs/det_mpc.yaml": "5a243f22fe3199b59e9e0f00a3d7bd247ec7366ab7837e76082d63c7268a6fdc",
+    "configs/experiment_default.yaml": "d80e65a9ab10eea629d28ae3a6ee7eb6ddbfbdfca42afa864bfb218d3efbdef3",
+    "configs/online_ridge_mpc.yaml": "1f11158f340b084c3456355e7acc0c4592510aa244504d18b795d5ca54c6faf1",
+    "configs/robust_mpc.yaml": "700e3553af9c60cf85f0b87b1e4b13b95bf914ae7bb76d62c86ae167dc955aec"
+  },
+  "descriptive_axes": [
+    "weather_seed",
+    "fixed_simulation_regime"
+  ],
+  "descriptive_range_interpretation": "finite-design sensitivity only; not a population confidence interval",
+  "descriptive_range_method": "crossed percentile resampling of fixed weather-seed and fixed simulation-regime levels",
+  "design": "fully crossed weather-seed x fixed simulation regime",
+  "expected_labels": [
+    "thermostat_baseline",
+    "pid_baseline",
+    "det_mpc",
+    "robust_mpc",
+    "icmpc_default",
+    "icmpc_no_context",
+    "online_ridge_mpc"
+  ],
+  "expected_regime_idxs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "expected_weather_seeds": [
+    0,
+    1,
+    2
+  ],
+  "formal_comparison_contract": {
+    "common_physical_envelope": {
+      "actuator_limits": {
+        "du_max_frac": 0.1,
+        "u_co2_max": 1.2,
+        "u_heat_max": 150.0,
+        "u_vent_max": 7.5
+      },
+      "climate_constraints": {
+        "CO2_max": 1000.0,
+        "CO2_min": 0.0,
+        "RH_max": 85.0,
+        "RH_min": 50.0,
+        "T_max_day": 20.0,
+        "T_max_night": 15.0,
+        "T_min_day": 15.0,
+        "T_min_night": 10.0,
+        "radiation_day_threshold": 10.0
+      },
+      "economics": {
+        "cost_co2": 0.42,
+        "cost_heat": 6.35e-09,
+        "price_fixed": 1.8,
+        "price_per_kg": 16.0
+      }
+    },
+    "contract_sha256": "461bb5d58b25bcce30044c5a1bc452fb922f18f3028c2d73bc94e2c23195a419",
+    "controller_roles": {
+      "det_mpc": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "deterministic_analytic_mpc",
+        "kind": "det_mpc",
+        "n_context": 0,
+        "uses_weather_preview": true
+      },
+      "icmpc_default": {
+        "checkpoint_field": "controller.surrogate_checkpoint",
+        "checkpoint_path": "results/icl_hybrid_v4/icl_surrogate.pt",
+        "description": "physics_residual_in_context_mpc",
+        "kind": "in_context_mpc",
+        "n_context": 128,
+        "uses_weather_preview": true
+      },
+      "icmpc_no_context": {
+        "checkpoint_field": "controller.surrogate_checkpoint",
+        "checkpoint_path": "results/icl_hybrid_v4/icl_surrogate.pt",
+        "description": "zero_context_physics_residual_in_context_mpc_ablation",
+        "kind": "in_context_mpc",
+        "n_context": 0,
+        "uses_weather_preview": true
+      },
+      "online_ridge_mpc": {
+        "checkpoint_field": "controller.online_ridge_checkpoint",
+        "checkpoint_path": "results/online_ridge_v1/online_ridge_residual.npz",
+        "description": "physics_residual_online_ridge_mpc",
+        "kind": "online_ridge_mpc",
+        "n_context": 128,
+        "uses_weather_preview": true
+      },
+      "pid_baseline": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "rule_based_pid",
+        "kind": "pid",
+        "n_context": 0,
+        "uses_weather_preview": false
+      },
+      "robust_mpc": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "constraint_tightened_analytic_mpc_under_bounded_additive_state_uncertainty",
+        "kind": "robust_mpc",
+        "n_context": 0,
+        "uses_weather_preview": true
+      },
+      "thermostat_baseline": {
+        "checkpoint_field": null,
+        "checkpoint_path": null,
+        "description": "rule_based_thermostat",
+        "kind": "thermostat",
+        "n_context": 0,
+        "uses_weather_preview": false
+      }
+    },
+    "labels": [
+      "thermostat_baseline",
+      "pid_baseline",
+      "det_mpc",
+      "robust_mpc",
+      "icmpc_default",
+      "icmpc_no_context",
+      "online_ridge_mpc"
+    ],
+    "metric_contract": {
+      "implementation": "experiments.metrics.episode_metrics",
+      "profit_definition": "terminal_crop_value_minus_heat_and_co2_resource_cost",
+      "reported_metrics": [
+        "profit",
+        "resource_cost",
+        "heating_kwh",
+        "co2_kg",
+        "yield",
+        "viol_T",
+        "viol_RH",
+        "viol_CO2",
+        "fallback_rate",
+        "solver_nonoptimal",
+        "mean_T",
+        "mean_RH"
+      ],
+      "violations_definition": "percent_of_time_steps_outside_common_climate_bounds",
+      "yield_definition": "terminal_dry_mass_g_m2"
+    },
+    "mpc_family_shared_config": {
+      "energy_scope": [
+        "grid_cost",
+        "co2_cost",
+        "crop_revenue"
+      ],
+      "forecast_noise_std": 0.0,
+      "forecast_window": 64,
+      "forecaster": "perfect",
+      "horizon": 15,
+      "linearization_iterations": 2,
+      "linearization_mode": "trajectory",
+      "objective": "profit",
+      "r_effort": 0.001,
+      "robust_state_uncertainty": [
+        1e-05,
+        2e-05,
+        0.15,
+        0.00015
+      ],
+      "slack_penalty": 1000.0
+    },
+    "online_ridge_match": {
+      "candidate": "online_ridge_mpc",
+      "n_context": 128,
+      "reference": "icmpc_default",
+      "robust_tightening": true,
+      "shared_dataset_cache": "results/icl_hybrid_v4/policy_training_dataset_v2_stage_mean.npz",
+      "shared_horizon_forecast_objective_linearization_margin": {
+        "energy_scope": [
+          "grid_cost",
+          "co2_cost",
+          "crop_revenue"
+        ],
+        "forecast_noise_std": 0.0,
+        "forecast_window": 64,
+        "forecaster": "perfect",
+        "horizon": 15,
+        "linearization_iterations": 2,
+        "linearization_mode": "trajectory",
+        "objective": "profit",
+        "r_effort": 0.001,
+        "robust_state_uncertainty": [
+          1e-05,
+          2e-05,
+          0.15,
+          0.00015
+        ],
+        "slack_penalty": 1000.0
+      },
+      "shared_training_manifest": "results/icl_hybrid_v4/training_manifest.json",
+      "shared_transformer_checkpoint": "results/icl_hybrid_v4/icl_surrogate.pt"
+    },
+    "reference": "icmpc_default",
+    "robust_comparator_limit": "constraint_tightening_under_declared_additive_state_uncertainty; not min-max or stochastic robust MPC",
+    "schema_version": 2,
+    "shared_config": {
+      "economic_objective": {
+        "energy_scope": [
+          "grid_cost",
+          "co2_cost",
+          "crop_revenue"
+        ],
+        "objective": "profit"
+      },
+      "evaluation_regime": {
+        "regime_split": "eval",
+        "reserved_training_regimes": 100,
+        "validation_fraction": 0.1
+      },
+      "model": {
+        "biological_calibration_path": "C:\\cea-icl-mpc\\results\\calibration\\lettuce_biology_v3\\calibration.json",
+        "biological_evolution": true,
+        "data_root": null,
+        "dt_seconds": 900,
+        "kind": "van_henten",
+        "regime_seed": 0,
+        "transpiration": "van_henten",
+        "weather_source": "synthetic"
+      }
+    }
+  },
+  "full_design": {
+    "batch_id": "hybrid-v4-final-20260713-072651",
+    "horizon_days": 35.0,
+    "labels": [
+      "thermostat_baseline",
+      "pid_baseline",
+      "det_mpc",
+      "robust_mpc",
+      "icmpc_default",
+      "icmpc_no_context",
+      "online_ridge_mpc"
+    ],
+    "reference": "icmpc_default",
+    "regime_idxs": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weather_seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "full_design_sha256": "5c1db2d8e9704562b89bf467f53030f6e6f5345c850962f4fc0f332d9ddc4514",
+  "horizon_days": 35.0,
+  "input_files": [
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r0\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "71de4519885f46fd7d4cf2e86da4035dfb911adee0b80d537041572586afff19",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r0\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "212a5f2afcea741f7f7ec7b65bfaab22038f633b3d45162683887e07651456ec"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r1\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "12365bfd1daba62e8714f2f41f2abb314b3c06f207b4346b5ab92d6863fcc10f",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r1\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "d3dec43b4b6f5688f2633c2feedc59927b92a68bb763f2e98af09b25cb669b89"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r2\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "276789773404d31481ba11a515dd7e3cb37d07076d03df93d8bab3649e82ab1c",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r2\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "716182bd11dd097451861ccd5cc2ec2362b626983d0bb5dea9d2273a8116e703"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r3\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "52583ff01cd80b9ca237d8a41b41f2978871554d996b3dcf9eda5fc8af23ab98",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r3\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "2200c4fb2451944a58635bf399db11b2c74d2525f2054b531b3d8c3880f17986"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r4\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "c9cb7137988b1eef36dc25a98a3f742c5bd92bded7ff12149cc15b42c2989b9c",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s0_r4\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "9487d402140e06309469a4ef58ede332d561c788b8d70f566a3e16b20bd74975"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r0\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "12299125261936794647ff63703a39be8696fad4a0d7a45c6da66a681c7c2d40",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r0\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "c69686e167d9a17d96902f164ac6030709cd2985daf6659f333e99d8b2ff6df7"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r1\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "2142d598ff6aed307cc4ae18ece5b17191cfca6f6b387e092c5375e5eb7ba62f",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r1\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "f77cc63cfbd21c0d7cb2d9e43ce7cba0379d8b009fc8ca459d82e9150c228661"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r2\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "73397d2313b054e7c099a6cad5ef05d9104f67ba9c7a4e7bc72836e97bf895c1",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r2\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "9d12f1d45f74e40546fb23c2224accb11a982e8ded760de449c7817b419311c9"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r3\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "47f816a544916ce06b400794aa949e44b70b7bf2c3c0615e4b609dd56707e6e7",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r3\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "b8c0d8601cda16eb9cc20c5ecff13e5ce3e68835899ee38559b046b2807e7f3a"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r4\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "ebd84f3eb1b1eef6e05c51fdeedddcffbeb49f7ca2c98ef9a235bb96da8c47c9",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s1_r4\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "a3a2153b06a3aa601538874a15f2d771c5e1c6851f0fc0a602442e182f96e399"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r0\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "566d69c704ba1e0eb60ad7970ae7a46c8248d9ba28671fae30ffd8d9f1e63bd8",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r0\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "03dffcedff660ff0a7852adaaaa9eb340ee76a46791e7086ce9f6ff62dab0563"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r1\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "95464d3387e20b98c8f1446ce0caa48e7436fad22a1722899d544143ad2965c9",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r1\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "c2a2b8ea514f30953be5fd44508a82ec136d920ec64519a15b073b7d45399956"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r2\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "105ed2e7e9e8c67ee5ffd010948ca2503d59e44365331e446dfd1a23e9f6a67c",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r2\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "752663960d04e0c3a8e3069405c191bbadceb334ad86e6a52db899989e12aeac"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_retry_s2_r3_20260713-0814\\35day_20260713-081702\\manifest.json",
+      "manifest_sha256": "8f9e340442547155d4dc2c97540ffaee8f16d2774a4bc648e7c03a2cf1290475",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_retry_s2_r3_20260713-0814\\35day_20260713-081702\\runs.csv",
+      "runs_sha256": "c5a0a57e07a4993790ad56b4b20c75a010519cca4ef037cadad24e100409b112"
+    },
+    {
+      "manifest_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r4\\35day_20260713-072652\\manifest.json",
+      "manifest_sha256": "a88f83fb419c8716e29ee29bc42ad14d2d2693de3b4fc8c9aac5249c37529741",
+      "runs_path": "C:\\cea-icl-mpc\\results\\benchmarks\\hybrid_v4_parts_20260713-072651\\s2_r4\\35day_20260713-072652\\runs.csv",
+      "runs_sha256": "6df778e7ebe5b17292cffde34595165750437d475f5ce5b6cef3fb68b44a101c"
+    }
+  ],
+  "n_cells_per_controller": 15,
+  "n_partitions": 15,
+  "n_rows": 105,
+  "reference": "icmpc_default",
+  "runtime_versions": {
+    "gurobipy": "13.0.2",
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.7",
+    "scipy": "1.17.1",
+    "torch": "2.13.0+cu126"
+  },
+  "schema_version": 2,
+  "source_fingerprint_sha256": "28b9b0c1a5b6b9c2018a4c4622a3d22ab768fe4865c066b43b120dcb80033ed4",
+  "status": "completed"
+}

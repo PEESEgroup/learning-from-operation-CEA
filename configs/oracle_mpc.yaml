@@ -1,0 +1,11 @@
+# Privileged analytic oracle for optimizer/model validation only.
+# This controller reads the true biological multipliers and must not be reported
+# as the proposed learned ICL method or as the evolution-unaware baseline.
+model: {kind: van_henten, dt_seconds: 900, biological_evolution: true, regime_seed: 0}
+controller: {kind: oracle_mpc, horizon: 15, forecaster: perfect,
+             forecast_window: 64, objective: profit,
+             energy_scope: [grid_cost, co2_cost, crop_revenue],
+             r_effort: 0.0, slack_penalty: 1000.0}
+transformer: {d_model: 128, n_layers: 6, n_heads: 4, max_context_pairs: 128}
+run: {seed: 0, horizon_days: 35, out_dir: results, tag: oracle_mpc,
+      regime_split: eval, regime_idx: 0}

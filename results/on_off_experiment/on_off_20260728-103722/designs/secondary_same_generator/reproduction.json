@@ -1,0 +1,277 @@
+{
+  "atol": 1e-09,
+  "join_status": "partially_verified",
+  "labels": {
+    "det_mpc": {
+      "checks": [],
+      "controller_kind": "det_mpc",
+      "coverage": "first_0_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 0,
+      "verdict": "not_checked"
+    },
+    "icmpc_default": {
+      "checks": [],
+      "controller_kind": "in_context_mpc",
+      "coverage": "first_0_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 0,
+      "verdict": "not_checked"
+    },
+    "icmpc_no_context": {
+      "checks": [],
+      "controller_kind": "in_context_mpc",
+      "coverage": "first_0_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 0,
+      "verdict": "not_checked"
+    },
+    "online_ridge_mpc": {
+      "checks": [],
+      "controller_kind": "online_ridge_mpc",
+      "coverage": "first_0_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 0,
+      "verdict": "not_checked"
+    },
+    "pid_baseline": {
+      "checks": [
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 0,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 1,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 2,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 3,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 4,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 0,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 1,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 2,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 3,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 4,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 0,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 1,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 2,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 3,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 4,
+          "seed": 2,
+          "verdict": "match"
+        }
+      ],
+      "controller_kind": "pid",
+      "coverage": "all_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 15,
+      "verdict": "match"
+    },
+    "robust_mpc": {
+      "checks": [],
+      "controller_kind": "robust_mpc",
+      "coverage": "first_0_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 0,
+      "verdict": "not_checked"
+    },
+    "thermostat_baseline": {
+      "checks": [
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 0,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 1,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 2,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 3,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 4,
+          "seed": 0,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 0,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 1,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 2,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 3,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 4,
+          "seed": 1,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 0,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 1,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 2,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 3,
+          "seed": 2,
+          "verdict": "match"
+        },
+        {
+          "deviations": {},
+          "max_relative_deviation": 0.0,
+          "regime_idx": 4,
+          "seed": 2,
+          "verdict": "match"
+        }
+      ],
+      "controller_kind": "thermostat",
+      "coverage": "all_cells",
+      "n_accepted_cells": 15,
+      "n_checked": 15,
+      "verdict": "match"
+    }
+  },
+  "mpc_cells_per_label": 0,
+  "rtol": 1e-06,
+  "unchecked_predictive_rationale": "the rule-based labels exercise the same config, environment, rollout, and metric path as the predictive labels and reproduce exactly; only the QP and checkpoint layers are left unchecked when mpc_cells_per_label is 0"
+}

@@ -1,0 +1,12 @@
+{
+  "files": {
+    "README.md": "5855b2df0f5f1accf6819c2d5870700f645dfa821e3d175520fdcc46c69a53f7",
+    "bootstrap_draws.csv": "73847676b62d0649f7a31a46a37766b0dad1db4ca6325257ce145f1b1454a766",
+    "curve_knot_envelopes.csv": "f255e056e28db0b008af7e0c93524112f8587404d8df6ca1293b53ac952080eb",
+    "failures.csv": "78d0b2c10a46b6bf8896e8a3e3d82a15b46a5a872d85d488b4c588646f2d9e98",
+    "loeo_reference.csv": "32f1ade1eff01efefa6a186642d3932c9155439df0f05b414e61dae735111625",
+    "metric_envelopes.csv": "7f52f02fd432116189ea86bd0bc67ab64a3ff8c588f86702678e4f9dca267421",
+    "summary.json": "1099bb894ce9de39e76010e65526869359cf830653276809e747bcafb892c309"
+  },
+  "schema_version": "othilie_calibration_sensitivity_v1"
+}

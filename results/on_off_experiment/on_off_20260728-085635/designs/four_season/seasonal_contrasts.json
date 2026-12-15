@@ -1,0 +1,4422 @@
+{
+  "onoff_safe_four_season": {
+    "comparators": {
+      "det_mpc": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.3838392407581197,
+              "cellwise_min": 0.3305395875486059,
+              "mean_difference": 0.3555004163952944,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -9.303788939334801,
+              "cellwise_min": -9.835868101364714,
+              "mean_difference": -9.604303163310169,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 4.477303883094805,
+              "cellwise_min": 4.271262616977239,
+              "mean_difference": 4.363791198246905,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.3052011240487662,
+              "cellwise_min": -0.32612562427324576,
+              "mean_difference": -0.31689120497277895,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 2.1588602399455254,
+              "cellwise_min": 2.0199561593609676,
+              "mean_difference": 2.100189542345156,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.06363546367876427,
+              "cellwise_min": -0.07385798838275659,
+              "mean_difference": -0.070244195427225,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.1488095238095238,
+              "cellwise_min": -0.17857142857142858,
+              "mean_difference": -0.16865079365079363,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.898809523809524,
+              "cellwise_min": -4.0476190476190474,
+              "mean_difference": -3.9682539682539684,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 0.5059523809523796,
+              "cellwise_min": -0.0297619047619051,
+              "mean_difference": 0.1686507936507932,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 130.95154851667252,
+              "cellwise_min": 121.63113568613812,
+              "mean_difference": 126.87158418237067,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 1.3102556489903923,
+              "cellwise_min": 1.3008596982103897,
+              "mean_difference": 1.3049636706609389,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.863670037105855,
+              "cellwise_min": -7.031252499067481,
+              "mean_difference": -6.925334785685663,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.0195378768773367,
+              "cellwise_min": 2.009805733125418,
+              "mean_difference": 2.016166567266879,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.6912199436026825,
+              "cellwise_min": -0.7192554135049818,
+              "mean_difference": -0.7043674704908925,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.172100627767831,
+              "cellwise_min": 1.1673674968696464,
+              "mean_difference": 1.1691473433374224,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.39340387552773504,
+              "cellwise_min": 0.3856266411196943,
+              "mean_difference": 0.3897715884768318,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -7.44047619047619,
+              "cellwise_min": -8.333333333333334,
+              "mean_difference": -7.936507936507937,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -7.083333333333332,
+              "cellwise_min": -7.8273809523809526,
+              "mean_difference": -7.400793650793649,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 97.84403145597275,
+              "cellwise_min": 97.06213362433374,
+              "mean_difference": 97.43243323839083,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.4024879285495029,
+              "cellwise_min": 1.3983839496557073,
+              "mean_difference": 1.400399943537088,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.15917502335296674,
+              "cellwise_min": -0.28133379868407826,
+              "mean_difference": -0.2177548495828667,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.2747032285109867,
+              "cellwise_min": -0.2936890695907408,
+              "mean_difference": -0.28106424563062166,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.051085221214645316,
+              "cellwise_min": -0.06542479916906885,
+              "mean_difference": -0.058101983094704934,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.8255353612748024,
+              "cellwise_min": 0.8201474453888,
+              "mean_difference": 0.823033218895897,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.5836825178215446,
+              "cellwise_min": 0.5826136393528727,
+              "mean_difference": 0.5831901004241103,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -22.827380952380956,
+              "cellwise_min": -23.51190476190476,
+              "mean_difference": -23.21428571428571,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 0.7440476190476133,
+              "cellwise_min": 0.6845238095238102,
+              "mean_difference": 0.7043650793650779,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 88.00931253922977,
+              "cellwise_min": 87.73937270064641,
+              "mean_difference": 87.88895745750041,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.10474503662462564,
+              "cellwise_min": -0.11718377796433677,
+              "mean_difference": -0.11071758781349317,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -10.731802896108022,
+              "cellwise_min": -10.996307589751463,
+              "mean_difference": -10.860412043181247,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 5.778120723301527,
+              "cellwise_min": 5.680191019899397,
+              "mean_difference": 5.734769719112411,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.39591875811078125,
+              "cellwise_min": -0.4185274829621797,
+              "mean_difference": -0.40991557980543075,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 2.060076936805819,
+              "cellwise_min": 2.001845745313929,
+              "mean_difference": 2.031782137477037,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.2916230727226694,
+              "cellwise_min": -0.2973196389596453,
+              "mean_difference": -0.2947704061887934,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.5952380952380952,
+              "cellwise_min": -0.7738095238095238,
+              "mean_difference": -0.6845238095238094,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -1.7857142857142856,
+              "cellwise_min": -2.053571428571429,
+              "mean_difference": -1.9543650793650793,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -5.416666666666666,
+              "cellwise_min": -6.577380952380954,
+              "mean_difference": -5.932539682539684,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 110.29427687010957,
+              "cellwise_min": 106.53288164714286,
+              "mean_difference": 108.56323320551523,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.7375366106949569,
+          "fallback_rate": 0.0,
+          "heating_kwh": -6.901951210439987,
+          "mean_RH": 2.9584158097488937,
+          "mean_T": -0.3723190595909518,
+          "profit": 1.5310380605138783,
+          "resource_cost": 0.15198677182123094,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -0.2132936507936508,
+          "viol_RH": -9.268353174603176,
+          "viol_T": -3.1150793650793656,
+          "yield": 105.18905202094429
+        }
+      },
+      "icmpc_default": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.3381261707425174,
+              "cellwise_min": 0.2988318180668583,
+              "mean_difference": 0.31791603443643757,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.124099717701558,
+              "cellwise_min": -6.255889918675749,
+              "mean_difference": -6.174791133448511,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.74695663737657,
+              "cellwise_min": 2.6869174412732946,
+              "mean_difference": 2.7154963673525003,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.2476155491104226,
+              "cellwise_min": -0.25644746347527203,
+              "mean_difference": -0.25199025671984226,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.7863625450128975,
+              "cellwise_min": 1.6908297588144077,
+              "mean_difference": 1.7536249622689304,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.001552378867563764,
+              "cellwise_min": -0.014487555958554887,
+              "mean_difference": -0.007630990847307784,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.1488095238095238,
+              "cellwise_min": -0.17857142857142858,
+              "mean_difference": -0.16865079365079363,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.958333333333333,
+              "cellwise_min": -4.0773809523809526,
+              "mean_difference": -4.027777777777778,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -8.601190476190476,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.948412698412698,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 111.5771851154405,
+              "cellwise_min": 104.77138767849078,
+              "mean_difference": 109.12462321385136,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 1.3102559879430848,
+              "cellwise_min": 1.3050719432538136,
+              "mean_difference": 1.307807969513475,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -3.7899918424465397,
+              "cellwise_min": -3.964251797763872,
+              "mean_difference": -3.8798418243314265,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.7076765887570673,
+              "cellwise_min": 0.6198881489611807,
+              "mean_difference": 0.6775778207725551,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.5624214964818552,
+              "cellwise_min": -0.6091737111961599,
+              "mean_difference": -0.5796683496751397,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.0553306176444455,
+              "cellwise_min": 1.0474068181418055,
+              "mean_difference": 1.0516613580689178,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.46149100264828463,
+              "cellwise_min": 0.45877751438740855,
+              "mean_difference": 0.46058616309145345,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -7.738095238095238,
+              "cellwise_min": -8.660714285714286,
+              "mean_difference": -8.234126984126986,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -7.142857142857142,
+              "cellwise_min": -8.035714285714288,
+              "mean_difference": -7.51984126984127,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 94.63175825199079,
+              "cellwise_min": 94.30611379938051,
+              "mean_difference": 94.51547007252312,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.4024879999460185,
+              "cellwise_min": 1.3983839999471328,
+              "mean_difference": 1.400399999942368,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 4.036586631189289,
+              "cellwise_min": 3.6709613394884455,
+              "mean_difference": 3.9066193706033503,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.0936724081509368,
+              "cellwise_min": -1.1386133623126824,
+              "mean_difference": -1.1172783155460877,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.2577975100143455,
+              "cellwise_min": 0.2323236003296536,
+              "mean_difference": 0.24790137591774317,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.7138801348502533,
+              "cellwise_min": 0.703068818417643,
+              "mean_difference": 0.7068635208313641,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.6813213303663159,
+              "cellwise_min": 0.6720559361929662,
+              "mean_difference": 0.6774733187877867,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -23.77976190476191,
+              "cellwise_min": -24.613095238095234,
+              "mean_difference": -24.107142857142858,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 3.154761904761912,
+              "cellwise_min": 2.470238095238102,
+              "mean_difference": 2.7182539682539706,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 86.62100444020109,
+              "cellwise_min": 86.38196926385746,
+              "mean_difference": 86.52105247619686,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.08757832288228018,
+              "cellwise_min": -0.10209976397864562,
+              "mean_difference": -0.09516917828374509,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.74510188889785,
+              "cellwise_min": -7.111508519473183,
+              "mean_difference": -6.893184757298587,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 4.1974604774044195,
+              "cellwise_min": 4.035600986089918,
+              "mean_difference": 4.134229514609355,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.12084342410111937,
+              "cellwise_min": -0.1651465447865892,
+              "mean_difference": -0.14994644552068515,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.7106216677005452,
+              "cellwise_min": 1.6877829603390406,
+              "mean_difference": 1.698101999696463,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.19097592479075676,
+              "cellwise_min": -0.20545098562618302,
+              "mean_difference": -0.1975492584310159,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.5952380952380952,
+              "cellwise_min": -0.7738095238095238,
+              "mean_difference": -0.6845238095238094,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.797619047619048,
+              "cellwise_min": -3.035714285714286,
+              "mean_difference": -2.8869047619047623,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -9.583333333333334,
+              "cellwise_min": -10.654761904761907,
+              "mean_difference": -10.049603174603176,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 94.6500501765272,
+              "cellwise_min": 92.64574841955368,
+              "mean_difference": 93.78454632909045,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.7327387064021339,
+          "fallback_rate": 0.0,
+          "heating_kwh": -3.260299586118794,
+          "mean_RH": 1.6025063467970806,
+          "mean_T": -0.183425918999481,
+          "profit": 1.3025629602164188,
+          "resource_cost": 0.2332198081502291,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -0.2132936507936508,
+          "viol_RH": -9.813988095238097,
+          "viol_T": -5.9499007936507935,
+          "yield": 95.98642302291545
+        }
+      },
+      "icmpc_no_context": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.3020295863834259,
+              "cellwise_min": 0.2641831824169907,
+              "mean_difference": 0.2854766263076692,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.302910908158825,
+              "cellwise_min": -6.446158270572862,
+              "mean_difference": -6.365477777686352,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.5886588448546064,
+              "cellwise_min": 2.5364029216539734,
+              "mean_difference": 2.5598893997506877,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.28109467157247714,
+              "cellwise_min": -0.2857245894712097,
+              "mean_difference": -0.28301464157328243,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.712282722166453,
+              "cellwise_min": 1.6032199528596571,
+              "mean_difference": 1.671087835712255,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.018248318286860687,
+              "cellwise_min": -0.03312760674535431,
+              "mean_difference": -0.025614638948667334,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.1488095238095238,
+              "cellwise_min": -0.17857142857142858,
+              "mean_difference": -0.16865079365079363,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.958333333333333,
+              "cellwise_min": -4.0773809523809526,
+              "mean_difference": -4.027777777777778,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -8.601190476190476,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.948412698412698,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 105.42592064704161,
+              "cellwise_min": 98.13077163214382,
+              "mean_difference": 102.84207479772421,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 0.6418439456657818,
+              "cellwise_min": 0.6323400232713514,
+              "mean_difference": 0.6357240393716013,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -3.8361988135495597,
+              "cellwise_min": -3.8599923947917407,
+              "mean_difference": -3.8446338740914006,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.6521638402534364,
+              "cellwise_min": 0.6334291823153109,
+              "mean_difference": 0.64515106918941,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.5746970481678932,
+              "cellwise_min": -0.6223910459162934,
+              "mean_difference": -0.5919460023896791,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.5317818025478278,
+              "cellwise_min": 0.5249261082497938,
+              "mean_difference": 0.5285870172178028,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.18184439711713452,
+              "cellwise_min": 0.17761559650969405,
+              "mean_difference": 0.17911576617435454,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -7.738095238095238,
+              "cellwise_min": -8.511904761904763,
+              "mean_difference": -8.16468253968254,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -7.1726190476190474,
+              "cellwise_min": -8.06547619047619,
+              "mean_difference": -7.519841269841269,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 44.60163747906,
+              "cellwise_min": 43.92583832162671,
+              "mean_difference": 44.23142396200975,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.2357360001313689,
+              "cellwise_min": 1.2311999994184526,
+              "mean_difference": 1.2327120004700503,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 4.118555928122596,
+              "cellwise_min": 3.904141095584637,
+              "mean_difference": 3.9903454770520113,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.111221556048207,
+              "cellwise_min": -1.1422822391463399,
+              "mean_difference": -1.122602839286131,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.26052512204526224,
+              "cellwise_min": 0.24857881939883342,
+              "mean_difference": 0.25332612283937667,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.5809226617869268,
+              "cellwise_min": 0.5731025598519732,
+              "mean_difference": 0.5775608306502527,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.6112541892982193,
+              "cellwise_min": 0.606352665200812,
+              "mean_difference": 0.6089583378028279,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -23.630952380952387,
+              "cellwise_min": -24.34523809523809,
+              "mean_difference": -24.047619047619047,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 3.2142857142857224,
+              "cellwise_min": 2.3809523809523796,
+              "mean_difference": 2.7678571428571437,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 74.38692629352369,
+              "cellwise_min": 74.02229682188715,
+              "mean_difference": 74.15744802831756,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.11984362937867887,
+              "cellwise_min": -0.12076871765924468,
+              "mean_difference": -0.120423579817634,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -7.019962770936083,
+              "cellwise_min": -7.3473947111620745,
+              "mean_difference": -7.165307030305821,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 4.007042992104687,
+              "cellwise_min": 3.8358385236397794,
+              "mean_difference": 3.925116243999483,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.1774582207796076,
+              "cellwise_min": -0.22346816925720425,
+              "mean_difference": -0.20548605129587708,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.6252435106018588,
+              "cellwise_min": 1.600418130414539,
+              "mean_difference": 1.616719683405367,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.21081067328264202,
+              "cellwise_min": -0.21868430451404164,
+              "mean_difference": -0.21437682223619445,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.5952380952380952,
+              "cellwise_min": -0.7738095238095238,
+              "mean_difference": -0.6845238095238094,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.797619047619048,
+              "cellwise_min": -3.035714285714286,
+              "mean_difference": -2.8869047619047623,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -9.583333333333334,
+              "cellwise_min": -10.654761904761907,
+              "mean_difference": -10.049603174603176,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 88.17887001798772,
+              "cellwise_min": 86.85046607074366,
+              "mean_difference": 87.64642882307332,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.5083722715829216,
+          "fallback_rate": 0.0,
+          "heating_kwh": -3.3462683012578904,
+          "mean_RH": 1.5018884684133624,
+          "mean_T": -0.20678014310486548,
+          "profit": 1.0984888417464194,
+          "resource_cost": 0.13702066069808017,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -0.2132936507936508,
+          "viol_RH": -9.781746031746032,
+          "viol_T": -5.937499999999999,
+          "yield": 77.2193439027812
+        }
+      },
+      "online_ridge_mpc": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.35390834777369884,
+              "cellwise_min": 0.30607415308215224,
+              "mean_difference": 0.3263567459449506,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -5.958936316192638,
+              "cellwise_min": -6.069712416143339,
+              "mean_difference": -6.002871051009268,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.9504001887393656,
+              "cellwise_min": 2.9004714384842742,
+              "mean_difference": 2.9328043681632607,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.02321963349888101,
+              "cellwise_min": -0.03563721169436995,
+              "mean_difference": -0.031424554928496086,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.7705514655389418,
+              "cellwise_min": 1.6635564904524252,
+              "mean_difference": 1.7280003639862798,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.01193951940796234,
+              "cellwise_min": -0.007670139893638517,
+              "mean_difference": -0.0001557989291710952,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.1488095238095238,
+              "cellwise_min": -0.17857142857142858,
+              "mean_difference": -0.16865079365079363,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.958333333333333,
+              "cellwise_min": -4.0773809523809526,
+              "mean_difference": -4.027777777777778,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -8.601190476190476,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.948412698412698,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 111.40568655918145,
+              "cellwise_min": 103.49289690992407,
+              "mean_difference": 107.99028531606926,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 0.9215640959200444,
+              "cellwise_min": 0.8911087274324055,
+              "mean_difference": 0.9042845248701142,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -2.4311785725222155,
+              "cellwise_min": -2.6408590187517227,
+              "mean_difference": -2.5263504897958193,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.22766759541507042,
+              "cellwise_min": 0.0760972832307516,
+              "mean_difference": 0.1436893423318253,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.5293329899184549,
+              "cellwise_min": -0.5724638876295227,
+              "mean_difference": -0.5465413269052419,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.7191986232120833,
+              "cellwise_min": 0.6854018488260643,
+              "mean_difference": 0.6994495909944209,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.3297465830327547,
+              "cellwise_min": 0.3138956283529576,
+              "mean_difference": 0.32204712824872744,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -7.708333333333333,
+              "cellwise_min": -8.601190476190476,
+              "mean_difference": -8.20436507936508,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -7.142857142857142,
+              "cellwise_min": -8.06547619047619,
+              "mean_difference": -7.519841269841269,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 65.55907539030233,
+              "cellwise_min": 62.456092323688836,
+              "mean_difference": 63.84354495269671,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.3591799999968979,
+              "cellwise_min": 0.8434800000707234,
+              "mean_difference": 1.040112000047509,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 3.7236084241907634,
+              "cellwise_min": 3.5111279765537997,
+              "mean_difference": 3.6235728205652316,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.0700444772498798,
+              "cellwise_min": -1.0870930903826377,
+              "mean_difference": -1.0774151583774956,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.23637205754707935,
+              "cellwise_min": 0.22223032147131505,
+              "mean_difference": 0.22935624391598708,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.6945819543810945,
+              "cellwise_min": 0.30671969992670434,
+              "mean_difference": 0.4507983925522498,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.6539741499120384,
+              "cellwise_min": 0.43452598557372174,
+              "mean_difference": 0.5196819146980739,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -23.7202380952381,
+              "cellwise_min": -24.613095238095234,
+              "mean_difference": -24.097222222222218,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 2.708333333333343,
+              "cellwise_min": 2.1130952380952266,
+              "mean_difference": 2.410714285714287,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 84.2847565183207,
+              "cellwise_min": 46.327855343776605,
+              "mean_difference": 60.65501920314523,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.09450769610941445,
+              "cellwise_min": -0.10500091540512702,
+              "mean_difference": -0.1014639982080987,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -5.536509115240342,
+              "cellwise_min": -6.276813259702436,
+              "mean_difference": -5.988267612853761,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 4.412492766918206,
+              "cellwise_min": 4.169346106865362,
+              "mean_difference": 4.314148728698498,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.13686239349441287,
+              "cellwise_min": 0.06180364103216185,
+              "mean_difference": 0.09571734584136611,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.681478167047688,
+              "cellwise_min": 1.6447980423818027,
+              "mean_difference": 1.6642249845738852,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.16625783074035083,
+              "cellwise_min": -0.18753897202288927,
+              "mean_difference": -0.17950667687723643,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.5952380952380952,
+              "cellwise_min": -0.7738095238095238,
+              "mean_difference": -0.6845238095238094,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.797619047619048,
+              "cellwise_min": -3.035714285714286,
+              "mean_difference": -2.8869047619047623,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -9.583333333333334,
+              "cellwise_min": -10.654761904761907,
+              "mean_difference": -10.049603174603176,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 93.54718369870102,
+              "cellwise_min": 92.40876322759073,
+              "mean_difference": 92.79489423104049,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.5423223181636186,
+          "fallback_rate": 0.0,
+          "heating_kwh": -2.723479083273404,
+          "mean_RH": 1.5783068202040222,
+          "mean_T": -0.0632230730190962,
+          "profit": 1.135618333026709,
+          "resource_cost": 0.16551664178509842,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -0.2132936507936508,
+          "viol_RH": -9.80406746031746,
+          "viol_T": -6.026785714285713,
+          "yield": 81.32093592573793
+        }
+      },
+      "pid_baseline": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.8024399999999856,
+              "cellwise_min": 0.7580519999999864,
+              "mean_difference": 0.779471999999986,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 28.696961610144186,
+              "cellwise_min": 28.301653038810688,
+              "mean_difference": 28.480269487463364,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -7.301910155346306,
+              "cellwise_min": -7.442450399111138,
+              "mean_difference": -7.370200958185431,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -1.5211949500999342,
+              "cellwise_min": -1.5397103256172215,
+              "mean_difference": -1.5323362678626193,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.1659613310144401,
+              "cellwise_min": -0.28801936512651505,
+              "mean_difference": -0.2172526202832644,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.9840005884672396,
+              "cellwise_min": 0.9743943824079213,
+              "mean_difference": 0.9784372004834397,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.47619047619047616,
+              "cellwise_min": 0.41666666666666663,
+              "mean_difference": 0.4464285714285714,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.9285714285714284,
+              "cellwise_min": -4.0773809523809526,
+              "mean_difference": -4.007936507936508,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 51.458333333333336,
+              "cellwise_min": 50.148809523809526,
+              "mean_difference": 50.97222222222222,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 51.12745359079992,
+              "cellwise_min": 42.898438580087884,
+              "mean_difference": 47.57403626251096,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 1.625615999999969,
+              "cellwise_min": 1.6206479999999692,
+              "mean_difference": 1.6223399999999693,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.844241555238218,
+              "cellwise_min": -7.139656085948294,
+              "mean_difference": -6.965749697294608,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.480745779571734,
+              "cellwise_min": 1.371357741001546,
+              "mean_difference": 1.4204386801070825,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -1.539540373734832,
+              "cellwise_min": -1.5666110591151199,
+              "mean_difference": -1.5504158058514055,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.2234234167441134,
+              "cellwise_min": 1.1944339212467163,
+              "mean_difference": 1.208402914116542,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.5242581580472753,
+              "cellwise_min": 0.5195461818752451,
+              "mean_difference": 0.5221457619198673,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.7738095238095238,
+              "cellwise_min": 0.7142857142857143,
+              "mean_difference": 0.7440476190476191,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.06547619047619,
+              "cellwise_min": -3.6607142857142865,
+              "mean_difference": -3.293650793650793,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 34.285714285714285,
+              "cellwise_min": 32.94642857142856,
+              "mean_difference": 33.8095238095238,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 108.93559991370978,
+              "cellwise_min": 107.41825495587437,
+              "mean_difference": 108.15929225227546,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.6631999999999703,
+              "cellwise_min": 1.6528319999999703,
+              "mean_difference": 1.6583039999999702,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.7519456825921028,
+              "cellwise_min": -0.8786836459198121,
+              "mean_difference": -0.8099464625614196,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.07843209630109982,
+              "cellwise_min": -0.1497162830451373,
+              "mean_difference": -0.10553643553397289,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.369624257681469,
+              "cellwise_min": 0.33124624880950293,
+              "mean_difference": 0.345048894636714,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.3160144814547525,
+              "cellwise_min": 0.28663271666739654,
+              "mean_difference": 0.3053723640247495,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.6784596580473343,
+              "cellwise_min": 0.6769999616959584,
+              "mean_difference": 0.67797230386586,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 2.261904761904762,
+              "cellwise_min": 2.113095238095238,
+              "mean_difference": 2.172619047619048,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": 2.380952380952383,
+              "cellwise_min": 2.1130952380952337,
+              "mean_difference": 2.281746031746033,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -0.2976190476190439,
+              "cellwise_min": -0.6845238095238031,
+              "mean_difference": -0.4960317460317422,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 62.154485831815066,
+              "cellwise_min": 60.22704239770968,
+              "mean_difference": 61.45904174316312,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": 0.31049999999999467,
+              "cellwise_min": 0.3048839999999946,
+              "mean_difference": 0.3077279999999945,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 25.998589528498727,
+              "cellwise_min": 25.548918597869154,
+              "mean_difference": 25.73201104907149,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -9.086757306717615,
+              "cellwise_min": -9.142861260768228,
+              "mean_difference": -9.122453201196128,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -1.2742560989184053,
+              "cellwise_min": -1.315891278336343,
+              "mean_difference": -1.2963309922533615,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.5390442477450321,
+              "cellwise_min": -0.603053449268419,
+              "mean_difference": -0.578106079126068,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.7236037566214935,
+              "cellwise_min": 0.7143765619765647,
+              "mean_difference": 0.7174795325817841,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.8333333333333334,
+              "cellwise_min": 0.5654761904761904,
+              "mean_difference": 0.7341269841269841,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.797619047619048,
+              "cellwise_min": -3.035714285714286,
+              "mean_difference": -2.8869047619047623,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 64.85119047619047,
+              "cellwise_min": 63.27380952380952,
+              "mean_difference": 63.79960317460317,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 10.963376962641291,
+              "cellwise_min": 6.957694544259084,
+              "mean_difference": 8.7108408409822,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 1.09196099999998,
+          "fallback_rate": 0.0,
+          "heating_kwh": 11.609146094169708,
+          "mean_RH": -3.794437978702112,
+          "mean_T": -1.008508542832668,
+          "profit": 0.17960414468298977,
+          "resource_cost": 0.7240086997127376,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": 1.0243055555555556,
+          "viol_RH": -1.9766865079365077,
+          "viol_T": 37.02132936507937,
+          "yield": 56.475802774732934
+        }
+      },
+      "robust_mpc": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.35096134359922404,
+              "cellwise_min": 0.316893569630496,
+              "mean_difference": 0.3369185694048566,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.5319563123559945,
+              "cellwise_min": -6.7079541239945435,
+              "mean_difference": -6.612459767356236,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.834576981326194,
+              "cellwise_min": 2.764358569998393,
+              "mean_difference": 2.8029421580019402,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.23688108772440408,
+              "cellwise_min": -0.24230524335146342,
+              "mean_difference": -0.2400144556092941,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.837001785034012,
+              "cellwise_min": 1.7327679759801597,
+              "mean_difference": 1.7988324203481476,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.003414373958623873,
+              "cellwise_min": -0.01622522205562915,
+              "mean_difference": -0.00965503113170385,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.1488095238095238,
+              "cellwise_min": -0.17857142857142858,
+              "mean_difference": -0.16865079365079363,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -3.958333333333333,
+              "cellwise_min": -4.0773809523809526,
+              "mean_difference": -4.027777777777778,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -8.601190476190476,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.948412698412698,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 114.22976797832212,
+              "cellwise_min": 107.28392212028314,
+              "mean_difference": 111.82358682602775,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 1.2877917220952526,
+              "cellwise_min": 1.268459748073199,
+              "mean_difference": 1.2798357625394239,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -4.20012400661896,
+              "cellwise_min": -4.227461356442159,
+              "mean_difference": -4.213363799473482,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.7663202558497346,
+              "cellwise_min": 0.7187705939110458,
+              "mean_difference": 0.7471230239990803,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.5621733506757618,
+              "cellwise_min": -0.6019213592919712,
+              "mean_difference": -0.5770457795180862,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.0533628988361663,
+              "cellwise_min": 1.0420233980161786,
+              "mean_difference": 1.0488041814336373,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.44457463531170505,
+              "cellwise_min": 0.4367382593994458,
+              "mean_difference": 0.44121352381060636,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -7.738095238095238,
+              "cellwise_min": -8.601190476190476,
+              "mean_difference": -8.214285714285715,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -7.142857142857142,
+              "cellwise_min": -8.035714285714288,
+              "mean_difference": -7.5,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 93.48066097230213,
+              "cellwise_min": 92.42260358847642,
+              "mean_difference": 93.12610657776516,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.4023799471198588,
+              "cellwise_min": 1.3983839462667107,
+              "mean_difference": 1.4003639484524697,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 3.7764429427984814,
+              "cellwise_min": 3.5442241851297887,
+              "mean_difference": 3.6726776034138777,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.085892312555913,
+              "cellwise_min": -1.1091942586813985,
+              "mean_difference": -1.0943585926075958,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.24519020226954424,
+              "cellwise_min": 0.22477053437541983,
+              "mean_difference": 0.23536797023075806,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.7167731622402833,
+              "cellwise_min": 0.7094406008893426,
+              "mean_difference": 0.7126668961508594,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.6736507431043879,
+              "cellwise_min": 0.6691587046998188,
+              "mean_difference": 0.6721102683640767,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -23.690476190476193,
+              "cellwise_min": -24.553571428571427,
+              "mean_difference": -24.077380952380953,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 2.738095238095241,
+              "cellwise_min": 2.3214285714285694,
+              "mean_difference": 2.48015873015873,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 86.62074168375631,
+              "cellwise_min": 86.44320899960803,
+              "mean_difference": 86.54857278218346,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.09758048592353297,
+              "cellwise_min": -0.11300005715362116,
+              "mean_difference": -0.10629073010921242,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -7.0836588689297315,
+              "cellwise_min": -7.5301100359237125,
+              "mean_difference": -7.291406960348236,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 4.221585914038741,
+              "cellwise_min": 4.036876520592301,
+              "mean_difference": 4.139641330741516,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.19615324830717107,
+              "cellwise_min": -0.24587274820610716,
+              "mean_difference": -0.22212709111023976,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.6964523087652026,
+              "cellwise_min": 1.6731945625931974,
+              "mean_difference": 1.684646523695917,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.20291624583162005,
+              "cellwise_min": -0.21959833942573925,
+              "mean_difference": -0.2113236697594326,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -0.5952380952380952,
+              "cellwise_min": -0.7738095238095238,
+              "mean_difference": -0.6845238095238094,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.797619047619048,
+              "cellwise_min": -3.035714285714286,
+              "mean_difference": -2.8869047619047623,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -9.583333333333334,
+              "cellwise_min": -10.654761904761907,
+              "mean_difference": -10.049603174603176,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 92.81224279651644,
+              "cellwise_min": 90.84976394796627,
+              "mean_difference": 92.08267837103028,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.7277068875718844,
+          "fallback_rate": 0.0,
+          "heating_kwh": -3.611138230941019,
+          "mean_RH": 1.6488369800337352,
+          "mean_T": -0.2009548390017155,
+          "profit": 1.3112375054071403,
+          "resource_cost": 0.22308627282088667,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -0.2132936507936508,
+          "viol_RH": -9.801587301587302,
+          "viol_T": -6.004464285714286,
+          "yield": 95.89523613925165
+        }
+      },
+      "thermostat_baseline": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.7808399999999862,
+              "cellwise_min": 0.7318079999999874,
+              "mean_difference": 0.753623999999987,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.911250000000191,
+              "cellwise_min": -7.365000000000201,
+              "mean_difference": -7.187500000000195,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.864388292528517,
+              "cellwise_min": 2.719492677508484,
+              "mean_difference": 2.7948027111004072,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.2544830724698208,
+              "cellwise_min": -0.2764005646243817,
+              "mean_difference": -0.2673347412878642,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.94817027646482,
+              "cellwise_min": 1.843289547358447,
+              "mean_difference": 1.9099839986095042,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.15958890000002346,
+              "cellwise_min": 0.14769040500002473,
+              "mean_difference": 0.15221583000002373,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 1.9642857142857144,
+              "cellwise_min": 1.636904761904762,
+              "mean_difference": 1.8253968253968254,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": 4.285714285714286,
+              "cellwise_min": 3.571428571428572,
+              "mean_difference": 3.839285714285715,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 28.86904761904762,
+              "cellwise_min": 28.125,
+              "mean_difference": 28.571428571428573,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 131.13006700032935,
+              "cellwise_min": 124.54110827240436,
+              "mean_difference": 128.8874892880955,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 1.6515359999999684,
+              "cellwise_min": 1.6484039999999682,
+              "mean_difference": 1.6497719999999683,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -6.720000000000189,
+              "cellwise_min": -6.847500000000192,
+              "mean_difference": -6.797500000000187,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.7891647904823458,
+              "cellwise_min": 1.7532444447069935,
+              "mean_difference": 1.7683790527056544,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.49676549837472805,
+              "cellwise_min": -0.5317979433227276,
+              "mean_difference": -0.5146330617078908,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.2635371294673323,
+              "cellwise_min": 1.252730709200593,
+              "mean_difference": 1.2592157635460068,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.5400259200000297,
+              "cellwise_min": 0.5357958300000296,
+              "mean_difference": 0.5375133900000295,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": 0.5654761904761898,
+              "cellwise_min": -0.6547619047619051,
+              "mean_difference": 0.14880952380952372,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 20.535714285714285,
+              "cellwise_min": 19.31547619047619,
+              "mean_difference": 19.930555555555554,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 112.72269059170992,
+              "cellwise_min": 111.84057057503873,
+              "mean_difference": 112.2955720966271,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 1.744631999999968,
+              "cellwise_min": 1.738583999999968,
+              "mean_difference": 1.741247999999968,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.5624999999999993,
+              "cellwise_min": -0.7537499999999993,
+              "mean_difference": -0.6499999999999994,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.2328600736365729,
+              "cellwise_min": 0.16702740858697496,
+              "mean_difference": 0.20812951901109975,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.0174436615693061,
+              "cellwise_min": -0.04217231717909087,
+              "mean_difference": -0.031603376001585325,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.816081280136876,
+              "cellwise_min": 0.8130451397747471,
+              "mean_difference": 0.8148990306210262,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.7173465300000169,
+              "cellwise_min": 0.7155147150000167,
+              "mean_difference": 0.7164651600000168,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -1.2500000000000036,
+              "cellwise_min": -2.6785714285714235,
+              "mean_difference": -1.7460317460317458,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -0.1190476190476204,
+              "cellwise_min": -0.4464285714285694,
+              "mean_difference": -0.2678571428571412,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 95.83923813355568,
+              "cellwise_min": 95.53499092342275,
+              "mean_difference": 95.71026191381515,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": 0.26222399999999646,
+              "cellwise_min": 0.25790399999999614,
+              "mean_difference": 0.2602439999999962,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -7.668749999999378,
+              "cellwise_min": -8.261249999999372,
+              "mean_difference": -8.052499999999375,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.9024222144902723,
+              "cellwise_min": 2.862322043890316,
+              "mean_difference": 2.878627027706647,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.5761425325607501,
+              "cellwise_min": -0.6715870467172564,
+              "mean_difference": -0.633471319349488,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 1.448499436666287,
+              "cellwise_min": 1.4226391008376087,
+              "mean_difference": 1.4337817824230843,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.06585394499999464,
+              "cellwise_min": -0.08053249499999149,
+              "mean_difference": -0.07477766999999291,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 3.7797619047619047,
+              "cellwise_min": 3.6607142857142856,
+              "mean_difference": 3.7003968253968247,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": 2.738095238095238,
+              "cellwise_min": 2.6488095238095233,
+              "mean_difference": 2.6884920634920633,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 23.571428571428573,
+              "cellwise_min": 22.410714285714285,
+              "mean_difference": 23.174603174603174,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 85.65955416664337,
+              "cellwise_min": 84.35464467283543,
+              "mean_difference": 84.93775702644321,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 1.1012219999999797,
+          "fallback_rate": 0.0,
+          "heating_kwh": -5.671874999999939,
+          "mean_RH": 1.912484577630952,
+          "mean_T": -0.3617606245867071,
+          "profit": 1.3544701437999054,
+          "resource_cost": 0.3328541775000193,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": 1.3814484126984128,
+          "viol_RH": 1.232638888888889,
+          "viol_T": 17.852182539682538,
+          "yield": 105.45777008124526
+        }
+      }
+    },
+    "sign_convention": "positive mean_difference favours the comparator over onoff_safe_four_season"
+  },
+  "onoff_value_four_season": {
+    "comparators": {
+      "det_mpc": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": -0.38026075924186675,
+              "cellwise_min": -0.40483241245138135,
+              "mean_difference": -0.3941275836046925,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -5.642002449230873,
+              "cellwise_min": -5.7633681013645806,
+              "mean_difference": -5.684303163310051,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 2.625264135400144,
+              "cellwise_min": 2.471884454471706,
+              "mean_difference": 2.559973510036746,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.07589939855692762,
+              "cellwise_min": -0.1337357706656359,
+              "mean_difference": -0.10457027658024565,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.5208772018533683,
+              "cellwise_min": 0.4534553230338698,
+              "mean_difference": 0.4957785236817429,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.291460113678785,
+              "cellwise_min": -0.29913235338277855,
+              "mean_difference": -0.29547675542724605,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -1.6666666666666667,
+              "cellwise_min": -2.0238095238095237,
+              "mean_difference": -1.884920634920635,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -8.482142857142856,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.928571428571429,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -19.226190476190474,
+              "cellwise_min": -19.61309523809524,
+              "mean_difference": -19.35515873015873,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 13.859053029411825,
+              "cellwise_min": 9.851095238355924,
+              "mean_difference": 12.518860515906036,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": -0.3412803510095761,
+              "cellwise_min": -0.3475443017895785,
+              "mean_difference": -0.34480832933902944,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -3.9649200371057596,
+              "cellwise_min": -4.290002499067384,
+              "mean_difference": -4.150334785685569,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.117384175450752,
+              "cellwise_min": 1.0481829074944926,
+              "mean_difference": 1.0889116594176613,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.3921964341212121,
+              "cellwise_min": -0.4171524873076482,
+              "mean_difference": -0.4042393146010757,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.09266264939948954,
+              "cellwise_min": 0.07788009387652295,
+              "mean_difference": 0.08548105978625979,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.2339758194722945,
+              "cellwise_min": -0.244038063880335,
+              "mean_difference": -0.23969615152319765,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.654761904761905,
+              "cellwise_min": -11.369047619047619,
+              "mean_difference": -11.051587301587302,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -19.255952380952376,
+              "cellwise_min": -20.029761904761898,
+              "mean_difference": -19.573412698412692,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -8.832073129550281,
+              "cellwise_min": -10.199654833777458,
+              "mean_difference": -9.638443233558556,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": -0.34020004759391353,
+              "cellwise_min": -0.3421440714504651,
+              "mean_difference": -0.34084805646287974,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 0.2661662013159212,
+              "cellwise_min": 0.22974427328844466,
+              "mean_difference": 0.2434951504171329,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.5708850464549329,
+              "cellwise_min": -0.6486674894716487,
+              "mean_difference": -0.6223135083435002,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.002571428795690167,
+              "cellwise_min": -0.008253140335177989,
+              "mean_difference": -0.005265831938148817,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.040755895046961754,
+              "cellwise_min": 0.025217523736094094,
+              "mean_difference": 0.03520182432680782,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.13752163717847277,
+              "cellwise_min": -0.13763206590210375,
+              "mean_difference": -0.13758988457590712,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -24.07738095238095,
+              "cellwise_min": -24.880952380952376,
+              "mean_difference": -24.494047619047617,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 1.1607142857142847,
+              "cellwise_min": 1.0119047619047592,
+              "mean_difference": 1.0912698412698394,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -6.053753475011433,
+              "cellwise_min": -7.019007090148648,
+              "mean_difference": -6.399253765568687,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.32862903662462317,
+              "cellwise_min": -0.3466359488515136,
+              "mean_difference": -0.33661758781349027,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -5.040625643684663,
+              "cellwise_min": -5.21380758975182,
+              "mean_difference": -5.130412043181635,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 3.0973141747545156,
+              "cellwise_min": 2.928104801623576,
+              "mean_difference": 3.0138527300839875,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.0016785450746485964,
+              "cellwise_min": -0.011455205168438454,
+              "mean_difference": -0.006551277365318242,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.7787951262835939,
+              "cellwise_min": 0.7303840222937161,
+              "mean_difference": 0.7552447987407268,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.255755568959652,
+              "cellwise_min": -0.2630144127226719,
+              "mean_difference": -0.25866060618879777,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -3.511904761904762,
+              "cellwise_min": -4.0476190476190474,
+              "mean_difference": -3.7896825396825395,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -9.732142857142856,
+              "cellwise_min": -10.178571428571429,
+              "mean_difference": -10.009920634920634,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -24.553571428571423,
+              "cellwise_min": -25.267857142857146,
+              "mean_difference": -24.930555555555554,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 32.23629459755762,
+              "cellwise_min": 29.664278333379002,
+              "mean_difference": 31.03651203449556,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": -0.354100389305023,
+          "fallback_rate": 0.0,
+          "heating_kwh": -3.6803887104400297,
+          "mean_RH": 1.5101060977987235,
+          "mean_T": -0.1301566751211971,
+          "profit": 0.34292655163388436,
+          "resource_cost": -0.23285584942878715,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -1.4186507936507937,
+          "viol_RH": -13.621031746031745,
+          "viol_T": -15.691964285714285,
+          "yield": 6.879418887818588
+        }
+      },
+      "icmpc_default": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": -0.42597382925746907,
+              "cellwise_min": -0.43654018193312893,
+              "mean_difference": -0.43171196556354935,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -2.071883763968092,
+              "cellwise_min": -2.467849717701455,
+              "mean_difference": -2.2547911334483928,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.0409189596961994,
+              "cellwise_min": 0.8180830805512187,
+              "mean_difference": 0.9116786791423408,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.008460289534435006,
+              "cellwise_min": -0.06405760986766218,
+              "mean_difference": -0.039669328327308996,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.19175080130680833,
+              "cellwise_min": 0.11806564031779132,
+              "mean_difference": 0.14921394360551687,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.22627227113245696,
+              "cellwise_min": -0.23976192095857685,
+              "mean_difference": -0.23286355084732882,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -1.6666666666666667,
+              "cellwise_min": -2.0238095238095237,
+              "mean_difference": -1.884920634920635,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -8.63095238095238,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.988095238095235,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.154761904761905,
+              "cellwise_min": -28.92857142857143,
+              "mean_difference": -28.472222222222225,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -3.000694978235515,
+              "cellwise_min": -7.155676258322615,
+              "mean_difference": -5.228100452613262,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": -0.3412800120568835,
+              "cellwise_min": -0.34333205674615463,
+              "mean_difference": -0.3419640304864933,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.986531832783772,
+              "cellwise_min": -1.2792517977637843,
+              "mean_difference": -1.1048418243313332,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.21031160773307533,
+              "cellwise_min": -0.28226555246540386,
+              "mean_difference": -0.24967708707666247,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.27694692942448995,
+              "cellwise_min": -0.2821147318123902,
+              "mean_difference": -0.2795401937853228,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.027191339947838955,
+              "cellwise_min": -0.03476319385382176,
+              "mean_difference": -0.03200492548224491,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.16588972276136238,
+              "cellwise_min": -0.17258130561262097,
+              "mean_difference": -0.168881576908576,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.982142857142858,
+              "cellwise_min": -11.636904761904763,
+              "mean_difference": -11.34920634920635,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -19.315476190476186,
+              "cellwise_min": -20.119047619047613,
+              "mean_difference": -19.692460317460313,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -12.067566419324976,
+              "cellwise_min": -12.959031216652647,
+              "mean_difference": -12.55540639942626,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": -0.3402000000528351,
+              "cellwise_min": -0.3421440000539495,
+              "mean_difference": -0.3408480000576002,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 4.5840866311892885,
+              "cellwise_min": 4.113461339488445,
+              "mean_difference": 4.3678693706033505,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.4347951802566286,
+              "cellwise_min": -1.4921367264884253,
+              "mean_difference": -1.4585275782589662,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.31075467624312125,
+              "cellwise_min": 0.28514660254647595,
+              "mean_difference": 0.3007375270742993,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.06990466097646753,
+              "cellwise_min": -0.09186110323506291,
+              "mean_difference": -0.08096787373772507,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.03890825963370148,
+              "cellwise_min": -0.048850273807051314,
+              "mean_difference": -0.04330666621223075,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -25.0297619047619,
+              "cellwise_min": -25.982142857142854,
+              "mean_difference": -25.38690476190476,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 3.6309523809523867,
+              "cellwise_min": 2.797619047619051,
+              "mean_difference": 3.1051587301587324,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -7.422183423969955,
+              "cellwise_min": -8.376410526937605,
+              "mean_difference": -7.7671587468722505,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.3114623228822777,
+              "cellwise_min": -0.33224144799030597,
+              "mean_difference": -0.3210691782837422,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.962601888898206,
+              "cellwise_min": -1.2990085194735883,
+              "mean_difference": -1.1631847572989737,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.467602277141978,
+              "cellwise_min": 1.3547944375429068,
+              "mean_difference": 1.41331252558093,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.265198162007497,
+              "cellwise_min": 0.24192573300715203,
+              "mean_difference": 0.25341785691942736,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.4559930636727767,
+              "cellwise_min": 0.39237968188885475,
+              "mean_difference": 0.42156466096015305,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.15281925479076075,
+              "cellwise_min": -0.1676122048761104,
+              "mean_difference": -0.16143945843102028,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -3.511904761904762,
+              "cellwise_min": -4.0476190476190474,
+              "mean_difference": -3.7896825396825395,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.50595238095238,
+              "cellwise_min": -11.220238095238095,
+              "mean_difference": -10.942460317460316,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.66071428571428,
+              "cellwise_min": -29.345238095238095,
+              "mean_difference": -29.047619047619047,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 18.023803674791566,
+              "cellwise_min": 14.972526693630925,
+              "mean_difference": 16.257825158070773,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": -0.35889829359784625,
+          "fallback_rate": 0.0,
+          "heating_kwh": -0.03873708611883734,
+          "mean_RH": 0.1541966348469105,
+          "mean_T": 0.058736465470273704,
+          "profit": 0.11445145133642498,
+          "resource_cost": -0.15162281309978898,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -1.4186507936507937,
+          "viol_RH": -14.166666666666666,
+          "viol_T": -18.52678571428571,
+          "yield": -2.32321011021025
+        }
+      },
+      "icmpc_no_context": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": -0.4591948898773961,
+              "cellwise_min": -0.4711888175829966,
+              "mean_difference": -0.46415137369231774,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -2.2748641543272363,
+              "cellwise_min": -2.6466609081587222,
+              "mean_difference": -2.4454777776862344,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.8904044400768782,
+              "cellwise_min": 0.6600744898870659,
+              "mean_difference": 0.7560717115405282,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.03764720353307993,
+              "cellwise_min": -0.09333473586359986,
+              "mean_difference": -0.07069371318074917,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.10414099535205779,
+              "cellwise_min": 0.04398581747134678,
+              "mean_difference": 0.0666768170488415,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.2460729682868814,
+              "cellwise_min": -0.25840197174537627,
+              "mean_difference": -0.2508471989486884,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -1.6666666666666667,
+              "cellwise_min": -2.0238095238095237,
+              "mean_difference": -1.884920634920635,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -8.63095238095238,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.988095238095235,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.154761904761905,
+              "cellwise_min": -28.92857142857143,
+              "mean_difference": -28.472222222222225,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -9.641311024582478,
+              "cellwise_min": -12.755052458903833,
+              "mean_difference": -11.510648868740418,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": -1.0096920543341865,
+              "cellwise_min": -1.0163878508222979,
+              "mean_difference": -1.014047960628367,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.938960413932806,
+              "cellwise_min": -1.1749923947916532,
+              "mean_difference": -1.0696338740913074,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.2658243562367062,
+              "cellwise_min": -0.3117626406314429,
+              "mean_difference": -0.2821038386598076,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.2868461269395777,
+              "cellwise_min": -0.29533206653252364,
+              "mean_difference": -0.2918178464998622,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.5476561758205136,
+              "cellwise_min": -0.5610406706424804,
+              "mean_difference": -0.5550792663333599,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.44553529788289503,
+              "cellwise_min": -0.45374322349033547,
+              "mean_difference": -0.4503519738256749,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.833333333333334,
+              "cellwise_min": -11.577380952380953,
+              "mean_difference": -11.279761904761903,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -19.34523809523809,
+              "cellwise_min": -20.059523809523803,
+              "mean_difference": -19.692460317460313,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -62.07446710646303,
+              "cellwise_min": -63.42399338330091,
+              "mean_difference": -62.83945250993963,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": -0.5028479998685991,
+              "cellwise_min": -0.5134319981396391,
+              "mean_difference": -0.5085359995299178,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 4.666055928122596,
+              "cellwise_min": 4.342089407448799,
+              "mean_difference": 4.4515954770520105,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.4074033739921532,
+              "cellwise_min": -1.5148697894601213,
+              "mean_difference": -1.4638521019990094,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.3176967808791531,
+              "cellwise_min": 0.29938821949298955,
+              "mean_difference": 0.3061622739959328,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.2051275255148628,
+              "cellwise_min": -0.21400725986577918,
+              "mean_difference": -0.21027056391883647,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.10897540070179823,
+              "cellwise_min": -0.11455354479920554,
+              "mean_difference": -0.11182164719718957,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -24.88095238095238,
+              "cellwise_min": -25.714285714285708,
+              "mean_difference": -25.32738095238095,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 3.690476190476197,
+              "cellwise_min": 2.7083333333333286,
+              "mean_difference": 3.154761904761905,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -19.980066894629203,
+              "cellwise_min": -20.371453497271375,
+              "mean_difference": -20.13076319475154,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.33817271765924195,
+              "cellwise_min": -0.35707039241497496,
+              "mean_difference": -0.3463235798176311,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -1.237462770936439,
+              "cellwise_min": -1.5348947111624796,
+              "mean_difference": -1.4353070303062079,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.2771847918422452,
+              "cellwise_min": 1.1550319750927684,
+              "mean_difference": 1.2041992549710585,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.20858336532900879,
+              "cellwise_min": 0.18360410853653697,
+              "mean_difference": 0.1978782511442354,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.36986880517193477,
+              "cellwise_min": 0.2968964412535904,
+              "mean_difference": 0.340182344669057,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.17265400328264602,
+              "cellwise_min": -0.18502682891190214,
+              "mean_difference": -0.17826702223619884,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -3.511904761904762,
+              "cellwise_min": -4.0476190476190474,
+              "mean_difference": -3.7896825396825395,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.50595238095238,
+              "cellwise_min": -11.220238095238095,
+              "mean_difference": -10.942460317460316,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.66071428571428,
+              "cellwise_min": -29.345238095238095,
+              "mean_difference": -29.047619047619047,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 11.552623516252083,
+              "cellwise_min": 7.765152373184151,
+              "mean_difference": 10.119707652053648,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": -0.5832647284170585,
+          "fallback_rate": 0.0,
+          "heating_kwh": -0.12470580125793473,
+          "mean_RH": 0.053578756463192434,
+          "mean_T": 0.03538224136488921,
+          "profit": -0.08962266713357447,
+          "resource_cost": -0.24782196055193792,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -1.4186507936507937,
+          "viol_RH": -14.134424603174603,
+          "viol_T": -18.51438492063492,
+          "yield": -21.090289230344485
+        }
+      },
+      "online_ridge_mpc": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": -0.4101916522262876,
+              "cellwise_min": -0.43032426302098625,
+              "mean_difference": -0.4232712540550363,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -1.9074644206916922,
+              "cellwise_min": -2.302686316192535,
+              "mean_difference": -2.0828710510091497,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.254472956907179,
+              "cellwise_min": 1.0530095344097248,
+              "mean_difference": 1.1289866799531012,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.20781025634502726,
+              "cellwise_min": 0.1657086439383555,
+              "mean_difference": 0.1808963734640372,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.1644775329448258,
+              "cellwise_min": 0.08159623127236593,
+              "mean_difference": 0.12358934532286625,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.21588513059205838,
+              "cellwise_min": -0.23294450489366048,
+              "mean_difference": -0.22538835892919215,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -1.6666666666666667,
+              "cellwise_min": -2.0238095238095237,
+              "mean_difference": -1.884920634920635,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -8.63095238095238,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.988095238095235,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.154761904761905,
+              "cellwise_min": -28.92857142857143,
+              "mean_difference": -28.472222222222225,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -4.279185746802227,
+              "cellwise_min": -9.108700626843188,
+              "mean_difference": -6.362438350395375,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": -0.727811904079924,
+              "cellwise_min": -0.7604272725675628,
+              "mean_difference": -0.745487475129854,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 0.3100714274778813,
+              "cellwise_min": 0.17798612188656726,
+              "mean_difference": 0.24864951020427384,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.7339552302158552,
+              "cellwise_min": -0.826056418195833,
+              "mean_difference": -0.7835655655173923,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.2438584228610896,
+              "cellwise_min": -0.2499761819394326,
+              "mean_difference": -0.24641317101542506,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.37089518828618395,
+              "cellwise_min": -0.3940361295422772,
+              "mean_difference": -0.3842166925567418,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.3016122369672748,
+              "cellwise_min": -0.31348406664707196,
+              "mean_difference": -0.30742061175130203,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.922619047619047,
+              "cellwise_min": -11.636904761904763,
+              "mean_difference": -11.319444444444443,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -19.315476190476186,
+              "cellwise_min": -20.089285714285708,
+              "mean_difference": -19.692460317460313,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -42.03171407834111,
+              "cellwise_min": -44.2200122618342,
+              "mean_difference": -43.227331519252665,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": -0.37940400000307006,
+              "cellwise_min": -0.8970479999292444,
+              "mean_difference": -0.701135999952459,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 4.271108424190763,
+              "cellwise_min": 3.953627976553799,
+              "mean_difference": 4.084822820565231,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.366226295193826,
+              "cellwise_min": -1.4596806406964191,
+              "mean_difference": -1.418664421090374,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.2935437163809702,
+              "cellwise_min": 0.2750533236881374,
+              "mean_difference": 0.2821923950725432,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.10034796727161144,
+              "cellwise_min": -0.47706509590001644,
+              "mean_difference": -0.33703300201683933,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.06723000508797894,
+              "cellwise_min": -0.2863802244262958,
+              "mean_difference": -0.2010980703019436,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -24.97023809523809,
+              "cellwise_min": -25.982142857142854,
+              "mean_difference": -25.376984126984127,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 3.1845238095238173,
+              "cellwise_min": 2.4404761904761756,
+              "mean_difference": 2.797619047619049,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -10.473623272474356,
+              "cellwise_min": -47.71533252039444,
+              "mean_difference": -33.633192019923875,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.318391696109412,
+              "cellwise_min": -0.34141291540512353,
+              "mean_difference": -0.3273639982080958,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 0.2459908847593013,
+              "cellwise_min": -0.5564804636189038,
+              "mean_difference": -0.2582676128541479,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.6826345666557643,
+              "cellwise_min": 1.488539558318351,
+              "mean_difference": 1.593231739670074,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.5538414369123927,
+              "cellwise_min": 0.46887591882590307,
+              "mean_difference": 0.4990816482814786,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.4268495630199194,
+              "cellwise_min": 0.34127635322085403,
+              "mean_difference": 0.3876876458375751,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.12810116074035482,
+              "cellwise_min": -0.15611456786847167,
+              "mean_difference": -0.14339687687724081,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -3.511904761904762,
+              "cellwise_min": -4.0476190476190474,
+              "mean_difference": -3.7896825396825395,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.50595238095238,
+              "cellwise_min": -11.220238095238095,
+              "mean_difference": -10.942460317460316,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.66071428571428,
+              "cellwise_min": -29.345238095238095,
+              "mean_difference": -29.047619047619047,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 16.920937196965383,
+              "cellwise_min": 13.323449530031212,
+              "mean_difference": 15.268173060020823,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": -0.5493146818363613,
+          "fallback_rate": 0.0,
+          "heating_kwh": 0.49808341672655176,
+          "mean_RH": 0.12999710825385216,
+          "mean_T": 0.17893931145065847,
+          "profit": -0.052493175853284946,
+          "resource_cost": -0.2193259794649196,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -1.4186507936507937,
+          "viol_RH": -14.156746031746032,
+          "viol_T": -18.603670634920636,
+          "yield": -16.988697207387773
+        }
+      },
+      "pid_baseline": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.03833999999999915,
+              "cellwise_min": 0.022679999999999145,
+              "mean_difference": 0.029843999999999093,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 32.473443813435345,
+              "cellwise_min": 32.353211610144285,
+              "mean_difference": 32.40026948746348,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -9.088448880688233,
+              "cellwise_min": -9.237164960295814,
+              "mean_difference": -9.17401864639559,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -1.2962628575778243,
+              "cellwise_min": -1.3437136742630926,
+              "mean_difference": -1.3200153394700862,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -1.7870983226341144,
+              "cellwise_min": -1.8660740694039442,
+              "mean_difference": -1.8216636389466778,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.7561759384672189,
+              "cellwise_min": 0.7491200174078994,
+              "mean_difference": 0.7532046404834186,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -1.0416666666666667,
+              "cellwise_min": -1.3988095238095237,
+              "mean_difference": -1.2698412698412698,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -8.601190476190474,
+              "cellwise_min": -9.25595238095238,
+              "mean_difference": -8.968253968253967,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 31.726190476190478,
+              "cellwise_min": 30.952380952380956,
+              "mean_difference": 31.448412698412696,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -64.87364407663841,
+              "cellwise_min": -69.48475648930037,
+              "mean_difference": -66.77868740395367,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": -0.025919999999999277,
+              "cellwise_min": -0.0286199999999992,
+              "mean_difference": -0.027431999999999162,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -4.159241555238131,
+              "cellwise_min": -4.240906085948199,
+              "mean_difference": -4.190749697294515,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.5191229539408084,
+              "cellwise_min": 0.4692040395749615,
+              "mean_difference": 0.4931837722578649,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -1.2395520797313502,
+              "cellwise_min": -1.257245063475949,
+              "mean_difference": -1.2502876499615887,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.14398543837577193,
+              "cellwise_min": 0.1043401097484491,
+              "mean_difference": 0.12473663056537927,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.10703175916294783,
+              "cellwise_min": -0.1078335131247844,
+              "mean_difference": -0.10732197808016215,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.7738095238095238,
+              "cellwise_min": 0.7142857142857143,
+              "mean_difference": 0.7440476190476191,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -5.982142857142858,
+              "cellwise_min": -6.75595238095238,
+              "mean_difference": -6.408730158730158,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 22.023809523809533,
+              "cellwise_min": 21.339285714285708,
+              "mean_difference": 21.636904761904763,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 2.2594953281867447,
+              "cellwise_min": -0.17253451276906162,
+              "mean_difference": 1.088415780326083,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": -0.08143199999999773,
+              "cellwise_min": -0.08575199999999761,
+              "mean_difference": -0.08294399999999769,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.33118364591981264,
+              "cellwise_min": -0.3581956825921032,
+              "mean_difference": -0.34869646256142,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.4434393471365894,
+              "cellwise_min": -0.45101964661488125,
+              "mean_difference": -0.4467856982468514,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.41813805010042415,
+              "cellwise_min": 0.3840692510263253,
+              "mean_difference": 0.3978850457932701,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.46876498477308814,
+              "cellwise_min": -0.5082972049853094,
+              "mean_difference": -0.48245903054433964,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.041772298145730136,
+              "cellwise_min": -0.04420419330405889,
+              "mean_difference": -0.042807681134157415,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 2.261904761904762,
+              "cellwise_min": 2.113095238095238,
+              "mean_difference": 2.172619047619048,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": 1.1309523809523867,
+              "cellwise_min": 0.8630952380952408,
+              "mean_difference": 1.0019841269841312,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 0.0297619047619051,
+              "cellwise_min": -0.2083333333333286,
+              "mean_difference": -0.10912698412698063,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -31.908580182426135,
+              "cellwise_min": -34.53133739308538,
+              "mean_difference": -32.82916947990598,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": 0.08747999999999734,
+              "cellwise_min": 0.07138799999999779,
+              "mean_difference": 0.08182799999999742,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 31.593589528498327,
+              "cellwise_min": 31.331418597868797,
+              "mean_difference": 31.462011049071105,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -11.767563855264626,
+              "cellwise_min": -11.88982725437836,
+              "mean_difference": -11.843370190224553,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.8882145128097889,
+              "cellwise_min": -0.8989122349183631,
+              "mean_difference": -0.892966689813249,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -1.8425659369059808,
+              "cellwise_min": -1.874515172288632,
+              "mean_difference": -1.854643417862378,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": 0.755940631976558,
+              "cellwise_min": 0.752212416621491,
+              "mean_difference": 0.7535893325817797,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -2.0238095238095237,
+              "cellwise_min": -2.6190476190476186,
+              "mean_difference": -2.371031746031746,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.50595238095238,
+              "cellwise_min": -11.220238095238095,
+              "mean_difference": -10.942460317460316,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 45.29761904761904,
+              "cellwise_min": 44.52380952380952,
+              "mean_difference": 44.8015873015873,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -68.12193673491822,
+              "cellwise_min": -69.91090876950477,
+              "mean_difference": -68.81588033003747,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.00032399999999991697,
+          "fallback_rate": 0.0,
+          "heating_kwh": 14.830708594169664,
+          "mean_RH": -5.2427476906522825,
+          "mean_T": -0.7663461583629134,
+          "profit": -1.0085073641970042,
+          "resource_cost": 0.3391660784627197,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -0.1810515873015873,
+          "viol_RH": -6.329365079365078,
+          "viol_T": 24.444444444444446,
+          "yield": -41.83383035839276
+        }
+      },
+      "robust_mpc": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": -0.4065112050151374,
+              "cellwise_min": -0.4184784303694913,
+              "mean_difference": -0.4127094305951304,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -2.524968865718037,
+              "cellwise_min": -2.8757063123558915,
+              "mean_difference": -2.692459767356118,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.1183600884212979,
+              "cellwise_min": 0.9153589798248163,
+              "mean_difference": 0.9991244697917807,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.002590432287382427,
+              "cellwise_min": -0.049915389743853567,
+              "mean_difference": -0.02769352721676081,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.2336890184725604,
+              "cellwise_min": 0.16870488033890574,
+              "mean_difference": 0.19442140168473424,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.2312390239586446,
+              "cellwise_min": -0.2414995870556511,
+              "mean_difference": -0.2348875911317249,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -1.6666666666666667,
+              "cellwise_min": -2.0238095238095237,
+              "mean_difference": -1.884920634920635,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -8.63095238095238,
+              "cellwise_min": -9.285714285714285,
+              "mean_difference": -8.988095238095235,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.154761904761905,
+              "cellwise_min": -28.92857142857143,
+              "mean_difference": -28.472222222222225,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -0.4881605364431607,
+              "cellwise_min": -3.951205127623325,
+              "mean_difference": -2.529136840436877,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": -0.36374427790471575,
+              "cellwise_min": -0.3799442519267693,
+              "mean_difference": -0.3699362374605443,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -1.3137560353592317,
+              "cellwise_min": -1.5424613564420717,
+              "mean_difference": -1.4383637994733889,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.151667940640408,
+              "cellwise_min": -0.20534460339446525,
+              "mean_difference": -0.18013188385013734,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.2743224294474462,
+              "cellwise_min": -0.2815680615291605,
+              "mean_difference": -0.2769176236282694,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.02841173091977467,
+              "cellwise_min": -0.03944366277070088,
+              "mean_difference": -0.034862102117525495,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.1828050596883245,
+              "cellwise_min": -0.19292644560058347,
+              "mean_difference": -0.1882542161894231,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.922619047619047,
+              "cellwise_min": -11.636904761904763,
+              "mean_difference": -11.32936507936508,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -19.315476190476186,
+              "cellwise_min": -20.059523809523803,
+              "mean_difference": -19.672619047619044,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -13.201049413006103,
+              "cellwise_min": -14.52313177320525,
+              "mean_difference": -13.944769894184219,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": -0.34020004802912873,
+              "cellwise_min": -0.3422520528801092,
+              "mean_difference": -0.3408840515474984,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": 4.244865682313363,
+              "cellwise_min": 3.986724185129788,
+              "mean_difference": 4.133927603413877,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -1.4053760766253447,
+              "cellwise_min": -1.4605767568992576,
+              "mean_difference": -1.4356078553204743,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.2937039946884994,
+              "cellwise_min": 0.2775935365922422,
+              "mean_difference": 0.28820412138731416,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": -0.06701163358643747,
+              "cellwise_min": -0.08548932076336335,
+              "mean_difference": -0.07516449841822966,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.04670823271199409,
+              "cellwise_min": -0.05174750530019878,
+              "mean_difference": -0.048669716635940774,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -24.940476190476186,
+              "cellwise_min": -25.922619047619044,
+              "mean_difference": -25.35714285714285,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 3.2142857142857153,
+              "cellwise_min": 2.6488095238095184,
+              "mean_difference": 2.8670634920634916,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": -7.422446180414738,
+              "cellwise_min": -8.315170791187029,
+              "mean_difference": -7.739638440885642,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": -0.3214644859235305,
+              "cellwise_min": -0.34470364725047964,
+              "mean_difference": -0.3321907301092095,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -1.301158868930088,
+              "cellwise_min": -1.7176100359241175,
+              "mean_difference": -1.5614069603486225,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.4917277137762994,
+              "cellwise_min": 1.3560699720452902,
+              "mean_difference": 1.418724341713092,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.19262376660053881,
+              "cellwise_min": 0.16119952958763406,
+              "mean_difference": 0.18123721132987272,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.44182370473743404,
+              "cellwise_min": 0.38077101056840235,
+              "mean_difference": 0.40810918495960696,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.16475957583162404,
+              "cellwise_min": -0.18284776402094094,
+              "mean_difference": -0.17521386975943698,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": -3.511904761904762,
+              "cellwise_min": -4.0476190476190474,
+              "mean_difference": -3.7896825396825395,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -10.50595238095238,
+              "cellwise_min": -11.220238095238095,
+              "mean_difference": -10.942460317460316,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": -28.66071428571428,
+              "cellwise_min": -29.345238095238095,
+              "mean_difference": -29.047619047619047,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 16.185996294780807,
+              "cellwise_min": 13.500714671048627,
+              "mean_difference": 14.555957200010615,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": -0.36393011242809564,
+          "fallback_rate": 0.0,
+          "heating_kwh": -0.3895757309410632,
+          "mean_RH": 0.20052726808356525,
+          "mean_T": 0.041207545468039175,
+          "profit": 0.12312599652714651,
+          "resource_cost": -0.16175634842913142,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": -1.4186507936507937,
+          "viol_RH": -14.154265873015873,
+          "viol_T": -18.581349206349206,
+          "yield": -2.4143969938740306
+        }
+      },
+      "thermostat_baseline": {
+        "n_cells": 12,
+        "per_season": {
+          "autumn": {
+            "co2_kg": {
+              "cellwise_max": 0.016739999999999755,
+              "cellwise_min": -0.0035639999999999006,
+              "mean_difference": 0.003995999999999962,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -3.255000000000077,
+              "cellwise_min": -3.292500000000068,
+              "mean_difference": -3.267500000000078,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 1.0734941959313886,
+              "cellwise_min": 0.9296045230672547,
+              "mean_difference": 0.9909850228902476,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.032953096584984465,
+              "cellwise_min": -0.07873073316178036,
+              "mean_difference": -0.05501381289533095,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.3442105898508476,
+              "cellwise_min": 0.27987337176971394,
+              "mean_difference": 0.30557297994609084,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.06823574999999726,
+              "cellwise_min": -0.07590617999999894,
+              "mean_difference": -0.07301672999999731,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.4464285714285714,
+              "cellwise_min": -0.20833333333333304,
+              "mean_difference": 0.10912698412698418,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -0.6845238095238084,
+              "cellwise_min": -1.6666666666666652,
+              "mean_difference": -1.1210317460317445,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 9.226190476190474,
+              "cellwise_min": 8.92857142857143,
+              "mean_difference": 9.047619047619047,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 16.76902561567806,
+              "cellwise_min": 12.810319485607351,
+              "mean_difference": 14.534765621630868,
+              "n_cells": 3
+            }
+          },
+          "spring": {
+            "co2_kg": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -3.8212500000000933,
+              "cellwise_min": -4.140000000000091,
+              "mean_difference": -4.022500000000093,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.8711765939922032,
+              "cellwise_min": 0.7916216190760679,
+              "mean_difference": 0.8411241448564368,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.20473896393895785,
+              "cellwise_min": -0.22986117636885162,
+              "mean_difference": -0.214504905818074,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.1840991510989909,
+              "cellwise_min": 0.1626368977023258,
+              "mean_difference": 0.17554947999484405,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.08735377499999986,
+              "cellwise_min": -0.0946404000000004,
+              "mean_difference": -0.09195434999999996,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.767857142857144,
+              "cellwise_min": -3.1547619047619033,
+              "mean_difference": -2.9662698412698414,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 8.36309523809524,
+              "cellwise_min": 7.202380952380956,
+              "mean_difference": 7.757936507936511,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 6.046586006186885,
+              "cellwise_min": 4.2497811063952895,
+              "mean_difference": 5.224695624677717,
+              "n_cells": 3
+            }
+          },
+          "summer": {
+            "co2_kg": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -0.16874999999999968,
+              "cellwise_min": -0.2062499999999998,
+              "mean_difference": -0.18874999999999972,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": -0.07168074313419481,
+              "cellwise_min": -0.18795101129393288,
+              "mean_difference": -0.13311974370177873,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": 0.031070130849649047,
+              "cellwise_min": 0.014999341654799991,
+              "mean_difference": 0.021232775154970795,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.03178587612473471,
+              "cellwise_min": 0.021151358484170046,
+              "mean_difference": 0.027067636051937072,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.0038576250000004197,
+              "cellwise_min": -0.004714875000000673,
+              "mean_difference": -0.0043148250000006145,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -2.4999999999999964,
+              "cellwise_min": -4.04761904761904,
+              "mean_difference": -3.025793650793647,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 0.2380952380952408,
+              "cellwise_min": 0.0297619047619051,
+              "mean_difference": 0.1190476190476204,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 1.7133688202959547,
+              "cellwise_min": 1.0808583427606209,
+              "mean_difference": 1.4220506907460428,
+              "n_cells": 3
+            }
+          },
+          "winter": {
+            "co2_kg": {
+              "cellwise_max": 0.04049999999999887,
+              "cellwise_min": 0.024191999999999547,
+              "mean_difference": 0.03434399999999912,
+              "n_cells": 3
+            },
+            "fallback_rate": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "heating_kwh": {
+              "cellwise_max": -2.0737499999997766,
+              "cellwise_min": -2.4487499999997766,
+              "mean_difference": -2.3224999999997613,
+              "n_cells": 3
+            },
+            "mean_RH": {
+              "cellwise_max": 0.22161566594326132,
+              "cellwise_min": 0.1190506064635315,
+              "mean_difference": 0.1577100386782225,
+              "n_cells": 3
+            },
+            "mean_T": {
+              "cellwise_max": -0.1901009464521337,
+              "cellwise_min": -0.2645147689235152,
+              "mean_difference": -0.23010701690937552,
+              "n_cells": 3
+            },
+            "profit": {
+              "cellwise_max": 0.16801049680984015,
+              "cellwise_min": 0.14497774750533843,
+              "mean_difference": 0.15724444368677423,
+              "n_cells": 3
+            },
+            "resource_cost": {
+              "cellwise_max": -0.03724528499999713,
+              "cellwise_min": -0.0397898999999966,
+              "mean_difference": -0.03866786999999731,
+              "n_cells": 3
+            },
+            "solver_nonoptimal": {
+              "cellwise_max": 0.0,
+              "cellwise_min": 0.0,
+              "mean_difference": 0.0,
+              "n_cells": 3
+            },
+            "viol_CO2": {
+              "cellwise_max": 0.833333333333333,
+              "cellwise_min": 0.32738095238095255,
+              "mean_difference": 0.595238095238095,
+              "n_cells": 3
+            },
+            "viol_RH": {
+              "cellwise_max": -5.029761904761904,
+              "cellwise_min": -5.654761904761905,
+              "mean_difference": -5.367063492063493,
+              "n_cells": 3
+            },
+            "viol_T": {
+              "cellwise_max": 4.791666666666668,
+              "cellwise_min": 3.720238095238095,
+              "mean_difference": 4.176587301587301,
+              "n_cells": 3
+            },
+            "yield": {
+              "cellwise_max": 8.172825738115193,
+              "cellwise_min": 6.574240469083861,
+              "mean_difference": 7.4110358554235445,
+              "n_cells": 3
+            }
+          }
+        },
+        "pooled": {
+          "co2_kg": 0.009584999999999769,
+          "fallback_rate": 0.0,
+          "heating_kwh": -2.450312499999983,
+          "mean_RH": 0.46417486568078203,
+          "mean_T": -0.11959824011695241,
+          "profit": 0.16635863491991154,
+          "resource_cost": -0.0519884437499988,
+          "solver_nonoptimal": 0.0,
+          "viol_CO2": 0.1760912698412698,
+          "viol_RH": -3.1200396825396814,
+          "viol_T": 5.27529761904762,
+          "yield": 7.148136948119543
+        }
+      }
+    },
+    "sign_convention": "positive mean_difference favours the comparator over onoff_value_four_season"
+  }
+}

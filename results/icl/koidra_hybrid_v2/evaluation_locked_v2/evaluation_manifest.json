@@ -1,0 +1,80 @@
+{
+  "checkpoint_path": "C:\\cea-icl-mpc\\results\\icl\\koidra_hybrid_v2\\icl_surrogate.pt",
+  "checkpoint_sha256": "e9056ea9a981b2bbd61a06f8cf33612a62272bc173667b1e929f075d2fbbcb27",
+  "config_path": "C:\\cea-icl-mpc\\configs\\koidra_lettuce_weather.yaml",
+  "evaluation_identity": {
+    "biomass_interpolated": false,
+    "biomass_role": "sparse_destructive_stage_audit_metadata_only",
+    "biomass_used_in_input": false,
+    "biomass_used_in_target": false,
+    "checkpoint_frozen_before_eval_data_load": true,
+    "checkpoint_sha256": "e9056ea9a981b2bbd61a06f8cf33612a62272bc173667b1e929f075d2fbbcb27",
+    "data_root": "C:\\cea-icl-mpc\\CEA\\Data_and_Documents-20260701T215200Z-3-001\\Data_and_Documents\\from_CEA_open_dataset\\GH_Lettuce\\Koidra.AGC2022.1",
+    "data_source": "koidra_climate_transitions_v2",
+    "eval_data_sha256": "dd3f28b2c23d033813591eb02e43ab54f4bf3e41514ec0c75fa9f53266af3652",
+    "eval_team": "Reference",
+    "evaluation_seed": 101,
+    "evaluation_unit": "non_overlapping_windows_from_one_team",
+    "input_channels": [
+      "C",
+      "T",
+      "H",
+      "u_co2_proxy",
+      "u_vent_proxy",
+      "u_heat_proxy",
+      "I_out",
+      "C_out",
+      "T_out",
+      "H_out"
+    ],
+    "measurement_protocol": "koidra_climate_cth_no_biomass_interpolation_v2",
+    "n_regimes": 13,
+    "n_steps": 200,
+    "split_data_sha256": {
+      "test_reference": "dd3f28b2c23d033813591eb02e43ab54f4bf3e41514ec0c75fa9f53266af3652",
+      "train": "9c2159374a72f98c8fceca735220569f8f29ed4ac29d1127caf5517f34c80bc5",
+      "validation_cva": "d91b606756c45c528e415952f03ab4653a87e940870783aa1e5e2cdeb9f7a744"
+    },
+    "split_protocol": "team_disjoint_train_validation_test_v1",
+    "target_channels": [
+      "C",
+      "T",
+      "H"
+    ],
+    "task_progress_role": "normalized_within_team_time_not_measured_plant_stage",
+    "task_starts": [
+      3400,
+      400,
+      2400,
+      600,
+      200,
+      1800,
+      1400,
+      0,
+      2200,
+      2600,
+      3200,
+      1600,
+      1000
+    ],
+    "team_sets_disjoint": true,
+    "test_interpretation": "locked_reference_re_evaluation_not_pristine_confirmation",
+    "training_teams": [
+      "DigitalCucumbers",
+      "Koala",
+      "MondayLettuce",
+      "VeggieMight"
+    ],
+    "transpiration_role": "not_in_climate_transition_tensor",
+    "validation_team": "CVA",
+    "window_stride": 200,
+    "windows_overlap": false
+  },
+  "output_sha256": {
+    "adaptation_curve.npz": "e09e6e2ea639f01d173d5ff3a7d691bdf756a7e8b9102275d5b1bde0fbc9340c",
+    "evolution_capture.png": "346ccbfd39d06c56bb8c680f422ca3c80c3303e2ef781aadcbd846473852337a",
+    "metrics.json": "f6fe5eff301ea29040b0c4a3e79779e0b12a9af12eb0c3016b17260c12b66ab5"
+  },
+  "schema_version": 1,
+  "status": "completed"
+}

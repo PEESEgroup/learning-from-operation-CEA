@@ -1,0 +1,8 @@
+# Rule-based on/off baseline.
+model: {kind: van_henten, dt_seconds: 900, biological_evolution: true, regime_seed: 0,
+        biological_calibration_path: results/calibration/lettuce_biology_v3/calibration.json}
+controller: {kind: thermostat, objective: profit,
+             energy_scope: [grid_cost, co2_cost, crop_revenue]}
+transformer: {d_model: 128, n_layers: 6, n_heads: 4, max_context_pairs: 128}
+run: {seed: 0, horizon_days: 35, out_dir: results, tag: thermostat_baseline,
+      regime_split: eval, regime_idx: 0}

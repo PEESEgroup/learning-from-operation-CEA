@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or its evaluation records, please cite the article below."
+title: "Learning from operation without retraining: in-context adaptation for constrained model predictive control of coupled crop-climate dynamics"
+abstract: >-
+  Research code, per-figure source data, and accepted closed-loop evaluation records for a
+  constrained model predictive controller whose entire online adaptation state is an ordered
+  record of completed state-input-disturbance-response transitions, applied to the coupled
+  crop-climate dynamics of a greenhouse. The model weights, plant parameters, physical
+  balances, actuator limits, and climate bands all remain fixed during operation.
+type: software
+license: MIT
+repository-code: "https://github.com/PEESEgroup/learning-from-operation-CEA"
+authors:
+  - family-names: Liu
+    given-names: Xiao
+    affiliation: "College of Engineering, Cornell University, Ithaca, NY 14853, USA"
+  - family-names: You
+    given-names: Fengqi
+    email: fengqi.you@cornell.edu
+    affiliation: "College of Engineering, Cornell University, Ithaca, NY 14853, USA"
+keywords:
+  - model predictive control
+  - in-context learning
+  - constrained nonlinear systems
+  - learning-based control
+  - adaptation without retraining
+  - greenhouse climate control
+preferred-citation:
+  type: article
+  title: "Learning from operation without retraining: in-context adaptation for constrained model predictive control of coupled crop-climate dynamics"
+  authors:
+    - family-names: Liu
+      given-names: Xiao
+    - family-names: You
+      given-names: Fengqi
+  year: 2026
+  notes: "Manuscript under review. Update this entry with journal, volume, pages, and DOI on acceptance."

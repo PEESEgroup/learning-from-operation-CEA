@@ -1,0 +1,315 @@
+{
+  "allowed_config_differences": [
+    "controller.kind",
+    "controller.on_off_heat_setpoint_margin_c",
+    "controller.on_off_vent_setpoint_margin_c",
+    "controller.on_off_deadband_t_c",
+    "controller.on_off_rh_setpoint_margin_pct",
+    "controller.on_off_deadband_rh_pct",
+    "controller.on_off_co2_setpoint_margin_ppm",
+    "controller.on_off_deadband_co2_ppm",
+    "controller.on_off_vent_min_frac",
+    "controller.on_off_min_dwell_steps",
+    "controller.on_off_co2_inhibit_when_venting",
+    "model.weather_source",
+    "run.tag"
+  ],
+  "commissioning_fixed": {
+    "deadband_co2_ppm": 100.0,
+    "deadband_rh_pct": 4.0
+  },
+  "commissioning_grid": {
+    "co2_inhibit_when_venting": [
+      true,
+      false
+    ],
+    "co2_setpoint_margin_ppm": [
+      50.0,
+      200.0
+    ],
+    "deadband_t_c": [
+      0.5,
+      2.0
+    ],
+    "heat_setpoint_margin_c": [
+      0.5,
+      1.5
+    ],
+    "min_dwell_steps": [
+      1,
+      4
+    ],
+    "rh_setpoint_margin_pct": [
+      2.0,
+      6.0
+    ],
+    "vent_min_frac": [
+      0.0,
+      0.04
+    ],
+    "vent_setpoint_margin_c": [
+      0.5,
+      1.5
+    ]
+  },
+  "commissioning_grid_name": "compact",
+  "common_physical_envelope": {
+    "actuator_limits": {
+      "du_max_frac": 0.1,
+      "u_co2_max": 1.2,
+      "u_heat_max": 150.0,
+      "u_vent_max": 7.5
+    },
+    "climate_constraints": {
+      "CO2_max": 1000.0,
+      "CO2_min": 0.0,
+      "RH_max": 85.0,
+      "RH_min": 50.0,
+      "T_max_day": 20.0,
+      "T_max_night": 15.0,
+      "T_min_day": 15.0,
+      "T_min_night": 10.0,
+      "radiation_day_threshold": 10.0
+    },
+    "economics": {
+      "cost_co2": 0.42,
+      "cost_heat": 6.35e-09,
+      "price_fixed": 1.8,
+      "price_per_kg": 16.0
+    },
+    "rate_limit_note": "relay commands are binary; GreenhouseEnv.clip_action applies the same du_max_frac rate limit to every controller, so delivered actions are rate-limited relays"
+  },
+  "completed_at": "2026-07-28T09:01:19-0400",
+  "derivation_parent": "configs/baseline_thermostat.yaml",
+  "derivation_parent_sha256": "730eb581e309169762f5781a1a77200c1a8843482e900ea5e008280d69142b31",
+  "designs": {
+    "four_season": {
+      "accepted_record": "results/four_season/four_season_no_effort_v1",
+      "child_bundle": "results/on_off_experiment/on_off_20260728-085635/designs/four_season/benchmark/four_season_20260728-090017",
+      "command": "C:\\cea-icl-mpc\\.venv\\Scripts\\python.exe C:\\cea-icl-mpc\\scripts\\run_four_season_benchmark.py --configs C:\\cea-icl-mpc\\configs\\on_off\\onoff_value_four_season.yaml C:\\cea-icl-mpc\\configs\\on_off\\onoff_safe_four_season.yaml --seasons spring,summer,autumn,winter --seeds 0,1,2 --regime-idxs 3 --horizon-days 35.0 --summary-dir C:\\cea-icl-mpc\\results\\on_off_experiment\\on_off_20260728-085635\\designs\\four_season\\benchmark --proposed onoff_value_four_season --operation-comparator onoff_safe_four_season",
+      "comparator_join_status": "partially_verified",
+      "configs": {
+        "onoff_safe": {
+          "config": "configs/on_off/onoff_safe_four_season.yaml",
+          "config_sha256": "28f4439e7e93c417f7fd694b923b198dd47e8a81b55ff98a94719f3721dc910d",
+          "label": "onoff_safe_four_season"
+        },
+        "onoff_value": {
+          "config": "configs/on_off/onoff_value_four_season.yaml",
+          "config_sha256": "89952150dfb62cee105f54b2583fa1ec205f441000b4fb06af4d0bde1fc58c69",
+          "label": "onoff_value_four_season"
+        }
+      },
+      "labels": [
+        "det_mpc",
+        "icmpc_default",
+        "icmpc_no_context",
+        "online_ridge_mpc",
+        "onoff_safe_four_season",
+        "onoff_value_four_season",
+        "pid_baseline",
+        "robust_mpc",
+        "thermostat_baseline"
+      ],
+      "n_ok_rows": 108,
+      "n_rows": 108,
+      "relay_labels": [
+        "onoff_value_four_season",
+        "onoff_safe_four_season"
+      ],
+      "runner": "scripts/run_four_season_benchmark.py",
+      "seasons": [
+        "autumn",
+        "spring",
+        "summer",
+        "winter"
+      ]
+    }
+  },
+  "evaluation_designs": {
+    "four_season": {
+      "accepted_record": "results/four_season/four_season_no_effort_v1",
+      "descriptive_axes": [
+        "season",
+        "weather_seed"
+      ],
+      "design": "four named synthetic climatologies x weather seed x one fixed simulated biological regime",
+      "external": true,
+      "external_runner": "scripts/run_four_season_benchmark.py",
+      "label_suffix": "_four_season",
+      "reference_label": "icmpc_default",
+      "regime_idxs": [
+        3
+      ],
+      "role": "seasonal_sensitivity",
+      "seasons": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "weather_source": "synthetic"
+    }
+  },
+  "external_designs": {
+    "four_season": {
+      "accepted_record": "results/four_season/four_season_no_effort_v1",
+      "child_bundle": "results/on_off_experiment/on_off_20260728-085635/designs/four_season/benchmark/four_season_20260728-090017",
+      "command": "C:\\cea-icl-mpc\\.venv\\Scripts\\python.exe C:\\cea-icl-mpc\\scripts\\run_four_season_benchmark.py --configs C:\\cea-icl-mpc\\configs\\on_off\\onoff_value_four_season.yaml C:\\cea-icl-mpc\\configs\\on_off\\onoff_safe_four_season.yaml --seasons spring,summer,autumn,winter --seeds 0,1,2 --regime-idxs 3 --horizon-days 35.0 --summary-dir C:\\cea-icl-mpc\\results\\on_off_experiment\\on_off_20260728-085635\\designs\\four_season\\benchmark --proposed onoff_value_four_season --operation-comparator onoff_safe_four_season",
+      "configs": {
+        "onoff_safe": {
+          "config": "configs/on_off/onoff_safe_four_season.yaml",
+          "config_sha256": "28f4439e7e93c417f7fd694b923b198dd47e8a81b55ff98a94719f3721dc910d",
+          "label": "onoff_safe_four_season"
+        },
+        "onoff_value": {
+          "config": "configs/on_off/onoff_value_four_season.yaml",
+          "config_sha256": "89952150dfb62cee105f54b2583fa1ec205f441000b4fb06af4d0bde1fc58c69",
+          "label": "onoff_value_four_season"
+        }
+      },
+      "runner": "scripts/run_four_season_benchmark.py"
+    }
+  },
+  "feasibility_standard": {
+    "viol_CO2": 0.55,
+    "viol_RH": 0.03,
+    "viol_T": 0.0
+  },
+  "generated_relay_configs": {
+    "onoff_safe": {
+      "designs": {
+        "four_season": {
+          "config": "configs/on_off/onoff_safe_four_season.yaml",
+          "config_sha256": "28f4439e7e93c417f7fd694b923b198dd47e8a81b55ff98a94719f3721dc910d",
+          "label": "onoff_safe_four_season"
+        },
+        "primary_koidra_replay": {
+          "config": "configs/on_off/onoff_safe_koidra_weather.yaml",
+          "config_sha256": "e5bfc7b38516c56458161e7f3d3b5b911f7f67e63a3899fa37c9a17a15fd7f89",
+          "label": "onoff_safe_koidra_weather"
+        },
+        "secondary_same_generator": {
+          "config": "configs/on_off/onoff_safe.yaml",
+          "config_sha256": "4d6b4bdb71178a09b5ab4614b75cfe3cd86d1788817a403b10ea1752d9d4cce9",
+          "label": "onoff_safe"
+        }
+      },
+      "tuning": {
+        "co2_inhibit_when_venting": true,
+        "co2_setpoint_margin_ppm": 200.0,
+        "deadband_co2_ppm": 100.0,
+        "deadband_rh_pct": 4.0,
+        "deadband_t_c": 0.5,
+        "heat_setpoint_margin_c": 1.5,
+        "min_dwell_steps": 1,
+        "rh_setpoint_margin_pct": 2.0,
+        "vent_min_frac": 0.04,
+        "vent_setpoint_margin_c": 1.5
+      }
+    },
+    "onoff_value": {
+      "designs": {
+        "four_season": {
+          "config": "configs/on_off/onoff_value_four_season.yaml",
+          "config_sha256": "89952150dfb62cee105f54b2583fa1ec205f441000b4fb06af4d0bde1fc58c69",
+          "label": "onoff_value_four_season"
+        },
+        "primary_koidra_replay": {
+          "config": "configs/on_off/onoff_value_koidra_weather.yaml",
+          "config_sha256": "54d33a45f6bcc6f1338d86e6bd3cf357aca4575e8fa192673b9b71d383f6cfbb",
+          "label": "onoff_value_koidra_weather"
+        },
+        "secondary_same_generator": {
+          "config": "configs/on_off/onoff_value.yaml",
+          "config_sha256": "402eab438d999195c7c9c3e56ded1edf7068984e0c88d893af0e15d8f282955d",
+          "label": "onoff_value"
+        }
+      },
+      "tuning": {
+        "co2_inhibit_when_venting": false,
+        "co2_setpoint_margin_ppm": 50.0,
+        "deadband_co2_ppm": 100.0,
+        "deadband_rh_pct": 4.0,
+        "deadband_t_c": 0.5,
+        "heat_setpoint_margin_c": 0.5,
+        "min_dwell_steps": 1,
+        "rh_setpoint_margin_pct": 2.0,
+        "vent_min_frac": 0.0,
+        "vent_setpoint_margin_c": 0.5
+      }
+    }
+  },
+  "horizon_days": 35.0,
+  "n_excluded_tunings": 0,
+  "n_grid_points": 256,
+  "n_well_posed_tunings": 256,
+  "protocol": "traditional_two_position_on_off_control",
+  "run_id": "on_off_20260728-085635",
+  "runtime_versions": {
+    "gurobipy": "13.0.2",
+    "numpy": "2.4.6",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.7",
+    "scipy": "1.17.1",
+    "torch": "2.13.0+cu126"
+  },
+  "schema_version": 1,
+  "scope_limits": [
+    "simulated greenhouse, crop, actions, and benchmark net value",
+    "recorded Koidra weather is exogenous forcing only",
+    "no relay wear, valve dynamics, or equipment change is modelled",
+    "comparator rows are joined from accepted records, not recomputed"
+  ],
+  "selection": {
+    "onoff_compliant": {
+      "available": false,
+      "rule": "maximum mean net value among tunings meeting the main-text feasibility standard on the tuning design; unavailable if the qualifying set is empty",
+      "tuning_key": null
+    },
+    "onoff_safe": {
+      "available": true,
+      "rule": "minimum mean total time outside the climate envelopes on the tuning design, ties broken by higher mean net value",
+      "tuning_key": "def68fe3685d"
+    },
+    "onoff_value": {
+      "available": true,
+      "rule": "maximum mean net value over the tuning design",
+      "tuning_key": "bc355cb05719"
+    }
+  },
+  "selection_rules": {
+    "onoff_compliant": "maximum mean net value among tunings meeting the main-text feasibility standard on the tuning design; unavailable if the qualifying set is empty",
+    "onoff_safe": "minimum mean total time outside the climate envelopes on the tuning design, ties broken by higher mean net value",
+    "onoff_value": "maximum mean net value over the tuning design"
+  },
+  "started_at": "2026-07-28T08:56:35-0400",
+  "status": "completed",
+  "tuning_design": {
+    "commissioning_scope": "one year-round commissioning selected on the pooled seasonal mean",
+    "disjointness": "tuning weather seeds and the train regime split are disjoint from every evaluation cell, so no evaluation cell is used for commissioning selection",
+    "n_cells": 12,
+    "regime_idxs": [
+      0
+    ],
+    "regime_split": "train",
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "sweep_workers": 16,
+    "weather_seeds": [
+      300,
+      301,
+      302
+    ],
+    "weather_source": "synthetic"
+  }
+}

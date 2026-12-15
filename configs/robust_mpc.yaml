@@ -1,0 +1,15 @@
+# Constraint-tightened analytic MPC under bounded additive state uncertainty.
+model: {kind: van_henten, dt_seconds: 900, transpiration: van_henten,
+        biological_evolution: true, regime_seed: 0, weather_source: synthetic,
+        biological_calibration_path: results/calibration/lettuce_biology_v3/calibration.json}
+controller: {kind: robust_mpc, horizon: 15, forecaster: perfect,
+             forecast_noise_std: 0.0, forecast_window: 64, objective: profit,
+             energy_scope: [grid_cost, co2_cost, crop_revenue],
+             linearization_mode: trajectory, linearization_iterations: 2,
+             robust_tightening: true,
+             robust_state_uncertainty: [0.00001, 0.00002, 0.15, 0.00015],
+             r_effort: 0.0, slack_penalty: 1000.0}
+transformer: {d_model: 128, n_layers: 6, n_heads: 4, max_context_pairs: 128,
+              n_train_regimes: 100, n_pairs_per_task: 200}
+run: {seed: 0, horizon_days: 35, out_dir: results, tag: robust_mpc,
+      regime_split: eval, regime_idx: 0}

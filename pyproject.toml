@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cea-icl-mpc"
+version = "1.0.0"
+description = "In-context model predictive control for greenhouse climate and resource scheduling: fixed-weight adaptation from completed operating transitions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Xiao Liu" },
+  { name = "Fengqi You", email = "fengqi.you@cornell.edu" },
+]
+keywords = [
+  "greenhouse climate control",
+  "model predictive control",
+  "in-context learning",
+  "controlled environment agriculture",
+]
+classifiers = [
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+  "pyyaml>=6.0",
+  "torch>=2.1",
+  "gurobipy>=11.0",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7",
+  "tqdm>=4.66",
+  "rich>=13.0",
+]
+
+[project.urls]
+Repository = "https://github.com/PEESEgroup/learning-from-operation-CEA"
+Issues = "https://github.com/PEESEgroup/learning-from-operation-CEA/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "ruff>=0.4", "black>=24.0"]
+hf = ["transformers>=4.40"]
+gp = ["gpytorch>=1.11"]
+
+# Top-level packages match the folders the repository is organised around.
+[tool.setuptools]
+packages = ["common", "modeling", "algorithm", "plotting", "experiments"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

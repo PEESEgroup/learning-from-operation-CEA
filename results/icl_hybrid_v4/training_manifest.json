@@ -1,0 +1,36 @@
+{
+  "checkpoint_hash_algorithm": "sha256",
+  "manifest_finalizer_checkpoint_mutation_performed": false,
+  "primary_checkpoint": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\icl_surrogate.pt",
+  "primary_checkpoint_sha256": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+  "runs": [
+    {
+      "best_step": 750,
+      "best_validation_loss": 0.11554890777915716,
+      "checkpoint": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\seed_0\\icl_surrogate.pt",
+      "checkpoint_sha256": "4f6185bc6de3f4796cc035a782a46387d5eb039eb717695749e45c91438d947a",
+      "seed": 0
+    },
+    {
+      "best_step": 675,
+      "best_validation_loss": 0.11909316945821047,
+      "checkpoint": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\seed_1\\icl_surrogate.pt",
+      "checkpoint_sha256": "0fdc9d6c5c4fa4af0c7ed63773a8ca26b07a4080fd2edc8ac6c5268bd04bf6ea",
+      "seed": 1
+    },
+    {
+      "best_step": 825,
+      "best_validation_loss": 0.11196755059063435,
+      "checkpoint": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\seed_2\\icl_surrogate.pt",
+      "checkpoint_sha256": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+      "seed": 2
+    }
+  ],
+  "schema_version": 2,
+  "selected_checkpoint": "C:\\cea-icl-mpc\\results\\icl_hybrid_v4\\seed_2\\icl_surrogate.pt",
+  "selected_checkpoint_sha256": "9ebb313c9e6d3d15d48e705bd7d5541af5931b27ab8e9174f75b09be2310a7eb",
+  "selected_seed": 2,
+  "selection_metric": "validation_total_loss",
+  "selection_verification": "minimum_validation_total_loss_and_primary_byte_identity",
+  "selection_verified": true
+}

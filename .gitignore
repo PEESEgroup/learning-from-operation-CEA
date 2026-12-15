@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# External data is never committed; see data/README.md
+data/**
+!data/README.md
+!data/.gitkeep
+
+# Heavy experiment artifacts. The accepted summaries under results/ are tracked;
+# checkpoints, arrays, and per-run trajectories are not.
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+experiments/records/**
+!experiments/records/.gitkeep
+results/**/trajectories/
+results/**/logs/
+results/**/*_parts_*/
+
+# Locally generated figures (paper/figures/ is the tracked, published set)
+figures/
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.log
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.out
+*.spl
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Scratch
+tmp/
+outputs/

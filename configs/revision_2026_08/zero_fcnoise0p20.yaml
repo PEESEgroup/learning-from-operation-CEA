@@ -1,0 +1,83 @@
+# Imperfect weather-preview sensitivity.  Derived from the matching
+# configs/koidra_weather_benchmark config; only controller.forecast_noise_std
+# and run.tag differ.  The preview is the realised weather corrupted by
+# multiplicative noise, so the controller no longer has perfect foresight.
+model:
+  kind: van_henten
+  dt_seconds: 900
+  transpiration: van_henten
+  biological_evolution: true
+  regime_seed: 0
+  weather_source: koidra_lettuce_2022_1
+  biological_calibration_path: results/calibration/lettuce_biology_v3/calibration.json
+controller:
+  kind: in_context_mpc
+  horizon: 15
+  n_context: 0
+  forecaster: perfect
+  forecast_noise_std: 0.2
+  forecast_window: 64
+  objective: profit
+  energy_scope:
+  - grid_cost
+  - co2_cost
+  - crop_revenue
+  surrogate_checkpoint: results/icl_hybrid_v4/icl_surrogate.pt
+  surrogate_mode: physics_residual
+  linearization_mode: trajectory
+  linearization_iterations: 2
+  r_effort: 0.0
+  slack_penalty: 1000.0
+  robust_tightening: true
+  robust_state_uncertainty:
+  - 1.0e-05
+  - 2.0e-05
+  - 0.15
+  - 0.00015
+transformer:
+  d_model: 128
+  n_layers: 6
+  n_heads: 4
+  d_ff: 512
+  dropout: 0.0
+  max_context_pairs: 128
+  lr: 0.0001
+  train_steps: 1500
+  n_train_regimes: 100
+  n_pairs_per_task: 200
+  data_source: synthetic
+  training_policies:
+  - thermostat
+  - det_mpc
+  - robust_mpc
+  - exploration
+  training_policy_weights:
+  - 0.2
+  - 0.25
+  - 0.25
+  - 0.3
+  training_weather_seeds:
+  - 100
+  - 101
+  - 102
+  - 103
+  - 104
+  training_seeds:
+  - 0
+  - 1
+  - 2
+  rollout_steps: 15
+  rollout_loss_weight: 1.0
+  action_sensitivity_loss_weight: 0.1
+  action_probe_fraction: 0.25
+  action_probe_delta_frac: 0.02
+  target_representation: physics_residual_v1
+  validation_fraction: 0.1
+  patience: 200
+run:
+  seed: 0
+  horizon_days: 35
+  out_dir: results
+  tag: icmpc_no_context_koidra_weather_fcnoise0p20
+  regime_split: eval
+  regime_idx: 0

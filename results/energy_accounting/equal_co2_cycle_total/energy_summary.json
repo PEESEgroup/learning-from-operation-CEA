@@ -1,0 +1,236 @@
+{
+  "absolute_design_means": {
+    "Proposed": {
+      "co2_cost_usd_m2": 0.099959,
+      "cop_effective": 2.813386,
+      "dry_mass_g_m2": 305.93439,
+      "electricity_cost_usd_m2": 1.714289,
+      "energy_and_carbon_cost_usd_m2": 1.814248,
+      "grid_co2e_kg_m2": 1.005852,
+      "heat_electric_kwh_m2": 9.133134,
+      "heat_thermal_kwh_m2": 25.698309,
+      "peak_electric_kw_m2": 0.058135,
+      "purchased_co2_kg_m2": 0.666394,
+      "specific_co2_g_per_g": 2.193616,
+      "specific_co2e_g_per_g": 3.292687,
+      "specific_electricity_wh_per_g": 29.897577,
+      "specific_thermal_wh_per_g": 84.110833
+    },
+    "Zero context": {
+      "co2_cost_usd_m2": 0.096848,
+      "cop_effective": 2.81504,
+      "dry_mass_g_m2": 301.675602,
+      "electricity_cost_usd_m2": 1.676591,
+      "energy_and_carbon_cost_usd_m2": 1.773439,
+      "grid_co2e_kg_m2": 0.983733,
+      "heat_electric_kwh_m2": 8.932292,
+      "heat_thermal_kwh_m2": 25.145747,
+      "peak_electric_kw_m2": 0.057061,
+      "purchased_co2_kg_m2": 0.645651,
+      "specific_co2_g_per_g": 2.152841,
+      "specific_co2e_g_per_g": 3.286709,
+      "specific_electricity_wh_per_g": 29.8433,
+      "specific_thermal_wh_per_g": 84.002428
+    }
+  },
+  "assumptions": {
+    "co2_supply_factor_kg_per_kg": 0.0,
+    "co2_supply_usd_per_kg": 0.15,
+    "electricity_usd_per_kwh": 0.1877,
+    "grid_factor_source": "EPA eGRID2023 rev.2, NYUP total output rate",
+    "grid_kg_co2e_per_kwh": 0.11013222752835586,
+    "heat_pump": {
+      "carnot_fraction": 0.35,
+      "constant_cop": null,
+      "cop_max": 5.0,
+      "cop_min": 1.5,
+      "sink_temperature_c": 45.0
+    },
+    "price_source": "EIA New York commercial average revenue, Feb 2026",
+    "primary_energy_factor": null,
+    "reference_cop": 2.8151,
+    "region_label": "NYUP (upstate New York)"
+  },
+  "closed_loop_optimization_resource_multipliers": {
+    "co2_price_multiplier": 1.0,
+    "heat_price_multiplier": 1.0,
+    "heat_to_co2_ratio_multiple": 1.0,
+    "note": "these are the multipliers actually used during closed-loop optimization; they are distinct from the post-hoc annual-average supply point and uncertainty range reported under relative_heat_carbon_price_kg_co2_per_kwh_thermal",
+    "source": "constant arrays stored in every selected native trace"
+  },
+  "co2e_breakeven_embodied_factor_kg_per_kg": {
+    "interpretation": "not applicable: Proposed increases both purchased enrichment CO2 and grid-side CO2e in this arm",
+    "value": null
+  },
+  "convention_note": "absolute_design_means averages each per-regime value; intensity_ratio_of_means divides the mean absolute quantity by the mean dry mass. The two differ by about 1 percent. Any table that prints an absolute and an intensity column side by side must use intensity_ratio_of_means so the columns divide; paired percentage effects are cellwise and use neither.",
+  "design": {
+    "contrast": "completed-transition context on versus off; all other settings, weather, and initial states matched",
+    "controller_labels": [
+      "icmpc_equal_co2",
+      "icmpc_no_context_equal_co2"
+    ],
+    "controllers": [
+      "Proposed",
+      "Zero context"
+    ],
+    "dt_seconds": 900.0,
+    "n_regimes": 5,
+    "n_weather_replays": 1,
+    "note": "time-resolved supply-side conversion of the closed-loop trajectories named by inputs.primary_dir; run status and acceptance remain properties of that input bundle"
+  },
+  "favourable_cells_lower_is_better": {
+    "electricity_cost_usd_m2": "2/5",
+    "energy_and_carbon_cost_usd_m2": "2/5",
+    "grid_co2e_kg_m2": "2/5",
+    "heat_electric_kwh_m2": "2/5",
+    "heat_thermal_kwh_m2": "2/5",
+    "purchased_co2_kg_m2": "0/5",
+    "specific_co2_g_per_g": "1/5",
+    "specific_co2e_g_per_g": "2/5",
+    "specific_electricity_wh_per_g": "2/5",
+    "specific_thermal_wh_per_g": "2/5"
+  },
+  "inputs": {
+    "n_trajectories": 10,
+    "native_trace_manifest_sha256": "33792f82cc0dce95b9ea54f5bdfef82555971b3273818b5e6a6eb27bb6cb1069",
+    "primary_dir": "results\\benchmarks\\energy_revision\\energy_revision_equal_co2_20260726-195158",
+    "runs_csv_sha256": "75e2b36894f667e7a1d4e05433be625d374c8b434255a61b56681e8ed2278c20"
+  },
+  "intensity_ratio_of_means": {
+    "Proposed": {
+      "specific_co2_g_per_g": 2.178224,
+      "specific_co2e_g_per_g": 3.287804,
+      "specific_electricity_wh_per_g": 29.853244,
+      "specific_thermal_wh_per_g": 83.999413
+    },
+    "Zero context": {
+      "specific_co2_g_per_g": 2.140215,
+      "specific_co2e_g_per_g": 3.260898,
+      "specific_electricity_wh_per_g": 29.608931,
+      "specific_thermal_wh_per_g": 83.353597
+    }
+  },
+  "merchant_co2_price_range_usd_per_kg": [
+    0.1,
+    0.5
+  ],
+  "nonbaseload_emission_sensitivity": {
+    "co2e_breakeven_under_nonbaseload_kg_per_kg": null,
+    "multiple_of_average_rate": 3.7554,
+    "nonbaseload_kg_co2e_per_kwh": 0.413586,
+    "note": "EPA publishes a non-baseload rate for evaluating an added electric load, which a heat pump is. Every grid CO2e quantity reported here scales linearly by this multiple under that convention; the paired signs and the dry-mass-normalized effect are unchanged because the factor is common to both controllers."
+  },
+  "paired_cellwise_range": {
+    "delta_co2_cost_usd_m2": [
+      4.9960036108132044e-14,
+      0.009058838323652119
+    ],
+    "delta_cop_effective": [
+      -0.004842000004785518,
+      0.0016973894898359987
+    ],
+    "delta_dry_mass_g_m2": [
+      -0.22801750354642536,
+      12.497216898941417
+    ],
+    "delta_electricity_cost_usd_m2": [
+      -0.05415739127132779,
+      0.13414019948441047
+    ],
+    "delta_energy_and_carbon_cost_usd_m2": [
+      -0.04509855294767573,
+      0.13414019948532752
+    ],
+    "delta_grid_co2e_kg_m2": [
+      -0.031776633659222564,
+      0.07870622786529635
+    ],
+    "delta_heat_electric_kwh_m2": [
+      -0.28853165301719663,
+      0.7146521016750693
+    ],
+    "delta_heat_thermal_kwh_m2": [
+      -0.8475803121052188,
+      2.0291467401889776
+    ],
+    "delta_peak_electric_kw_m2": [
+      -0.0004599469621502511,
+      0.002649244241153391
+    ],
+    "delta_purchased_co2_kg_m2": [
+      3.3306690738754696e-13,
+      0.060392255491014124
+    ],
+    "delta_specific_co2_g_per_g": [
+      -0.015375230611312851,
+      0.11719480953193351
+    ],
+    "delta_specific_co2e_g_per_g": [
+      -0.2941311910177875,
+      0.2135317541444075
+    ],
+    "delta_specific_electricity_wh_per_g": [
+      -2.670709542690915,
+      1.9388671139828695
+    ],
+    "delta_specific_thermal_wh_per_g": [
+      -7.6425239781582945,
+      5.509914444721616
+    ]
+  },
+  "paired_mean_effects": {
+    "delta_co2_cost_usd_m2": 0.003111,
+    "delta_cop_effective": -0.001654,
+    "delta_dry_mass_g_m2": 4.258789,
+    "delta_electricity_cost_usd_m2": 0.037698,
+    "delta_energy_and_carbon_cost_usd_m2": 0.040809,
+    "delta_grid_co2e_kg_m2": 0.022119,
+    "delta_heat_electric_kwh_m2": 0.200842,
+    "delta_heat_thermal_kwh_m2": 0.552563,
+    "delta_peak_electric_kw_m2": 0.001074,
+    "delta_purchased_co2_kg_m2": 0.020743,
+    "delta_specific_co2_g_per_g": 0.040774,
+    "delta_specific_co2e_g_per_g": 0.005978,
+    "delta_specific_electricity_wh_per_g": 0.054276,
+    "delta_specific_thermal_wh_per_g": 0.108405
+  },
+  "paired_mean_relative_pct": {
+    "relative_co2_cost_usd_m2_pct": 3.4211,
+    "relative_cop_effective_pct": -0.0588,
+    "relative_dry_mass_g_m2_pct": 1.5933,
+    "relative_electricity_cost_usd_m2_pct": 2.1328,
+    "relative_energy_and_carbon_cost_usd_m2_pct": 2.1949,
+    "relative_grid_co2e_kg_m2_pct": 2.1328,
+    "relative_heat_electric_kwh_m2_pct": 2.1328,
+    "relative_heat_thermal_kwh_m2_pct": 2.0756,
+    "relative_peak_electric_kw_m2_pct": 1.8674,
+    "relative_purchased_co2_kg_m2_pct": 3.4211,
+    "relative_specific_co2_g_per_g_pct": 1.7585,
+    "relative_specific_co2e_g_per_g_pct": 0.6288,
+    "relative_specific_electricity_wh_per_g_pct": 0.6288,
+    "relative_specific_thermal_wh_per_g_pct": 0.5731
+  },
+  "relative_heat_carbon_price_kg_co2_per_kwh_thermal": {
+    "electrified_point_estimate": 0.444508,
+    "historical_benchmark": 0.054429,
+    "interpretation": "a delivered thermal kWh costs this many kg of purchased CO2; a larger value rewards substituting carbon for heat. Report the range, not the point estimate: the electricity tariff and the merchant CO2 quote each move it by a factor of two or more, so a single value is false precision. The direction is robust across the whole range, the magnitude is not.",
+    "point_multiple": 8.1668,
+    "range": {
+      "benchmark_ratio": 0.0544,
+      "co2_usd_per_kg": [
+        0.1,
+        0.5
+      ],
+      "direction_robust": true,
+      "electricity_usd_per_kwh": [
+        0.0917,
+        0.1877
+      ],
+      "multiple_max": 12.2502,
+      "multiple_min": 1.197,
+      "ratio_max": 0.6668,
+      "ratio_min": 0.0651,
+      "reference_cop": 2.8151
+    }
+  }
+}

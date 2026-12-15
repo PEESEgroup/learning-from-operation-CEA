@@ -1,0 +1,1051 @@
+scope,seed,regime_idx,day,comparison,comparison_display,biomass_difference_g_m2,selection
+cell,0,0,1,zero_context,Zero context,-0.1387160268146368,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,2,zero_context,Zero context,-0.07591083721334257,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,3,zero_context,Zero context,-0.04501362897671335,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,4,zero_context,Zero context,-0.27900180666305374,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,5,zero_context,Zero context,-0.3680076309891067,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,6,zero_context,Zero context,-0.4736717332422984,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,7,zero_context,Zero context,-0.608174573222179,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,8,zero_context,Zero context,-0.8410969479302288,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,9,zero_context,Zero context,-1.1293074093400008,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,10,zero_context,Zero context,-1.479666556828434,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,11,zero_context,Zero context,-1.8550329074711343,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,12,zero_context,Zero context,-2.200568907012979,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,13,zero_context,Zero context,-2.5392460364277554,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,14,zero_context,Zero context,-2.7171077361800258,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,15,zero_context,Zero context,-2.8375021548847457,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,16,zero_context,Zero context,-2.926090013069512,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,17,zero_context,Zero context,-2.967607194401694,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,18,zero_context,Zero context,-2.9868240029002493,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,19,zero_context,Zero context,-2.997794152206154,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,20,zero_context,Zero context,-2.995101850846339,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,21,zero_context,Zero context,-2.9903878002164674,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,22,zero_context,Zero context,-3.001448973365598,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,23,zero_context,Zero context,-3.0037483567375034,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,24,zero_context,Zero context,-2.988508265202313,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,25,zero_context,Zero context,-2.976626823998515,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,26,zero_context,Zero context,-2.9772707421183213,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,27,zero_context,Zero context,-2.9548727675063446,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,28,zero_context,Zero context,-2.939792806880064,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,29,zero_context,Zero context,-2.9093299975103832,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,30,zero_context,Zero context,-2.9131911494671954,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,31,zero_context,Zero context,-2.901021431307356,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,32,zero_context,Zero context,-2.887861925502648,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,33,zero_context,Zero context,-2.902394554042189,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,34,zero_context,Zero context,-2.8887489142747427,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,35,zero_context,Zero context,-2.883945082477169,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,1,online_ridge,Online ridge MPC,-0.018439295413580137,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,2,online_ridge,Online ridge MPC,0.08454946664020646,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,3,online_ridge,Online ridge MPC,0.245012153356158,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,4,online_ridge,Online ridge MPC,0.20393219515822736,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,5,online_ridge,Online ridge MPC,0.33931675928138105,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,6,online_ridge,Online ridge MPC,0.4670826575437843,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,7,online_ridge,Online ridge MPC,0.6391328037729629,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,8,online_ridge,Online ridge MPC,0.8225816793909146,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,9,online_ridge,Online ridge MPC,1.0361325191054291,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,10,online_ridge,Online ridge MPC,1.2821065187642233,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,11,online_ridge,Online ridge MPC,1.5940532414863924,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,12,online_ridge,Online ridge MPC,1.9087841672703263,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,13,online_ridge,Online ridge MPC,2.2550133493614624,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,14,online_ridge,Online ridge MPC,2.5684390338029317,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,15,online_ridge,Online ridge MPC,2.728398753494176,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,16,online_ridge,Online ridge MPC,2.804251471046342,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,17,online_ridge,Online ridge MPC,2.8348995863068183,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,18,online_ridge,Online ridge MPC,2.8463680934454487,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,19,online_ridge,Online ridge MPC,2.8619578630976434,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,20,online_ridge,Online ridge MPC,2.8622195181837924,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,21,online_ridge,Online ridge MPC,2.8487417214709296,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,22,online_ridge,Online ridge MPC,2.8377331278543068,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,23,online_ridge,Online ridge MPC,2.8215461302207245,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,24,online_ridge,Online ridge MPC,2.806849081308485,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,25,online_ridge,Online ridge MPC,2.796150484487214,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,26,online_ridge,Online ridge MPC,2.784567938334135,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,27,online_ridge,Online ridge MPC,2.7786973134127493,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,28,online_ridge,Online ridge MPC,2.7681013252255866,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,29,online_ridge,Online ridge MPC,2.749929695032108,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,30,online_ridge,Online ridge MPC,2.7297250772999746,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,31,online_ridge,Online ridge MPC,2.7178153806054297,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,32,online_ridge,Online ridge MPC,2.706423705398038,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,33,online_ridge,Online ridge MPC,2.69626053726563,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,34,online_ridge,Online ridge MPC,2.689670751899598,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,0,35,online_ridge,Online ridge MPC,2.680852955698299,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,1,zero_context,Zero context,0.3856857424028446,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,2,zero_context,Zero context,0.7431569864294483,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,3,zero_context,Zero context,1.1963032301837622,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,4,zero_context,Zero context,1.811744019184136,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,5,zero_context,Zero context,2.490359896436825,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,6,zero_context,Zero context,3.196720853829902,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,7,zero_context,Zero context,3.847138891814147,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,8,zero_context,Zero context,4.38914741083542,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,9,zero_context,Zero context,4.611369924547418,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,10,zero_context,Zero context,4.738493875395704,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,11,zero_context,Zero context,4.812700132784855,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,12,zero_context,Zero context,4.870222013378793,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,13,zero_context,Zero context,4.8914732604259825,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,14,zero_context,Zero context,4.894392120424953,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,15,zero_context,Zero context,4.87600286429435,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,16,zero_context,Zero context,4.860062557812768,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,17,zero_context,Zero context,4.830563811392977,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,18,zero_context,Zero context,4.817444396395729,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,19,zero_context,Zero context,4.790928069997733,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,20,zero_context,Zero context,4.767243575916325,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,21,zero_context,Zero context,4.738331213194613,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,22,zero_context,Zero context,4.688128438977742,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,23,zero_context,Zero context,4.646172727289354,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,24,zero_context,Zero context,4.616575959706154,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,25,zero_context,Zero context,4.586458287425216,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,26,zero_context,Zero context,4.53250716580385,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,27,zero_context,Zero context,4.486645395627761,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,28,zero_context,Zero context,4.460881576879956,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,29,zero_context,Zero context,4.429249539080729,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,30,zero_context,Zero context,4.387528776229772,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,31,zero_context,Zero context,4.364199767824687,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,32,zero_context,Zero context,4.323671798465966,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,33,zero_context,Zero context,4.2573322216412635,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,34,zero_context,Zero context,4.181479901023181,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,35,zero_context,Zero context,4.152362627103116,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,1,online_ridge,Online ridge MPC,0.8865276807370481,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,2,online_ridge,Online ridge MPC,1.4799061204645483,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,3,online_ridge,Online ridge MPC,2.2950513820171814,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,4,online_ridge,Online ridge MPC,3.359527601431285,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,5,online_ridge,Online ridge MPC,4.556327479455444,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,6,online_ridge,Online ridge MPC,5.847238634855216,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,7,online_ridge,Online ridge MPC,7.089501966577281,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,8,online_ridge,Online ridge MPC,8.095453086108009,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,9,online_ridge,Online ridge MPC,8.55409967541766,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,10,online_ridge,Online ridge MPC,8.830997043298424,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,11,online_ridge,Online ridge MPC,9.01194457867011,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,12,online_ridge,Online ridge MPC,9.122637295016943,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,13,online_ridge,Online ridge MPC,9.179661148185176,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,14,online_ridge,Online ridge MPC,9.216689063450787,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,15,online_ridge,Online ridge MPC,9.221660306196156,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,16,online_ridge,Online ridge MPC,9.21300565106148,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,17,online_ridge,Online ridge MPC,9.18409117625282,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,18,online_ridge,Online ridge MPC,9.159149054220308,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,19,online_ridge,Online ridge MPC,9.11973680367737,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,20,online_ridge,Online ridge MPC,9.089606688116305,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,21,online_ridge,Online ridge MPC,9.047805165946215,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,22,online_ridge,Online ridge MPC,9.00669238335098,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,23,online_ridge,Online ridge MPC,8.977837001236026,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,24,online_ridge,Online ridge MPC,8.950211725709721,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,25,online_ridge,Online ridge MPC,8.890462496810017,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,26,online_ridge,Online ridge MPC,8.85540730667276,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,27,online_ridge,Online ridge MPC,8.813500308046798,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,28,online_ridge,Online ridge MPC,8.800228439752232,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,29,online_ridge,Online ridge MPC,8.776616009721806,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,30,online_ridge,Online ridge MPC,8.7271912063635,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,31,online_ridge,Online ridge MPC,8.719985484943606,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,32,online_ridge,Online ridge MPC,8.702027702108353,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,33,online_ridge,Online ridge MPC,8.673673873919142,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,34,online_ridge,Online ridge MPC,8.644528246573259,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,1,35,online_ridge,Online ridge MPC,8.658462887106339,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,1,zero_context,Zero context,0.36724149059469813,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,2,zero_context,Zero context,0.7215003857924653,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,3,zero_context,Zero context,1.2450717383497878,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,4,zero_context,Zero context,1.9080402880011214,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,5,zero_context,Zero context,2.6866622981762447,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,6,zero_context,Zero context,3.345785710926407,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,7,zero_context,Zero context,3.767183053960025,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,8,zero_context,Zero context,3.9366854683520245,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,9,zero_context,Zero context,4.015170098448962,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,10,zero_context,Zero context,4.054483523472484,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,11,zero_context,Zero context,4.078762950881668,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,12,zero_context,Zero context,4.087204206899685,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,13,zero_context,Zero context,4.078019914597576,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,14,zero_context,Zero context,4.043019759784414,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,15,zero_context,Zero context,4.011383728827383,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,16,zero_context,Zero context,3.9803808411862462,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,17,zero_context,Zero context,3.9451980525055887,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,18,zero_context,Zero context,3.936353032336058,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,19,zero_context,Zero context,3.912438027991982,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,20,zero_context,Zero context,3.8856470858941634,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,21,zero_context,Zero context,3.8630578309147268,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,22,zero_context,Zero context,3.7910178358115445,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,23,zero_context,Zero context,3.7493694436946043,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,24,zero_context,Zero context,3.71158502878842,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,25,zero_context,Zero context,3.6885732741703237,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,26,zero_context,Zero context,3.6429676675310247,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,27,zero_context,Zero context,3.594536326231548,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,28,zero_context,Zero context,3.580358193405914,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,29,zero_context,Zero context,3.5576924171567157,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,30,zero_context,Zero context,3.505777755742315,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,31,zero_context,Zero context,3.488173144758207,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,32,zero_context,Zero context,3.4617670521734,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,33,zero_context,Zero context,3.399342803578861,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,34,zero_context,Zero context,3.3571556680279855,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,35,zero_context,Zero context,3.3193903823597566,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,1,online_ridge,Online ridge MPC,0.2657803435707917,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,2,online_ridge,Online ridge MPC,0.4463791613901087,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,3,online_ridge,Online ridge MPC,0.7123637994270027,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,4,online_ridge,Online ridge MPC,1.0224899623625312,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,5,online_ridge,Online ridge MPC,1.389784724490589,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,6,online_ridge,Online ridge MPC,1.6642562243985424,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,7,online_ridge,Online ridge MPC,1.8272173252359352,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,8,online_ridge,Online ridge MPC,1.9082281809108679,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,9,online_ridge,Online ridge MPC,1.9631916661817144,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,10,online_ridge,Online ridge MPC,1.983172699360182,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,11,online_ridge,Online ridge MPC,2.00555364111014,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,12,online_ridge,Online ridge MPC,2.0128652587860927,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,13,online_ridge,Online ridge MPC,2.0042276328112223,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,14,online_ridge,Online ridge MPC,2.009301436982952,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,15,online_ridge,Online ridge MPC,2.0166006684934814,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,16,online_ridge,Online ridge MPC,2.0098930114105826,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,17,online_ridge,Online ridge MPC,1.9969774835204817,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,18,online_ridge,Online ridge MPC,2.001743508821619,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,19,online_ridge,Online ridge MPC,1.998683868748003,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,20,online_ridge,Online ridge MPC,1.9973959291642132,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,21,online_ridge,Online ridge MPC,1.9900574380683906,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,22,online_ridge,Online ridge MPC,1.992836186201771,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,23,online_ridge,Online ridge MPC,2.0006252833768485,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,24,online_ridge,Online ridge MPC,1.9903376796507928,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,25,online_ridge,Online ridge MPC,1.962872361210941,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,26,online_ridge,Online ridge MPC,1.97323248436129,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,27,online_ridge,Online ridge MPC,1.9728928050563468,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,28,online_ridge,Online ridge MPC,1.992531847212888,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,29,online_ridge,Online ridge MPC,2.0123468949023504,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,30,online_ridge,Online ridge MPC,2.0037583211369565,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,31,online_ridge,Online ridge MPC,2.01914862105275,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,32,online_ridge,Online ridge MPC,2.038251148029758,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,33,online_ridge,Online ridge MPC,2.0465425641311867,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,34,online_ridge,Online ridge MPC,2.070780294447445,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,2,35,online_ridge,Online ridge MPC,2.0579461787914397,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,1,zero_context,Zero context,0.4850418860284922,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,2,zero_context,Zero context,0.939798445328095,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,3,zero_context,Zero context,1.5444719774290672,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,4,zero_context,Zero context,2.368426589062807,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,5,zero_context,Zero context,3.381532326102576,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,6,zero_context,Zero context,4.51988731017169,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,7,zero_context,Zero context,5.5440364517566465,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,8,zero_context,Zero context,6.261997621215656,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,9,zero_context,Zero context,6.579431470184346,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,10,zero_context,Zero context,6.745884304237251,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,11,zero_context,Zero context,6.873164736858001,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,12,zero_context,Zero context,6.96230780785163,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,13,zero_context,Zero context,7.004233375241455,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,14,zero_context,Zero context,7.021606539337228,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,15,zero_context,Zero context,7.0131890381830715,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,16,zero_context,Zero context,7.000214476893433,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,17,zero_context,Zero context,6.981225018726093,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,18,zero_context,Zero context,6.971017364655779,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,19,zero_context,Zero context,6.928703874217774,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,20,zero_context,Zero context,6.895765961885104,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,21,zero_context,Zero context,6.891659907478868,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,22,zero_context,Zero context,6.874325164399636,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,23,zero_context,Zero context,6.848344983272398,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,24,zero_context,Zero context,6.8159673317231295,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,25,zero_context,Zero context,6.790617732847522,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,26,zero_context,Zero context,6.765204834418967,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,27,zero_context,Zero context,6.724728428815126,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,28,zero_context,Zero context,6.69845548586261,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,29,zero_context,Zero context,6.659193603052074,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,30,zero_context,Zero context,6.612612615159435,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,31,zero_context,Zero context,6.599452501895257,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,32,zero_context,Zero context,6.582782405783632,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,33,zero_context,Zero context,6.5268120694162235,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,34,zero_context,Zero context,6.490909419594686,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,35,zero_context,Zero context,6.471180158539482,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,1,online_ridge,Online ridge MPC,0.1862721878445317,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,2,online_ridge,Online ridge MPC,0.31252147842530054,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,3,online_ridge,Online ridge MPC,0.48599825290163423,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,4,online_ridge,Online ridge MPC,0.7084609889670226,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,5,online_ridge,Online ridge MPC,1.02988535918794,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,6,online_ridge,Online ridge MPC,1.3797260489432759,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,7,online_ridge,Online ridge MPC,1.611973514858228,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,8,online_ridge,Online ridge MPC,1.7491656086617127,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,9,online_ridge,Online ridge MPC,1.799142979613535,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,10,online_ridge,Online ridge MPC,1.8110993016011179,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,11,online_ridge,Online ridge MPC,1.8274874837834432,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,12,online_ridge,Online ridge MPC,1.8428252657011512,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,13,online_ridge,Online ridge MPC,1.8394384835065694,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,14,online_ridge,Online ridge MPC,1.8192576214958933,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,15,online_ridge,Online ridge MPC,1.7799035249519193,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,16,online_ridge,Online ridge MPC,1.7101883357103134,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,17,online_ridge,Online ridge MPC,1.6992309247330013,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,18,online_ridge,Online ridge MPC,1.6583455217318033,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,19,online_ridge,Online ridge MPC,1.6688516983051045,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,20,online_ridge,Online ridge MPC,1.639388462026659,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,21,online_ridge,Online ridge MPC,1.6231484489392756,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,22,online_ridge,Online ridge MPC,1.6060966705415467,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,23,online_ridge,Online ridge MPC,1.5660944936765873,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,24,online_ridge,Online ridge MPC,1.5111933395903634,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,25,online_ridge,Online ridge MPC,1.497633882191849,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,26,online_ridge,Online ridge MPC,1.464101231144241,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,27,online_ridge,Online ridge MPC,1.4007346194924253,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,28,online_ridge,Online ridge MPC,1.302997492197278,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,29,online_ridge,Online ridge MPC,1.3390249532642997,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,30,online_ridge,Online ridge MPC,1.2888794297149389,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,31,online_ridge,Online ridge MPC,1.2825397511314804,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,32,online_ridge,Online ridge MPC,1.2441319881626214,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,33,online_ridge,Online ridge MPC,1.2015086259244754,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,34,online_ridge,Online ridge MPC,1.1534359059637609,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,3,35,online_ridge,Online ridge MPC,1.1028664778261827,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,1,zero_context,Zero context,0.3112729414453095,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,2,zero_context,Zero context,0.5596957276951926,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,3,zero_context,Zero context,0.8654061585860866,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,4,zero_context,Zero context,1.1799419611964872,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,5,zero_context,Zero context,1.5914272375943987,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,6,zero_context,Zero context,2.0512314709740274,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,7,zero_context,Zero context,2.5476758203075747,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,8,zero_context,Zero context,3.0575935878410334,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,9,zero_context,Zero context,3.5465419772931384,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,10,zero_context,Zero context,3.9939754942137284,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,11,zero_context,Zero context,4.368295307652048,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,12,zero_context,Zero context,4.625323252937918,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,13,zero_context,Zero context,4.766943285829058,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,14,zero_context,Zero context,4.846886376636036,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,15,zero_context,Zero context,4.8727649563272735,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,16,zero_context,Zero context,4.908473157928398,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,17,zero_context,Zero context,4.924800160976588,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,18,zero_context,Zero context,4.94092186165625,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,19,zero_context,Zero context,4.938988035504792,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,20,zero_context,Zero context,4.91648701593806,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,21,zero_context,Zero context,4.891428540188258,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,22,zero_context,Zero context,4.839215486716682,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,23,zero_context,Zero context,4.7949311204420155,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,24,zero_context,Zero context,4.7579758164202985,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,25,zero_context,Zero context,4.726587708955208,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,26,zero_context,Zero context,4.687308269468588,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,27,zero_context,Zero context,4.6295859387080895,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,28,zero_context,Zero context,4.595531177368571,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,29,zero_context,Zero context,4.575584635071266,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,30,zero_context,Zero context,4.51576115712561,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,31,zero_context,Zero context,4.476238687728369,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,32,zero_context,Zero context,4.435606653024877,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,33,zero_context,Zero context,4.371794931592717,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,34,zero_context,Zero context,4.2948527668444285,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,35,zero_context,Zero context,4.2448004430833635,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,1,online_ridge,Online ridge MPC,0.1398276772936855,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,2,online_ridge,Online ridge MPC,0.27158951067592074,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,3,online_ridge,Online ridge MPC,0.41637423670144713,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,4,online_ridge,Online ridge MPC,0.6198478397803076,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,5,online_ridge,Online ridge MPC,0.8583340349991317,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,6,online_ridge,Online ridge MPC,1.1326600541890457,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,7,online_ridge,Online ridge MPC,1.4484977118172857,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,8,online_ridge,Online ridge MPC,1.8078934717412807,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,9,online_ridge,Online ridge MPC,2.202484642787958,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,10,online_ridge,Online ridge MPC,2.575576401157818,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,11,online_ridge,Online ridge MPC,2.915202281054306,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,12,online_ridge,Online ridge MPC,3.1597979885896166,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,13,online_ridge,Online ridge MPC,3.3070781106318208,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,14,online_ridge,Online ridge MPC,3.379533474546548,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,15,online_ridge,Online ridge MPC,3.3807576874987717,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,16,online_ridge,Online ridge MPC,3.407365999513985,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,17,online_ridge,Online ridge MPC,3.413293758056085,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,18,online_ridge,Online ridge MPC,3.4226891670217015,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,19,online_ridge,Online ridge MPC,3.4358788948749748,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,20,online_ridge,Online ridge MPC,3.423412000825067,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,21,online_ridge,Online ridge MPC,3.412155026001642,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,22,online_ridge,Online ridge MPC,3.3889350255335557,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,23,online_ridge,Online ridge MPC,3.3743802435337216,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,24,online_ridge,Online ridge MPC,3.3640849423144346,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,25,online_ridge,Online ridge MPC,3.34699178596577,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,26,online_ridge,Online ridge MPC,3.3351695141220716,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,27,online_ridge,Online ridge MPC,3.2942232070967634,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,28,online_ridge,Online ridge MPC,3.297905471280842,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,29,online_ridge,Online ridge MPC,3.308112423088062,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,30,online_ridge,Online ridge MPC,3.2925682505447185,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,31,online_ridge,Online ridge MPC,3.297590287548644,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,32,online_ridge,Online ridge MPC,3.2929361704940447,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,33,online_ridge,Online ridge MPC,3.2891959078628474,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,34,online_ridge,Online ridge MPC,3.272264734238547,all_35_daily_endpoints_all_15_fixed_cells
+cell,0,4,35,online_ridge,Online ridge MPC,3.284031486191907,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,1,zero_context,Zero context,-0.07391080271222128,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,2,zero_context,Zero context,-0.11894150785356583,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,3,zero_context,Zero context,-0.1669820054676885,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,4,zero_context,Zero context,-0.4380319338021508,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,5,zero_context,Zero context,-0.574975527232839,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,6,zero_context,Zero context,-0.7367447917713932,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,7,zero_context,Zero context,-0.9476576556194161,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,8,zero_context,Zero context,-1.136766806109204,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,9,zero_context,Zero context,-1.5117923669035136,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,10,zero_context,Zero context,-1.910192011864666,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,11,zero_context,Zero context,-2.301865945676731,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,12,zero_context,Zero context,-2.7185428368348283,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,13,zero_context,Zero context,-3.153109726180304,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,14,zero_context,Zero context,-3.4211812325745683,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,15,zero_context,Zero context,-3.538531130350691,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,16,zero_context,Zero context,-3.612235231622037,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,17,zero_context,Zero context,-3.6441328380199707,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,18,zero_context,Zero context,-3.707136899701851,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,19,zero_context,Zero context,-3.7556930500941235,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,20,zero_context,Zero context,-3.7793638527865028,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,21,zero_context,Zero context,-3.7635676800589692,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,22,zero_context,Zero context,-3.75815412775745,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,23,zero_context,Zero context,-3.7353157485397332,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,24,zero_context,Zero context,-3.722332260482517,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,25,zero_context,Zero context,-3.712772213864298,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,26,zero_context,Zero context,-3.6857268759862336,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,27,zero_context,Zero context,-3.669320664078043,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,28,zero_context,Zero context,-3.664559496671245,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,29,zero_context,Zero context,-3.510572918878836,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,30,zero_context,Zero context,-3.5137034274822554,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,31,zero_context,Zero context,-3.5008722681835707,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,32,zero_context,Zero context,-3.497540854939359,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,33,zero_context,Zero context,-3.450653676217712,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,34,zero_context,Zero context,-3.4345491947391906,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,35,zero_context,Zero context,-3.4144171502338168,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,1,online_ridge,Online ridge MPC,0.15071749123675504,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,2,online_ridge,Online ridge MPC,0.29151843012019807,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,3,online_ridge,Online ridge MPC,0.49980804696111125,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,4,online_ridge,Online ridge MPC,0.6209167324483218,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,5,online_ridge,Online ridge MPC,0.8623531345940556,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,6,online_ridge,Online ridge MPC,1.1480755368209046,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,7,online_ridge,Online ridge MPC,1.4982128120583518,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,8,online_ridge,Online ridge MPC,1.7554991932295678,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,9,online_ridge,Online ridge MPC,2.1356184868989203,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,10,online_ridge,Online ridge MPC,2.626675407416549,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,11,online_ridge,Online ridge MPC,3.194534590277094,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,12,online_ridge,Online ridge MPC,3.8006537533994305,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,13,online_ridge,Online ridge MPC,4.344787711637707,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,14,online_ridge,Online ridge MPC,4.758938861590892,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,15,online_ridge,Online ridge MPC,5.002353865011671,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,16,online_ridge,Online ridge MPC,5.170545261661545,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,17,online_ridge,Online ridge MPC,5.2541480022119345,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,18,online_ridge,Online ridge MPC,5.290593428279038,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,19,online_ridge,Online ridge MPC,5.291717276173529,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,20,online_ridge,Online ridge MPC,5.296825217640503,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,21,online_ridge,Online ridge MPC,5.298580195308489,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,22,online_ridge,Online ridge MPC,5.292897739143825,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,23,online_ridge,Online ridge MPC,5.2737128225055585,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,24,online_ridge,Online ridge MPC,5.259766912834607,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,25,online_ridge,Online ridge MPC,5.231663888486992,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,26,online_ridge,Online ridge MPC,5.21422122803358,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,27,online_ridge,Online ridge MPC,5.185181721913182,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,28,online_ridge,Online ridge MPC,5.149862748250257,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,29,online_ridge,Online ridge MPC,5.128115003726748,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,30,online_ridge,Online ridge MPC,5.10749518821649,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,31,online_ridge,Online ridge MPC,5.089472818392778,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,32,online_ridge,Online ridge MPC,5.055179349132857,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,33,online_ridge,Online ridge MPC,5.0679660087185425,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,34,online_ridge,Online ridge MPC,5.037300743438891,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,0,35,online_ridge,Online ridge MPC,5.023256821875805,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,1,zero_context,Zero context,0.4455707460150675,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,2,zero_context,Zero context,0.9228061597657611,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,3,zero_context,Zero context,1.4760993277928751,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,4,zero_context,Zero context,2.201717868314777,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,5,zero_context,Zero context,3.0507785012277857,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,6,zero_context,Zero context,3.925509391074023,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,7,zero_context,Zero context,4.706790627246939,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,8,zero_context,Zero context,5.175664575205246,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,9,zero_context,Zero context,5.600075938967635,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,10,zero_context,Zero context,5.791406998800909,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,11,zero_context,Zero context,5.890441162620334,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,12,zero_context,Zero context,5.944912568439776,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,13,zero_context,Zero context,5.9781535781571336,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,14,zero_context,Zero context,5.969459339748255,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,15,zero_context,Zero context,5.9390502764543385,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,16,zero_context,Zero context,5.913528622026092,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,17,zero_context,Zero context,5.888049273714927,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,18,zero_context,Zero context,5.845193889063495,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,19,zero_context,Zero context,5.782985905743487,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,20,zero_context,Zero context,5.74590327143693,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,21,zero_context,Zero context,5.715626886799839,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,22,zero_context,Zero context,5.677314277365042,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,23,zero_context,Zero context,5.640255103791048,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,24,zero_context,Zero context,5.599036895412382,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,25,zero_context,Zero context,5.5382482739001375,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,26,zero_context,Zero context,5.5033138726385005,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,27,zero_context,Zero context,5.465807399271569,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,28,zero_context,Zero context,5.428389023629336,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,29,zero_context,Zero context,5.513094497493341,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,30,zero_context,Zero context,5.477851444544228,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,31,zero_context,Zero context,5.412757716646922,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,32,zero_context,Zero context,5.360338879883443,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,33,zero_context,Zero context,5.325553481664315,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,34,zero_context,Zero context,5.279152025140775,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,35,zero_context,Zero context,5.24919335425318,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,1,online_ridge,Online ridge MPC,0.27963032426931633,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,2,online_ridge,Online ridge MPC,0.449245359299864,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,3,online_ridge,Online ridge MPC,0.7000973609436212,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,4,online_ridge,Online ridge MPC,1.0201419417172914,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,5,online_ridge,Online ridge MPC,1.393550645243014,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,6,online_ridge,Online ridge MPC,1.7720324765216589,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,7,online_ridge,Online ridge MPC,2.1008237356531225,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,8,online_ridge,Online ridge MPC,2.2797525543798116,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,9,online_ridge,Online ridge MPC,2.442872194546652,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,10,online_ridge,Online ridge MPC,2.5193398858194627,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,11,online_ridge,Online ridge MPC,2.573123426251314,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,12,online_ridge,Online ridge MPC,2.608657330962018,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,13,online_ridge,Online ridge MPC,2.6132105146637628,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,14,online_ridge,Online ridge MPC,2.6084174539740843,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,15,online_ridge,Online ridge MPC,2.600167147954238,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,16,online_ridge,Online ridge MPC,2.5974923332438493,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,17,online_ridge,Online ridge MPC,2.587404850267774,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,18,online_ridge,Online ridge MPC,2.573986526815304,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,19,online_ridge,Online ridge MPC,2.574318894990199,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,20,online_ridge,Online ridge MPC,2.5726974373823737,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,21,online_ridge,Online ridge MPC,2.5668604585105186,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,22,online_ridge,Online ridge MPC,2.5706352677120776,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,23,online_ridge,Online ridge MPC,2.595197320927241,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,24,online_ridge,Online ridge MPC,2.587211384819682,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,25,online_ridge,Online ridge MPC,2.5782407877484275,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,26,online_ridge,Online ridge MPC,2.5970135803422068,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,27,online_ridge,Online ridge MPC,2.6083742116916824,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,28,online_ridge,Online ridge MPC,2.582919373114578,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,29,online_ridge,Online ridge MPC,2.62789128018494,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,30,online_ridge,Online ridge MPC,2.679492905136726,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,31,online_ridge,Online ridge MPC,2.730935012539021,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,32,online_ridge,Online ridge MPC,2.7425823871911916,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,33,online_ridge,Online ridge MPC,2.7847452720100137,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,34,online_ridge,Online ridge MPC,2.798636543696148,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,1,35,online_ridge,Online ridge MPC,2.8119279146127383,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,1,zero_context,Zero context,0.5283682239720191,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,2,zero_context,Zero context,1.0823635497779023,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,3,zero_context,Zero context,1.7784981592877003,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,4,zero_context,Zero context,2.6831874937181155,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,5,zero_context,Zero context,3.7199816506423957,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,6,zero_context,Zero context,4.667750593130712,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,7,zero_context,Zero context,5.282255971121472,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,8,zero_context,Zero context,5.5080210970109675,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,9,zero_context,Zero context,5.6808795642367045,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,10,zero_context,Zero context,5.767374151480027,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,11,zero_context,Zero context,5.8441909013168925,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,12,zero_context,Zero context,5.861901692447475,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,13,zero_context,Zero context,5.855872570445683,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,14,zero_context,Zero context,5.831650603729173,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,15,zero_context,Zero context,5.787746470791831,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,16,zero_context,Zero context,5.7728023005912235,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,17,zero_context,Zero context,5.743056605613646,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,18,zero_context,Zero context,5.7020296625402125,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,19,zero_context,Zero context,5.645858173282534,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,20,zero_context,Zero context,5.613400555601402,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,21,zero_context,Zero context,5.585081377771871,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,22,zero_context,Zero context,5.525490023431701,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,23,zero_context,Zero context,5.489074401887024,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,24,zero_context,Zero context,5.448195243129192,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,25,zero_context,Zero context,5.388335615428161,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,26,zero_context,Zero context,5.354942641779303,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,27,zero_context,Zero context,5.334529642024677,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,28,zero_context,Zero context,5.299502526620586,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,29,zero_context,Zero context,5.388171010810936,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,30,zero_context,Zero context,5.352741536619362,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,31,zero_context,Zero context,5.357756264025852,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,32,zero_context,Zero context,5.30275058441714,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,33,zero_context,Zero context,5.2857652953813385,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,34,zero_context,Zero context,5.241388677209329,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,35,zero_context,Zero context,5.201550073201588,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,1,online_ridge,Online ridge MPC,0.24549523123899242,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,2,online_ridge,Online ridge MPC,0.3964108409874587,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,3,online_ridge,Online ridge MPC,0.643349900090449,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,4,online_ridge,Online ridge MPC,0.9275368043301633,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,5,online_ridge,Online ridge MPC,1.2601846765113223,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,6,online_ridge,Online ridge MPC,1.5425907416005273,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,7,online_ridge,Online ridge MPC,1.6796333749181684,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,8,online_ridge,Online ridge MPC,1.6806682478055706,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,9,online_ridge,Online ridge MPC,1.7258086658287937,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,10,online_ridge,Online ridge MPC,1.7461337523493654,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,11,online_ridge,Online ridge MPC,1.7597181927378074,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,12,online_ridge,Online ridge MPC,1.744362480867835,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,13,online_ridge,Online ridge MPC,1.7401963973238708,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,14,online_ridge,Online ridge MPC,1.7287589455446266,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,15,online_ridge,Online ridge MPC,1.7249863367703995,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,16,online_ridge,Online ridge MPC,1.7248832701884282,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,17,online_ridge,Online ridge MPC,1.719830994994254,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,18,online_ridge,Online ridge MPC,1.714671553730284,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,19,online_ridge,Online ridge MPC,1.7081644749065958,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,20,online_ridge,Online ridge MPC,1.730998899610256,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,21,online_ridge,Online ridge MPC,1.7273251321364569,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,22,online_ridge,Online ridge MPC,1.7196178064273226,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,23,online_ridge,Online ridge MPC,1.7352446610955212,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,24,online_ridge,Online ridge MPC,1.7258790214573878,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,25,online_ridge,Online ridge MPC,1.7198310497831812,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,26,online_ridge,Online ridge MPC,1.7258582706646735,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,27,online_ridge,Online ridge MPC,1.7478906896843114,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,28,online_ridge,Online ridge MPC,1.7205413165817163,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,29,online_ridge,Online ridge MPC,1.7318464901389916,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,30,online_ridge,Online ridge MPC,1.7873636886906183,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,31,online_ridge,Online ridge MPC,1.8532504978055613,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,32,online_ridge,Online ridge MPC,1.8482663971830107,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,33,online_ridge,Online ridge MPC,1.8883634225620654,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,34,online_ridge,Online ridge MPC,1.9073897342891541,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,2,35,online_ridge,Online ridge MPC,1.9069533961808247,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,1,zero_context,Zero context,0.5001140778544002,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,2,zero_context,Zero context,1.067453329422566,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,3,zero_context,Zero context,1.7388865505950015,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,4,zero_context,Zero context,2.65824410307863,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,5,zero_context,Zero context,3.794882037836441,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,6,zero_context,Zero context,5.038843294855582,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,7,zero_context,Zero context,6.044282635360219,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,8,zero_context,Zero context,6.603568552901507,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,9,zero_context,Zero context,7.006291378979228,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,10,zero_context,Zero context,7.227415176477422,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,11,zero_context,Zero context,7.355872098107241,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,12,zero_context,Zero context,7.442290541014529,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,13,zero_context,Zero context,7.485762836644938,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,14,zero_context,Zero context,7.5073804551290095,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,15,zero_context,Zero context,7.517456675607349,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,16,zero_context,Zero context,7.527343406831022,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,17,zero_context,Zero context,7.512472295640521,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,18,zero_context,Zero context,7.493702204155056,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,19,zero_context,Zero context,7.455875886362094,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,20,zero_context,Zero context,7.4364710227998785,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,21,zero_context,Zero context,7.422902604098169,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,22,zero_context,Zero context,7.402403636126394,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,23,zero_context,Zero context,7.375091665102161,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,24,zero_context,Zero context,7.337437696021425,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,25,zero_context,Zero context,7.301557223348425,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,26,zero_context,Zero context,7.287402263866397,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,27,zero_context,Zero context,7.277287996515554,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,28,zero_context,Zero context,7.250708384396205,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,29,zero_context,Zero context,7.363430937196199,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,30,zero_context,Zero context,7.31008044619108,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,31,zero_context,Zero context,7.2989389556640845,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,32,zero_context,Zero context,7.289165340880004,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,33,zero_context,Zero context,7.261365570659336,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,34,zero_context,Zero context,7.2260976984991885,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,35,zero_context,Zero context,7.207374320446775,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,1,online_ridge,Online ridge MPC,0.22020506251868888,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,2,online_ridge,Online ridge MPC,0.3646812515704916,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,3,online_ridge,Online ridge MPC,0.5638372754798535,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,4,online_ridge,Online ridge MPC,0.8245865637177374,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,5,online_ridge,Online ridge MPC,1.1592904351442357,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,6,online_ridge,Online ridge MPC,1.499272783786516,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,7,online_ridge,Online ridge MPC,1.7410404753223716,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,8,online_ridge,Online ridge MPC,1.8849345343402888,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,9,online_ridge,Online ridge MPC,1.980690349185707,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,10,online_ridge,Online ridge MPC,2.025651044693106,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,11,online_ridge,Online ridge MPC,2.0354697982301673,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,12,online_ridge,Online ridge MPC,2.0698639086695607,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,13,online_ridge,Online ridge MPC,2.0515353878746225,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,14,online_ridge,Online ridge MPC,2.10905297154315,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,15,online_ridge,Online ridge MPC,2.10518597627879,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,16,online_ridge,Online ridge MPC,2.1666235361940096,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,17,online_ridge,Online ridge MPC,2.1294918751221417,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,18,online_ridge,Online ridge MPC,2.105097297473776,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,19,online_ridge,Online ridge MPC,2.1002639667419203,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,20,online_ridge,Online ridge MPC,2.0749524823526713,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,21,online_ridge,Online ridge MPC,2.0761904037982504,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,22,online_ridge,Online ridge MPC,2.005912819628861,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,23,online_ridge,Online ridge MPC,1.985019642113798,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,24,online_ridge,Online ridge MPC,2.006106339180519,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,25,online_ridge,Online ridge MPC,1.9862946889069235,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,26,online_ridge,Online ridge MPC,2.0818604067839033,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,27,online_ridge,Online ridge MPC,2.0075946788675765,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,28,online_ridge,Online ridge MPC,2.000331019010332,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,29,online_ridge,Online ridge MPC,1.96755694701028,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,30,online_ridge,Online ridge MPC,1.9282297599757499,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,31,online_ridge,Online ridge MPC,1.7910948732680936,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,32,online_ridge,Online ridge MPC,1.8651151874514653,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,33,online_ridge,Online ridge MPC,1.6941767622109865,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,34,online_ridge,Online ridge MPC,1.6825037708853188,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,3,35,online_ridge,Online ridge MPC,1.6490771635997135,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,1,zero_context,Zero context,0.17374936340438518,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,2,zero_context,Zero context,0.3757329532286553,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,3,zero_context,Zero context,0.5902150814938985,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,4,zero_context,Zero context,0.828715378336506,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,5,zero_context,Zero context,1.1146217290053535,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,6,zero_context,Zero context,1.4305129168553883,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,7,zero_context,Zero context,1.7661054788111592,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,8,zero_context,Zero context,2.0913670878390036,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,9,zero_context,Zero context,2.3842072169681643,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,10,zero_context,Zero context,2.659169858200542,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,11,zero_context,Zero context,2.8783288370988203,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,12,zero_context,Zero context,3.039017681270849,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,13,zero_context,Zero context,3.1499514257273233,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,14,zero_context,Zero context,3.2021048916990367,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,15,zero_context,Zero context,3.243452817711386,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,16,zero_context,Zero context,3.2652841554817655,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,17,zero_context,Zero context,3.2735053861561596,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,18,zero_context,Zero context,3.269500415315264,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,19,zero_context,Zero context,3.2559535331465383,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,20,zero_context,Zero context,3.2493180707980116,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,21,zero_context,Zero context,3.236590673094497,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,22,zero_context,Zero context,3.210696603760198,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,23,zero_context,Zero context,3.208534469673964,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,24,zero_context,Zero context,3.17857584136641,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,25,zero_context,Zero context,3.1404230927460617,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,26,zero_context,Zero context,3.1300802739629034,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,27,zero_context,Zero context,3.121502352895334,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,28,zero_context,Zero context,3.0925903336040506,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,29,zero_context,Zero context,3.187586898025586,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,30,zero_context,Zero context,3.131039679975572,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,31,zero_context,Zero context,3.101739547031798,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,32,zero_context,Zero context,3.0536308182553853,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,33,zero_context,Zero context,3.0253415131250563,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,34,zero_context,Zero context,3.0015589920510592,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,35,zero_context,Zero context,2.957241195575648,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,1,online_ridge,Online ridge MPC,0.14114372058190128,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,2,online_ridge,Online ridge MPC,0.23492466071893148,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,3,online_ridge,Online ridge MPC,0.37747440349061634,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,4,online_ridge,Online ridge MPC,0.5567304760973393,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,5,online_ridge,Online ridge MPC,0.7706950280231055,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,6,online_ridge,Online ridge MPC,1.0201501507424666,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,7,online_ridge,Online ridge MPC,1.303477269609317,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,8,online_ridge,Online ridge MPC,1.571360149622116,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,9,online_ridge,Online ridge MPC,1.8952036839650717,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,10,online_ridge,Online ridge MPC,2.2363187179225292,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,11,online_ridge,Online ridge MPC,2.511231386556446,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,12,online_ridge,Online ridge MPC,2.731900194927036,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,13,online_ridge,Online ridge MPC,2.886539550678407,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,14,online_ridge,Online ridge MPC,2.940324937527464,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,15,online_ridge,Online ridge MPC,2.989201969191015,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,16,online_ridge,Online ridge MPC,2.995490949963539,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,17,online_ridge,Online ridge MPC,2.9988431766552424,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,18,online_ridge,Online ridge MPC,3.0114485917200966,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,19,online_ridge,Online ridge MPC,3.022652442178014,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,20,online_ridge,Online ridge MPC,3.021979892580134,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,21,online_ridge,Online ridge MPC,3.004144138787069,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,22,online_ridge,Online ridge MPC,3.0070876654343124,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,23,online_ridge,Online ridge MPC,3.0203713608049156,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,24,online_ridge,Online ridge MPC,3.0309852425264694,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,25,online_ridge,Online ridge MPC,3.004178496906036,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,26,online_ridge,Online ridge MPC,3.0048263602182033,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,27,online_ridge,Online ridge MPC,3.023825560359171,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,28,online_ridge,Online ridge MPC,2.991349121654139,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,29,online_ridge,Online ridge MPC,2.9776684775332,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,30,online_ridge,Online ridge MPC,2.9568767594309406,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,31,online_ridge,Online ridge MPC,2.9907984025138035,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,32,online_ridge,Online ridge MPC,2.9642914512642164,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,33,online_ridge,Online ridge MPC,3.0177389069864375,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,34,online_ridge,Online ridge MPC,3.035441496689259,all_35_daily_endpoints_all_15_fixed_cells
+cell,1,4,35,online_ridge,Online ridge MPC,3.0326148656039322,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,1,zero_context,Zero context,-0.07089709932946286,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,2,zero_context,Zero context,-0.044831234076299076,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,3,zero_context,Zero context,-0.14991006548034136,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,4,zero_context,Zero context,-0.21653852752506886,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,5,zero_context,Zero context,-0.28842792602736544,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,6,zero_context,Zero context,-0.36540586861316626,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,7,zero_context,Zero context,-0.4727775991059566,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,8,zero_context,Zero context,-0.6616489709021565,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,9,zero_context,Zero context,-0.865826615829981,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,10,zero_context,Zero context,-1.1463345620215577,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,11,zero_context,Zero context,-1.4010893879898418,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,12,zero_context,Zero context,-1.6391981706182435,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,13,zero_context,Zero context,-1.9176143154403178,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,14,zero_context,Zero context,-1.999599265418567,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,15,zero_context,Zero context,-2.057372072414097,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,16,zero_context,Zero context,-2.1197919931652223,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,17,zero_context,Zero context,-2.1720823542731296,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,18,zero_context,Zero context,-2.2211721380451195,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,19,zero_context,Zero context,-2.237336454041724,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,20,zero_context,Zero context,-2.2429960162936027,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,21,zero_context,Zero context,-2.2319616276514296,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,22,zero_context,Zero context,-2.22876044897032,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,23,zero_context,Zero context,-2.2217428785018,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,24,zero_context,Zero context,-2.210351771465014,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,25,zero_context,Zero context,-2.2306478621363794,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,26,zero_context,Zero context,-2.239230974494376,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,27,zero_context,Zero context,-2.2364753612216646,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,28,zero_context,Zero context,-2.226186941327171,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,29,zero_context,Zero context,-2.222537784229587,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,30,zero_context,Zero context,-2.2151614647278848,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,31,zero_context,Zero context,-2.209879144547358,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,32,zero_context,Zero context,-2.2085213296278994,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,33,zero_context,Zero context,-2.2029913129126157,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,34,zero_context,Zero context,-2.1966140331933275,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,35,zero_context,Zero context,-2.18448863037122,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,1,online_ridge,Online ridge MPC,0.12331970907082512,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,2,online_ridge,Online ridge MPC,0.21105803935033496,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,3,online_ridge,Online ridge MPC,0.21076875326315214,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,4,online_ridge,Online ridge MPC,0.41278069117909055,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,5,online_ridge,Online ridge MPC,0.5769549520837742,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,6,online_ridge,Online ridge MPC,0.780933408432869,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,7,online_ridge,Online ridge MPC,1.043225354254563,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,8,online_ridge,Online ridge MPC,1.3326264111657657,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,9,online_ridge,Online ridge MPC,1.678745440181018,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,10,online_ridge,Online ridge MPC,2.0722843949603984,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,11,online_ridge,Online ridge MPC,2.578491509482838,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,12,online_ridge,Online ridge MPC,3.0377549418127074,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,13,online_ridge,Online ridge MPC,3.4578374435008215,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,14,online_ridge,Online ridge MPC,3.8038227146299874,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,15,online_ridge,Online ridge MPC,4.041748883571174,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,16,online_ridge,Online ridge MPC,4.118885029685259,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,17,online_ridge,Online ridge MPC,4.162405040111764,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,18,online_ridge,Online ridge MPC,4.181543309342146,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,19,online_ridge,Online ridge MPC,4.194570073959881,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,20,online_ridge,Online ridge MPC,4.199656833980242,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,21,online_ridge,Online ridge MPC,4.192538020295643,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,22,online_ridge,Online ridge MPC,4.18997563446851,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,23,online_ridge,Online ridge MPC,4.174065442459153,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,24,online_ridge,Online ridge MPC,4.155056110680505,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,25,online_ridge,Online ridge MPC,4.127236934394659,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,26,online_ridge,Online ridge MPC,4.097867459687166,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,27,online_ridge,Online ridge MPC,4.075608371413409,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,28,online_ridge,Online ridge MPC,4.058811526015063,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,29,online_ridge,Online ridge MPC,4.031800871892244,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,30,online_ridge,Online ridge MPC,4.00378438142684,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,31,online_ridge,Online ridge MPC,3.985502302597638,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,32,online_ridge,Online ridge MPC,3.9357010340520446,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,33,online_ridge,Online ridge MPC,3.918024767117629,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,34,online_ridge,Online ridge MPC,3.942469465225315,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,0,35,online_ridge,Online ridge MPC,3.9249098156234936,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,1,zero_context,Zero context,0.35305768294499806,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,2,zero_context,Zero context,0.7348907471410424,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,3,zero_context,Zero context,1.1770876058625834,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,4,zero_context,Zero context,1.7607115637410367,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,5,zero_context,Zero context,2.4342127892355734,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,6,zero_context,Zero context,3.163590519930864,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,7,zero_context,Zero context,3.8211488471522372,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,8,zero_context,Zero context,4.364085611259924,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,9,zero_context,Zero context,4.610379292248609,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,10,zero_context,Zero context,4.7492154831875695,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,11,zero_context,Zero context,4.822245691052217,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,12,zero_context,Zero context,4.869253724853962,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,13,zero_context,Zero context,4.882088625015655,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,14,zero_context,Zero context,4.882245447167094,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,15,zero_context,Zero context,4.8865275010549,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,16,zero_context,Zero context,4.859350187766154,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,17,zero_context,Zero context,4.8353329543986945,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,18,zero_context,Zero context,4.79719092450739,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,19,zero_context,Zero context,4.7522797315454,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,20,zero_context,Zero context,4.715850806392837,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,21,zero_context,Zero context,4.6704202920027456,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,22,zero_context,Zero context,4.645501434362416,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,23,zero_context,Zero context,4.595320817169863,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,24,zero_context,Zero context,4.564536288856289,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,25,zero_context,Zero context,4.527468726902214,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,26,zero_context,Zero context,4.493564829018396,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,27,zero_context,Zero context,4.456410055863444,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,28,zero_context,Zero context,4.40751074369075,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,29,zero_context,Zero context,4.343139329074177,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,30,zero_context,Zero context,4.310851269163834,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,31,zero_context,Zero context,4.264281078716181,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,32,zero_context,Zero context,4.207725788309517,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,33,zero_context,Zero context,4.206760291157366,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,34,zero_context,Zero context,4.164692979182519,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,35,zero_context,Zero context,4.118329093640227,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,1,online_ridge,Online ridge MPC,0.4260596507346355,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,2,online_ridge,Online ridge MPC,0.7272629506607009,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,3,online_ridge,Online ridge MPC,1.1391703821147772,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,4,online_ridge,Online ridge MPC,1.6495839982446654,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,5,online_ridge,Online ridge MPC,2.2290375928123005,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,6,online_ridge,Online ridge MPC,2.85846765251069,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,7,online_ridge,Online ridge MPC,3.443305149525173,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,8,online_ridge,Online ridge MPC,3.9142083650960586,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,9,online_ridge,Online ridge MPC,4.129527659982671,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,10,online_ridge,Online ridge MPC,4.262462536087639,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,11,online_ridge,Online ridge MPC,4.343568316722184,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,12,online_ridge,Online ridge MPC,4.383441868722173,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,13,online_ridge,Online ridge MPC,4.401702903621896,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,14,online_ridge,Online ridge MPC,4.413190498263106,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,15,online_ridge,Online ridge MPC,4.412719362200733,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,16,online_ridge,Online ridge MPC,4.3995018743188155,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,17,online_ridge,Online ridge MPC,4.400534150355185,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,18,online_ridge,Online ridge MPC,4.3825656011433125,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,19,online_ridge,Online ridge MPC,4.366147880557946,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,20,online_ridge,Online ridge MPC,4.382908173113492,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,21,online_ridge,Online ridge MPC,4.344606185666407,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,22,online_ridge,Online ridge MPC,4.343717943633806,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,23,online_ridge,Online ridge MPC,4.3181708574576305,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,24,online_ridge,Online ridge MPC,4.313337216106163,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,25,online_ridge,Online ridge MPC,4.326762226787764,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,26,online_ridge,Online ridge MPC,4.345635126304728,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,27,online_ridge,Online ridge MPC,4.35633967506044,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,28,online_ridge,Online ridge MPC,4.3821392788311755,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,29,online_ridge,Online ridge MPC,4.3773466424174785,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,30,online_ridge,Online ridge MPC,4.393983434331631,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,31,online_ridge,Online ridge MPC,4.40663555119994,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,32,online_ridge,Online ridge MPC,4.419090474685618,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,33,online_ridge,Online ridge MPC,4.435104206061737,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,34,online_ridge,Online ridge MPC,4.4449631488211025,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,1,35,online_ridge,Online ridge MPC,4.477336429985826,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,1,zero_context,Zero context,0.29258736753867876,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,2,zero_context,Zero context,0.6828525813907493,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,3,zero_context,Zero context,1.170152765355466,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,4,zero_context,Zero context,1.8005978872405919,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,5,zero_context,Zero context,2.5185293146555665,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,6,zero_context,Zero context,3.1964212747945027,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,7,zero_context,Zero context,3.6622323584670937,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,8,zero_context,Zero context,3.850035246122985,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,9,zero_context,Zero context,3.948604781861903,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,10,zero_context,Zero context,4.010020914396705,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,11,zero_context,Zero context,4.024772755217356,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,12,zero_context,Zero context,4.036741848116662,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,13,zero_context,Zero context,4.026100077479072,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,14,zero_context,Zero context,4.012672061797588,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,15,zero_context,Zero context,4.011745672536733,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,16,zero_context,Zero context,3.987507834648426,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,17,zero_context,Zero context,3.9610149523635414,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,18,zero_context,Zero context,3.9308654510731458,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,19,zero_context,Zero context,3.885857939699804,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,20,zero_context,Zero context,3.8533958222186016,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,21,zero_context,Zero context,3.818915324311263,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,22,zero_context,Zero context,3.796423464839677,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,23,zero_context,Zero context,3.762653070754368,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,24,zero_context,Zero context,3.734863413822268,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,25,zero_context,Zero context,3.7043680793481144,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,26,zero_context,Zero context,3.692740936058044,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,27,zero_context,Zero context,3.650496139432164,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,28,zero_context,Zero context,3.6180030874568843,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,29,zero_context,Zero context,3.5867648126578047,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,30,zero_context,Zero context,3.5558910967716315,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,31,zero_context,Zero context,3.5156732228327883,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,32,zero_context,Zero context,3.488831789675828,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,33,zero_context,Zero context,3.4634928508235134,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,34,zero_context,Zero context,3.4105657255495316,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,35,zero_context,Zero context,3.377849727269222,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,1,online_ridge,Online ridge MPC,0.27798018382376455,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,2,online_ridge,Online ridge MPC,0.46779379648891783,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,3,online_ridge,Online ridge MPC,0.7412988900655257,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,4,online_ridge,Online ridge MPC,1.054320760607336,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,5,online_ridge,Online ridge MPC,1.386580029519564,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,6,online_ridge,Online ridge MPC,1.6775110767539303,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,7,online_ridge,Online ridge MPC,1.873767312923917,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,8,online_ridge,Online ridge MPC,1.9609899969855462,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,9,online_ridge,Online ridge MPC,2.010028907399004,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,10,online_ridge,Online ridge MPC,2.0408857424217643,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,11,online_ridge,Online ridge MPC,2.046903063942807,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,12,online_ridge,Online ridge MPC,2.050491767797496,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,13,online_ridge,Online ridge MPC,2.049065008612274,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,14,online_ridge,Online ridge MPC,2.047056660221159,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,15,online_ridge,Online ridge MPC,2.04845569885768,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,16,online_ridge,Online ridge MPC,2.046808656293422,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,17,online_ridge,Online ridge MPC,2.0411867311628953,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,18,online_ridge,Online ridge MPC,2.039328453035239,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,19,online_ridge,Online ridge MPC,2.025374685731265,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,20,online_ridge,Online ridge MPC,2.0507897989880917,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,21,online_ridge,Online ridge MPC,2.030236571319449,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,22,online_ridge,Online ridge MPC,2.0285430613473636,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,23,online_ridge,Online ridge MPC,2.023164263082947,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,24,online_ridge,Online ridge MPC,2.0247796273446284,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,25,online_ridge,Online ridge MPC,2.0449272822232274,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,26,online_ridge,Online ridge MPC,2.07569964119466,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,27,online_ridge,Online ridge MPC,2.0933361491331084,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,28,online_ridge,Online ridge MPC,2.1189050539773575,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,29,online_ridge,Online ridge MPC,2.141675005041236,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,30,online_ridge,Online ridge MPC,2.1604767433148027,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,31,online_ridge,Online ridge MPC,2.175166790423532,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,32,online_ridge,Online ridge MPC,2.166392993164891,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,33,online_ridge,Online ridge MPC,2.167845576041941,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,34,online_ridge,Online ridge MPC,2.1837844346379143,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,2,35,online_ridge,Online ridge MPC,2.2371822037848688,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,1,zero_context,Zero context,0.2795200840889924,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,2,zero_context,Zero context,0.6331271152705789,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,3,zero_context,Zero context,1.0487588717518594,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,4,zero_context,Zero context,1.6328016956880056,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,5,zero_context,Zero context,2.339228576330541,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,6,zero_context,Zero context,3.1591809547209238,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,7,zero_context,Zero context,3.904772248087937,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,8,zero_context,Zero context,4.452147637209492,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,9,zero_context,Zero context,4.6964106000014425,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,10,zero_context,Zero context,4.852743942952387,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,11,zero_context,Zero context,4.941262877488157,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,12,zero_context,Zero context,4.9950041716688816,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,13,zero_context,Zero context,5.025046763983028,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,14,zero_context,Zero context,5.033738729166259,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,15,zero_context,Zero context,5.037321982253047,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,16,zero_context,Zero context,5.026547797019504,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,17,zero_context,Zero context,4.993109438250002,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,18,zero_context,Zero context,4.9852047669147055,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,19,zero_context,Zero context,4.958467662057501,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,20,zero_context,Zero context,4.9589241854154125,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,21,zero_context,Zero context,4.932461989224976,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,22,zero_context,Zero context,4.917078131162157,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,23,zero_context,Zero context,4.883973229283413,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,24,zero_context,Zero context,4.886608804963373,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,25,zero_context,Zero context,4.849581298312955,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,26,zero_context,Zero context,4.838690942497465,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,27,zero_context,Zero context,4.849434401009091,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,28,zero_context,Zero context,4.822436124163232,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,29,zero_context,Zero context,4.8230852576868415,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,30,zero_context,Zero context,4.7780633246201205,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,31,zero_context,Zero context,4.766156090988716,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,32,zero_context,Zero context,4.744491227560502,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,33,zero_context,Zero context,4.750076061856134,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,34,zero_context,Zero context,4.747772902898873,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,35,zero_context,Zero context,4.735798039065116,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,1,online_ridge,Online ridge MPC,0.06718626644895753,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,2,online_ridge,Online ridge MPC,0.1024879522427522,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,3,online_ridge,Online ridge MPC,0.15457338538783105,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,4,online_ridge,Online ridge MPC,0.22259906697984277,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,5,online_ridge,Online ridge MPC,0.3159031009318518,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,6,online_ridge,Online ridge MPC,0.4411594307451665,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,7,online_ridge,Online ridge MPC,0.5240855957803774,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,8,online_ridge,Online ridge MPC,0.5708990386176964,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,9,online_ridge,Online ridge MPC,0.6038495866991553,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,10,online_ridge,Online ridge MPC,0.6207737343126638,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,11,online_ridge,Online ridge MPC,0.622208080067054,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,12,online_ridge,Online ridge MPC,0.6316581816302858,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,13,online_ridge,Online ridge MPC,0.6407012297801771,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,14,online_ridge,Online ridge MPC,0.6320896856803415,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,15,online_ridge,Online ridge MPC,0.6124266311150279,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,16,online_ridge,Online ridge MPC,0.5943865628660205,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,17,online_ridge,Online ridge MPC,0.5815169711528938,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,18,online_ridge,Online ridge MPC,0.549897426221321,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,19,online_ridge,Online ridge MPC,0.5315007120250925,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,20,online_ridge,Online ridge MPC,0.4966641296105081,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,21,online_ridge,Online ridge MPC,0.471918304629412,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,22,online_ridge,Online ridge MPC,0.4127072946017165,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,23,online_ridge,Online ridge MPC,0.36905523693258147,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,24,online_ridge,Online ridge MPC,0.35018012622754213,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,25,online_ridge,Online ridge MPC,0.2722179239095226,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,26,online_ridge,Online ridge MPC,0.3132148814846687,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,27,online_ridge,Online ridge MPC,0.25681116295481843,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,28,online_ridge,Online ridge MPC,0.24613870227381085,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,29,online_ridge,Online ridge MPC,0.23750404302285233,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,30,online_ridge,Online ridge MPC,0.21286832316081927,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,31,online_ridge,Online ridge MPC,0.32423768824298804,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,32,online_ridge,Online ridge MPC,0.261259465857961,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,33,online_ridge,Online ridge MPC,0.2685677717039425,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,34,online_ridge,Online ridge MPC,0.24896046788182957,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,3,35,online_ridge,Online ridge MPC,0.21701265272395176,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,1,zero_context,Zero context,0.1773278392117703,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,2,zero_context,Zero context,0.4016179778842188,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,3,zero_context,Zero context,0.6160441780826567,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,4,zero_context,Zero context,0.881151022054711,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,5,zero_context,Zero context,1.1855152194063052,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,6,zero_context,Zero context,1.5339061153587679,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,7,zero_context,Zero context,1.9221519573224732,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,8,zero_context,Zero context,2.2819166739467036,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,9,zero_context,Zero context,2.659941288443946,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,10,zero_context,Zero context,2.961785425166724,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,11,zero_context,Zero context,3.2314655122821137,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,12,zero_context,Zero context,3.3948148072729083,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,13,zero_context,Zero context,3.518839128322071,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,14,zero_context,Zero context,3.6012370695955838,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,15,zero_context,Zero context,3.650443888309667,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,16,zero_context,Zero context,3.6704853325818476,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,17,zero_context,Zero context,3.6791815954333345,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,18,zero_context,Zero context,3.66784993855336,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,19,zero_context,Zero context,3.6446398949210277,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,20,zero_context,Zero context,3.636813860870433,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,21,zero_context,Zero context,3.613818949763129,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,22,zero_context,Zero context,3.588898868469471,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,23,zero_context,Zero context,3.5644734905932296,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,24,zero_context,Zero context,3.5407367593575714,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,25,zero_context,Zero context,3.515797136612548,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,26,zero_context,Zero context,3.4876625913257158,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,27,zero_context,Zero context,3.441838370532764,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,28,zero_context,Zero context,3.4129240266752277,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,29,zero_context,Zero context,3.3608493780886874,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,30,zero_context,Zero context,3.3311371288642135,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,31,zero_context,Zero context,3.2846980786250697,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,32,zero_context,Zero context,3.2432024158241575,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,33,zero_context,Zero context,3.2137759183520416,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,34,zero_context,Zero context,3.1484220558867264,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,35,zero_context,Zero context,3.1050241569902255,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,1,online_ridge,Online ridge MPC,0.16491937898866915,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,2,online_ridge,Online ridge MPC,0.34176483483309106,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,3,online_ridge,Online ridge MPC,0.5838147565449585,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,4,online_ridge,Online ridge MPC,0.849593419986336,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,5,online_ridge,Online ridge MPC,1.1610608884635703,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,6,online_ridge,Online ridge MPC,1.5328969166322146,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,7,online_ridge,Online ridge MPC,1.9504636150214054,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,8,online_ridge,Online ridge MPC,2.4444668260683287,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,9,online_ridge,Online ridge MPC,2.9663189852442926,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,10,online_ridge,Online ridge MPC,3.4600899340893108,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,11,online_ridge,Online ridge MPC,3.912801651594677,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,12,online_ridge,Online ridge MPC,4.204839688568711,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,13,online_ridge,Online ridge MPC,4.360966696938121,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,14,online_ridge,Online ridge MPC,4.460142343436843,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,15,online_ridge,Online ridge MPC,4.53003289754264,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,16,online_ridge,Online ridge MPC,4.559999410683474,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,17,online_ridge,Online ridge MPC,4.579243270009613,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,18,online_ridge,Online ridge MPC,4.597788226472488,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,19,online_ridge,Online ridge MPC,4.5904758866319355,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,20,online_ridge,Online ridge MPC,4.614134178347683,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,21,online_ridge,Online ridge MPC,4.583244971663703,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,22,online_ridge,Online ridge MPC,4.568461028109311,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,23,online_ridge,Online ridge MPC,4.554576375552074,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,24,online_ridge,Online ridge MPC,4.532738937679596,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,25,online_ridge,Online ridge MPC,4.528462095136035,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,26,online_ridge,Online ridge MPC,4.518710199028419,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,27,online_ridge,Online ridge MPC,4.524010227277358,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,28,online_ridge,Online ridge MPC,4.528486221168805,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,29,online_ridge,Online ridge MPC,4.515051568580759,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,30,online_ridge,Online ridge MPC,4.496686757507632,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,31,online_ridge,Online ridge MPC,4.485106926850392,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,32,online_ridge,Online ridge MPC,4.468910146069675,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,33,online_ridge,Online ridge MPC,4.444169765216088,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,34,online_ridge,Online ridge MPC,4.423219418908843,all_35_daily_endpoints_all_15_fixed_cells
+cell,2,4,35,online_ridge,Online ridge MPC,4.4480238914275105,all_35_daily_endpoints_all_15_fixed_cells

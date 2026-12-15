@@ -1,0 +1,340 @@
+{
+  "analysis_name": "Othilie within-cell individual-plant resampling sensitivity",
+  "analysis_status": "descriptive_calibration_sensitivity",
+  "baseline_refit": {
+    "fit_metrics": {
+      "growth": {
+        "measurement_unit": "treatment_between_destructive_harvests",
+        "n_growth_intervals": 316,
+        "optimizer_message": "`ftol` termination condition is satisfied.",
+        "optimizer_success": true,
+        "resp_multiplier": 0.994525035589211,
+        "rmse_log_dry_mass": 0.27061344207669014,
+        "rmse_total_dry_mass_g_plant": 1.5167394987253866,
+        "yield_multiplier": 1.0
+      },
+      "lai": {
+        "mae_log": 0.26968542596416506,
+        "measurement_unit": "treatment_by_destructive_harvest_mean",
+        "n": 356,
+        "n_experiments": 4,
+        "observed_effective_lai_per_dry_mass_m2_kg_median": 19.071926034909396,
+        "observed_multiplier_range": [
+          0.12786046315880936,
+          0.891997859815093
+        ],
+        "rmse_log": 0.33229518879854625
+      }
+    },
+    "lai_log_knots": [
+      -0.7891918790274254,
+      -1.2030150964916762,
+      -1.3023755700660882,
+      -1.1670490595604082,
+      -0.9750124326686214,
+      -0.7904638925327231
+    ],
+    "photo_log_knots": [
+      0.8380360791182339,
+      0.9628895264824024,
+      1.0739178484615226,
+      1.1815592281977987,
+      1.233045409201638,
+      1.267987456940774
+    ],
+    "reproduces_calibration_v3_centres_at_atol": 1e-12,
+    "resp_log_multiplier": -0.00549000695850454,
+    "resp_multiplier": 0.994525035589211
+  },
+  "claim_limit": "conditional sensitivity of fitted mean curves to four-plant endpoint sampling; not a confidence interval, posterior, cultivar variance, persistent plant-level coefficient distribution, or regime covariance",
+  "descriptive_curve_knot_envelopes": {
+    "lai": [
+      {
+        "baseline_log_multiplier": -0.7891918790274254,
+        "q025_log_multiplier": -0.8066096875237725,
+        "q500_log_multiplier": -0.7855806132719307,
+        "q975_log_multiplier": -0.7681198361460488,
+        "relative_stage": 0.0
+      },
+      {
+        "baseline_log_multiplier": -1.2030150964916762,
+        "q025_log_multiplier": -1.2178679766237481,
+        "q500_log_multiplier": -1.2034471894268988,
+        "q975_log_multiplier": -1.1895403252071537,
+        "relative_stage": 0.2
+      },
+      {
+        "baseline_log_multiplier": -1.3023755700660882,
+        "q025_log_multiplier": -1.3139756713736823,
+        "q500_log_multiplier": -1.3038836699141643,
+        "q975_log_multiplier": -1.2931918594796457,
+        "relative_stage": 0.4
+      },
+      {
+        "baseline_log_multiplier": -1.1670490595604082,
+        "q025_log_multiplier": -1.1772019531912021,
+        "q500_log_multiplier": -1.1671128164539446,
+        "q975_log_multiplier": -1.1600521684418177,
+        "relative_stage": 0.6
+      },
+      {
+        "baseline_log_multiplier": -0.9750124326686214,
+        "q025_log_multiplier": -0.985997712383494,
+        "q500_log_multiplier": -0.9762800832360048,
+        "q975_log_multiplier": -0.9649766945044888,
+        "relative_stage": 0.8
+      },
+      {
+        "baseline_log_multiplier": -0.7904638925327231,
+        "q025_log_multiplier": -0.8150698925659684,
+        "q500_log_multiplier": -0.792591393085541,
+        "q975_log_multiplier": -0.7767480707556507,
+        "relative_stage": 1.0
+      }
+    ],
+    "photo": [
+      {
+        "baseline_log_multiplier": 0.8380360791182339,
+        "q025_log_multiplier": 0.7660522402952986,
+        "q500_log_multiplier": 0.8442147447658753,
+        "q975_log_multiplier": 0.9136944743641582,
+        "relative_stage": 0.0
+      },
+      {
+        "baseline_log_multiplier": 0.9628895264824024,
+        "q025_log_multiplier": 0.9209436990014115,
+        "q500_log_multiplier": 0.9672984974940138,
+        "q975_log_multiplier": 1.0052409884884288,
+        "relative_stage": 0.2
+      },
+      {
+        "baseline_log_multiplier": 1.0739178484615226,
+        "q025_log_multiplier": 1.0409326439898792,
+        "q500_log_multiplier": 1.0785083859576003,
+        "q975_log_multiplier": 1.1080447267411402,
+        "relative_stage": 0.4
+      },
+      {
+        "baseline_log_multiplier": 1.1815592281977987,
+        "q025_log_multiplier": 1.150663994929518,
+        "q500_log_multiplier": 1.183621557803518,
+        "q975_log_multiplier": 1.2125288894376807,
+        "relative_stage": 0.6
+      },
+      {
+        "baseline_log_multiplier": 1.233045409201638,
+        "q025_log_multiplier": 1.1985054118035532,
+        "q500_log_multiplier": 1.2352531952024504,
+        "q975_log_multiplier": 1.2712645170390853,
+        "relative_stage": 0.8
+      },
+      {
+        "baseline_log_multiplier": 1.267987456940774,
+        "q025_log_multiplier": 1.2033192194063715,
+        "q500_log_multiplier": 1.2702396921612407,
+        "q975_log_multiplier": 1.3292713341755966,
+        "relative_stage": 1.0
+      }
+    ]
+  },
+  "descriptive_metric_envelopes": {
+    "bootstrap_fit_growth_rmse_log_dry_mass": {
+      "baseline_value": 0.27061344207669014,
+      "evaluation_data": "resampled cell means",
+      "q025": 0.28073892150073504,
+      "q500": 0.28955876822626225,
+      "q975": 0.3028414746659067,
+      "unit": "log dry mass"
+    },
+    "bootstrap_fit_growth_rmse_total_dry_mass_g_plant": {
+      "baseline_value": 1.5167394987253866,
+      "evaluation_data": "resampled cell means",
+      "q025": 1.4476996123406731,
+      "q500": 1.7572568746449908,
+      "q975": 2.1403016975241655,
+      "unit": "g plant-1"
+    },
+    "bootstrap_fit_lai_rmse_log": {
+      "baseline_value": 0.33229518879854625,
+      "evaluation_data": "resampled cell means",
+      "q025": 0.330444374424945,
+      "q500": 0.33978984009987856,
+      "q975": 0.3513230162903754,
+      "unit": "log multiplier"
+    },
+    "max_abs_lai_log_knot_delta": {
+      "baseline_value": 0.0,
+      "evaluation_data": "relative to calibration-v3",
+      "q025": 0.005575479589844457,
+      "q500": 0.012806330678999,
+      "q975": 0.02679407439562211,
+      "unit": "log multiplier"
+    },
+    "max_abs_photo_log_knot_delta": {
+      "baseline_value": 0.0,
+      "evaluation_data": "relative to calibration-v3",
+      "q025": 0.01308347223728094,
+      "q500": 0.04390010856998783,
+      "q975": 0.08703102625520348,
+      "unit": "log multiplier"
+    },
+    "original_means_growth_rmse_log_dry_mass": {
+      "baseline_value": 0.27061344207669014,
+      "evaluation_data": "fixed original cell means",
+      "q025": 0.2694549881452469,
+      "q500": 0.27049066136331645,
+      "q975": 0.272903499547285,
+      "unit": "log dry mass"
+    },
+    "original_means_growth_rmse_total_dry_mass_g_plant": {
+      "baseline_value": 1.5167394987253866,
+      "evaluation_data": "fixed original cell means",
+      "q025": 1.5076239408507208,
+      "q500": 1.5174383622387624,
+      "q975": 1.529451776978571,
+      "unit": "g plant-1"
+    },
+    "original_means_lai_rmse_log": {
+      "baseline_value": 0.33229518879854625,
+      "evaluation_data": "fixed original cell means",
+      "q025": 0.3318392950207227,
+      "q500": 0.3322522869246738,
+      "q975": 0.33286144911797605,
+      "unit": "log multiplier"
+    },
+    "resp_multiplier": {
+      "baseline_value": 0.994525035589211,
+      "evaluation_data": "prior-dominated nuisance fit",
+      "q025": 0.9945126451038723,
+      "q500": 0.9949216342884252,
+      "q975": 0.99528367662293,
+      "unit": "multiplier"
+    }
+  },
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.7",
+    "scipy": "1.17.1"
+  },
+  "existing_grouped_loeo": {
+    "claim_limit": "the four folds are sequential experimental batches with factor ranges partly confounded with experiment; they are not independent greenhouses, cultivars, or population replicates",
+    "folds": {
+      "EXP1": {
+        "growth_rmse_log_dry_mass": 0.28870262822514686,
+        "growth_rmse_total_dry_mass_g_plant": 1.2721074893008206,
+        "lai_rmse_log": 0.3380520056442064,
+        "n_test_growth_intervals": 96,
+        "n_test_treatment_harvest_means": 108,
+        "n_test_treatments": 12
+      },
+      "EXP2": {
+        "growth_rmse_log_dry_mass": 0.2557603375572279,
+        "growth_rmse_total_dry_mass_g_plant": 2.225557893299087,
+        "lai_rmse_log": 0.3252492599759927,
+        "n_test_growth_intervals": 96,
+        "n_test_treatment_harvest_means": 108,
+        "n_test_treatments": 12
+      },
+      "EXP3": {
+        "growth_rmse_log_dry_mass": 0.399307750945864,
+        "growth_rmse_total_dry_mass_g_plant": 0.7645828568572077,
+        "lai_rmse_log": 0.3841134219409605,
+        "n_test_growth_intervals": 28,
+        "n_test_treatment_harvest_means": 32,
+        "n_test_treatments": 4
+      },
+      "EXP4": {
+        "growth_rmse_log_dry_mass": 0.22718610555530427,
+        "growth_rmse_total_dry_mass_g_plant": 1.039686624457951,
+        "lai_rmse_log": 0.4144339816916561,
+        "n_test_growth_intervals": 96,
+        "n_test_treatment_harvest_means": 108,
+        "n_test_treatments": 12
+      }
+    },
+    "grouping_unit": "source experiment/crop cycle",
+    "n_folds": 4,
+    "pooled": {
+      "growth_rmse_log_dry_mass": 0.2738648096824795,
+      "growth_rmse_total_dry_mass_g_plant": 1.5416070723790058,
+      "lai_rmse_log": 0.3634963273132267,
+      "n_growth_intervals": 316,
+      "n_treatment_harvest_means": 356
+    },
+    "protocol": "leave_one_destructive_harvest_experiment_out_after_tipburn_exclusion"
+  },
+  "generated_at_utc": "2026-07-13T11:19:41.141774+00:00",
+  "limitations": [
+    "four plants are resampled only within fixed treatment-by-harvest cells",
+    "each source plant is destructively observed once, so persistent plant coefficients are not identified",
+    "the four experiments are sequential batches with factor ranges partly confounded with experiment",
+    "bootstrap draws do not identify respiration, conversion yield, transpiration, or cross-process covariance",
+    "percentile envelopes quantify finite-sample endpoint sensitivity only and must not drive regime covariance"
+  ],
+  "output_files": [
+    "bootstrap_draws.csv",
+    "curve_knot_envelopes.csv",
+    "metric_envelopes.csv",
+    "loeo_reference.csv",
+    "failures.csv",
+    "README.md",
+    "manifest.json"
+  ],
+  "provenance": {
+    "analysis_code_bundle_files": [
+      "scripts/analyze_othilie_calibration_sensitivity.py",
+      "scripts/calibrate_biological_prior.py",
+      "modeling/biological_calibration.py",
+      "modeling/lettuce_response.py",
+      "modeling/van_henten.py",
+      "modeling/weather.py",
+      "common/params.py"
+    ],
+    "analysis_code_bundle_sha256": "b6928e254d90e7ffc81bc928b9ddaf00441b6b0f1767dac57199759eba3be03f",
+    "calibration_artifact_unchanged": true,
+    "calibration_fingerprint": "408a4870dd1d789e06d420257661584ab92791976ceff01fa82c25d82f7727bc",
+    "calibration_json_sha256": "c9bd2c27cd03df034bc2e360ac3a20a43f311308d0c11b43a29891a6d4c6c5e6",
+    "calibration_path": "C:\\cea-icl-mpc\\results\\calibration\\lettuce_biology_v3\\calibration.json",
+    "othilie_source_unchanged": true,
+    "othilie_workbook_path": "C:\\cea-icl-mpc\\data\\Data underlying the publication_ Plant Factories Are Heating Up_ Hunting for the Best Combination of Light Intensity, Air Temp__1_all\\original_dataset_lettuce.xlsx",
+    "othilie_workbook_sha256": "dd947d6a0859a2ec1e2457da8130416e3b7cf950468ae78339fa2849b00fafe6",
+    "repository_dirty": true,
+    "repository_head_sha": "968c8016bc53346a8943b184bd237b10c50a3e95"
+  },
+  "run": {
+    "draws_failed": 0,
+    "draws_requested": 100,
+    "draws_successful": 100,
+    "run_note": "100 draws selected after a 9.44 s/draw warm-start timing pilot; descriptive sensitivity only",
+    "runtime_seconds": 1039.0631060999585,
+    "seconds_per_requested_draw": 10.390631060999585,
+    "seed": 20260713,
+    "seed_scheme": "numpy.SeedSequence.spawn with one child sequence per draw"
+  },
+  "sampling_protocol": {
+    "cells_resampled_independently": true,
+    "experiments_resampled": false,
+    "fit_functions": [
+      "scripts.calibrate_biological_prior._fit_lai",
+      "scripts.calibrate_biological_prior._fit_photo_and_resp"
+    ],
+    "loeo_role": "existing calibration-v3 grouped LOEO is copied as a complementary fixed-batch check; it is not rerun within individual-plant bootstrap draws",
+    "n_excluded_treatments": 8,
+    "n_retained_cells": 356,
+    "n_retained_treatments": 40,
+    "n_source_experiments": 4,
+    "plants_drawn_per_cell": 4,
+    "quantile_levels": [
+      0.025,
+      0.5,
+      0.975
+    ],
+    "quantile_method": "numpy linear",
+    "resampling_method": "nonparametric sampling with replacement",
+    "sampling_unit": "individual plant within retained treatment-by-harvest cell",
+    "treatments_resampled": false
+  },
+  "schema_version": "othilie_calibration_sensitivity_v1"
+}
